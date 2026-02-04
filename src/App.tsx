@@ -1,11 +1,10 @@
-
-import './assets/style.scss'
+import Hero from './components/Hero';
 
 function App() {
 
   return (
     <div>
-      <h1>Olá Mundo!</h1>
+      <Hero />
     </div>
 
   )

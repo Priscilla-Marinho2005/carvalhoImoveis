@@ -1,0 +1,13 @@
+@import "../scss/_variables.scss";
+
+.title-sections {
+    font-family: $font-family;
+    color: $color-yellow;
+    font-weight: 900;
+    font-size: 1rem;
+}
+
+.description-sections {
+    font-family: $font-family-logo;
+    font-size: 1.9rem;
+}

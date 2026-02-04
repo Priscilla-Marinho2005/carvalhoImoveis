@@ -1,0 +1,147 @@
+@import "../scss/_variables.scss";
+
+.testimonials {
+    padding: 2rem 1.5rem;
+    background: #f5f5f5;
+}
+
+.testimonials-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: start;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    @media (min-width: $breakpoint-nav) {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 2.5rem;
+        align-items: center;
+    }
+}
+
+.testimonials-col-title {
+    min-width: 0;
+}
+
+.testimonials-col-card {
+    min-width: 0;
+}
+
+// Card branco, cantos arredondados, sombra
+.testimonials-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+    position: relative;
+}
+
+// Área do texto com aspas decorativas
+.testimonials-card-quote-area {
+    position: relative;
+    padding-right: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.testimonials-card-text {
+    font-family: $font-family-logo;
+    font-size: 1rem;
+    line-height: 1.65;
+    font-style: italic;
+    color: #2d2d2d;
+    margin: 0;
+}
+
+.testimonials-card-icon-quote {
+    position: absolute;
+    top: -0.5rem;
+    right: 0;
+    color: $color-yellow;
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+// Rodapé: autor (sem círculo) + setas
+.testimonials-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.testimonials-card-author {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.testimonials-card-name {
+    font-family: $font-family-logo;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2d2d2d;
+    display: block;
+}
+
+.testimonials-card-role {
+    font-family: $font-family-logo;
+    font-size: 0.875rem;
+    color: #6b6b6b;
+}
+
+.testimonials-card-nav {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.testimonials-card-btn {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #e0e0e0;
+    background: #f8f8f8;
+    color: #4a4a4a;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s, border-color 0.2s;
+
+    &:hover {
+        background: #eee;
+        border-color: #ccc;
+    }
+}
+
+// Paginação: bolinhas (ativa = amarelo retangular, outras = cinza)
+.testimonials-card-dots {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+}
+
+.testimonials-card-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    background: #d0d0d0;
+    cursor: pointer;
+    padding: 0;
+    transition: background 0.2s, width 0.2s;
+
+    &:hover {
+        background: #b0b0b0;
+    }
+
+    &.active {
+        width: 24px;
+        border-radius: 4px;
+        background: $color-yellow;
+    }
+}

@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Julius+Sans+One&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Kantumruy Pro", sans-serif;
+}
+
+body {
+    color: #fff;
+    background-color: #212429;
+    margin: 0;
+    padding: 0;
+}
+
+#root {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.App {
+    width: 100%;
+    min-height: 100vh;
+}

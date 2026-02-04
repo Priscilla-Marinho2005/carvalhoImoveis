@@ -1,6 +1,7 @@
 import Hero from './components/Hero';
 import Abount from './components/Abount';
 import Testimonials from './components/Testimonials';
+import Properties from './components/Properties';
 
 function App() {
 
@@ -9,6 +10,7 @@ function App() {
       <Hero />
       <Abount />
       <Testimonials />
+      <Properties />
     </div>
 
   )

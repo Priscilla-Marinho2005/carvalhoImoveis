@@ -30,23 +30,23 @@ export default function Abount() {
 
             <div className="abount-stats">
                 <p>
-                    <span>500+</span>
+                    <span>700+</span>
                     Imóveis Vendidos
                 </p>
 
                 <p>
-                    <span>1000+</span>
+                    <span>1500+</span>
                     Clientes Satisfeitos
                 </p>
 
 
                 <p>
-                    <span>8+</span>
+                    <span>10+</span>
                     Prêmios Recebidos
                 </p>
 
                 <p>
-                    <span>90%</span>
+                    <span>96%</span>
                     Taxa de Satisfação de Clientes
                 </p>
             </div>

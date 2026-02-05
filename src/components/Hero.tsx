@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import Navbar from "./NavBar";
 import { MapPin } from "lucide-react";
 import { motion } from "motion/react";
@@ -6,6 +7,8 @@ import imagem2 from '../../src/assets/heroImages/StartCostaDouradaGuarita.jpg';
 import imagem3 from '../../src/assets/heroImages/empreendimentoLikeBoaVista.png';
 import imagem4 from '../../src/assets/heroImages/empreendimentoStartRecife.jpg';
 import '../../src/style/components/_hero.scss';
+
+const MOBILE_BREAKPOINT = 768;
 
 const floatTransition = {
     repeat: Infinity,
@@ -17,6 +20,33 @@ const floatTransition = {
 const stagger = [0, 0.1, 0.2, 0.3];
 
 export default function Hero() {
+    const [isMobile, setIsMobile] = useState(false);
+
+    useEffect(() => {
+        const mq = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT}px)`);
+        const update = () => setIsMobile(mq.matches);
+        update();
+        mq.addEventListener("change", update);
+        return () => mq.removeEventListener("change", update);
+    }, []);
+
+    const staticProps = {
+        initial: { opacity: 1 },
+        animate: { opacity: 1 },
+        transition: { duration: 0 },
+    };
+
+    const motionProps = (index: number, yValues: number[]) => ({
+        initial: { opacity: 0 },
+        animate: { opacity: 1, y: yValues },
+        whileHover: { scale: 1.03 },
+        transition: {
+            opacity: { duration: 0.5, delay: stagger[index] },
+            y: { ...floatTransition, delay: 0.6 + stagger[index] },
+            scale: { duration: 0.25 },
+        },
+    });
+
     return (
         <header className="hero">
             <nav>
@@ -38,53 +68,25 @@ export default function Hero() {
                         src={imagem1}
                         alt=""
                         className="hero-img-1"
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1, y: [0, -8, 0] }}
-                        whileHover={{ scale: 1.03 }}
-                        transition={{
-                            opacity: { duration: 0.5, delay: stagger[0] },
-                            y: { ...floatTransition, delay: 0.6 + stagger[0] },
-                            scale: { duration: 0.25 },
-                        }}
+                        {...(isMobile ? staticProps : motionProps(0, [0, -8, 0]))}
                     />
                     <motion.img
                         src={imagem2}
                         alt=""
                         className="hero-img-2"
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1, y: [0, -6, 0] }}
-                        whileHover={{ scale: 1.03 }}
-                        transition={{
-                            opacity: { duration: 0.5, delay: stagger[1] },
-                            y: { ...floatTransition, delay: 0.6 + stagger[1] },
-                            scale: { duration: 0.25 },
-                        }}
+                        {...(isMobile ? staticProps : motionProps(1, [0, -6, 0]))}
                     />
                     <motion.img
                         src={imagem3}
                         alt=""
                         className="hero-img-3"
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1, y: [0, -6, 0] }}
-                        whileHover={{ scale: 1.03 }}
-                        transition={{
-                            opacity: { duration: 0.5, delay: stagger[2] },
-                            y: { ...floatTransition, delay: 0.6 + stagger[2] },
-                            scale: { duration: 0.25 },
-                        }}
+                        {...(isMobile ? staticProps : motionProps(2, [0, -6, 0]))}
                     />
                     <motion.img
                         src={imagem4}
                         alt=""
                         className="hero-img-4"
-                        initial={{ opacity: 0 }}
-                        animate={{ opacity: 1, y: [0, -6, 0] }}
-                        whileHover={{ scale: 1.03 }}
-                        transition={{
-                            opacity: { duration: 0.5, delay: stagger[3] },
-                            y: { ...floatTransition, delay: 0.6 + stagger[3] },
-                            scale: { duration: 0.25 },
-                        }}
+                        {...(isMobile ? staticProps : motionProps(3, [0, -6, 0]))}
                     />
                 </div>
             </div>

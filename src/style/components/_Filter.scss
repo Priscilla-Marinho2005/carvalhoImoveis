@@ -5,10 +5,15 @@
     flex-wrap: wrap;
     gap: 1rem 1.5rem;
     align-items: end;
-    justify-content: end;
+    justify-content: flex-start;
     max-width: 1100px;
     margin: 0 auto 1.5rem;
-    padding: 3rem 0;
+    padding: 2rem 0.5rem 0;
+
+    @media (min-width: $breakpoint-nav) {
+        justify-content: end;
+        padding: 3rem 0;
+    }
 }
 
 .filter-title {
@@ -18,7 +23,11 @@
     font-weight: 600;
     color: $color-secondary;
     margin-bottom: 0.25rem;
-    text-align: end;
+    text-align: left;
+
+    @media (min-width: $breakpoint-nav) {
+        text-align: end;
+    }
 }
 
 .filter-label {

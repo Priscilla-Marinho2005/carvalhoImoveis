@@ -1,7 +1,7 @@
 import TitleSections from './TitleSections';
-import video from '../assets/videos/videoApresentacao.mp4';
 import '../../src/style/components/_titleSrction.scss';
 import '../../src/style/components/_Abount.scss';
+import { getCloudinaryVideoUrl } from "../config/cloudinary";
 
 export default function Abount() {
     return (
@@ -20,7 +20,7 @@ export default function Abount() {
                 <div className="abount-col abount-col-video">
                     <div className="abount-video-container">
                         <video autoPlay muted loop playsInline controls>
-                            <source src={video} type="video/mp4" />
+                            <source src={getCloudinaryVideoUrl("v1770331993/videoApresentacao_baqcum.mp4") || "https://res.cloudinary.com/dkgjwrjpv/video/upload/v1770331993/videoApresentacao_baqcum.mp4"} type="video/mp4" />
                         </video>
                     </div>
                 </div>

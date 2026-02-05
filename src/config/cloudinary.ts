@@ -4,8 +4,11 @@
  * Se não estiver configurado, retorna path vazio e o código deve usar fallback local.
  */
 const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME as string | undefined;
-const baseUrl = cloudName
+const baseImageUrl = cloudName
     ? `https://res.cloudinary.com/${cloudName}/image/upload`
+    : "";
+const baseVideoUrl = cloudName
+    ? `https://res.cloudinary.com/${cloudName}/video/upload`
     : "";
 
 /**
@@ -17,12 +20,22 @@ export function getCloudinaryUrl(
     path: string,
     options?: { width?: number }
 ): string {
-    if (!baseUrl || !path) return "";
+    if (!baseImageUrl || !path) return "";
     const cleanPath = path.replace(/^\//, "");
     if (options?.width) {
-        return `${baseUrl}/w_${options.width},f_auto,q_auto/${cleanPath}`;
+        return `${baseImageUrl}/w_${options.width},f_auto,q_auto/${cleanPath}`;
     }
-    return `${baseUrl}/f_auto,q_auto/${cleanPath}`;
+    return `${baseImageUrl}/f_auto,q_auto/${cleanPath}`;
+}
+
+/**
+ * Gera a URL pública de um vídeo no Cloudinary.
+ * @param path - Caminho no Cloudinary (ex.: "v1770331993/videoApresentacao_baqcum.mp4")
+ */
+export function getCloudinaryVideoUrl(path: string): string {
+    if (!baseVideoUrl || !path) return "";
+    const cleanPath = path.replace(/^\//, "");
+    return `${baseVideoUrl}/${cleanPath}`;
 }
 
 /** Retorna true se o Cloudinary está configurado (para fallback local se necessário). */

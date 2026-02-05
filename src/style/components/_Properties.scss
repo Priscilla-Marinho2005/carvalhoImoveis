@@ -2,7 +2,28 @@
 
 .properties {
     padding: 5rem 4rem 3rem;
-    background: #fff;
+}
+
+.properties-empty {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.properties-empty-title {
+    font-family: $font-family-logo;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: $color-secondary;
+    margin: 0 0 0.5rem;
+}
+
+.properties-empty-text {
+    font-family: $font-family-logo;
+    font-size: 0.95rem;
+    color: $color-gray;
+    margin: 0;
 }
 
 .properties-grid {
@@ -23,23 +44,23 @@
 }
 
 .properties-card {
-    background: #fff;
+    background: $color-primary;
     border-radius: 12px;
-    box-shadow: 0 2px 16px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 2px 16px $color-shadow;
     overflow: hidden;
     display: flex;
     flex-direction: column;
     transition: box-shadow 0.2s;
 
     &:hover {
-        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+        box-shadow: 0 8px 24px $color-shadow-hover;
     }
 }
 
 .properties-card-image-wrap {
     aspect-ratio: 4 / 3;
     overflow: hidden;
-    background: #f0f0f0;
+    background: $color-bg-lighter;
 }
 
 .properties-card-image {
@@ -69,7 +90,7 @@
 .properties-card-location {
     font-family: $font-family-logo;
     font-size: 0.875rem;
-    color: #6b6b6b;
+    color: $color-gray;
     margin: 0;
     display: flex;
     align-items: center;
@@ -86,7 +107,7 @@
 .properties-card-feature {
     font-family: $font-family-logo;
     font-size: 0.875rem;
-    color: #555;
+    color: $color-text-soft;
     display: flex;
     align-items: center;
     gap: 0.35rem;

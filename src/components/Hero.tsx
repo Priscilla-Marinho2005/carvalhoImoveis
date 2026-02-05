@@ -26,7 +26,7 @@ export default function Hero() {
             <div className="hero-content">
                 <div className="hero-text">
                     <span className="hero-pill">
-                        <MapPin size={16} aria-hidden  color="#d4af37"/>
+                        <MapPin size={16} aria-hidden style={{ color: "var(--color-yellow)" }} />
                         Imobiliária em Recife-PE
                     </span>
                     <h1>Encontre o imóvel dos seus <span className="hero-highlight">sonhos</span></h1>

@@ -1,8 +1,9 @@
 @import "../scss/_variables.scss";
 
-// Hero: fundo claro na área de texto (como na referência)
+// Hero: fundo escuro; padding-top para não ficar atrás do navbar fixo
 .hero {
-    background: #f8f8f8;
+    padding-top: 64px;
+    background: $color-bg-section-dark;
     font-family: $font-family;
     font-weight: 600;
 }
@@ -34,8 +35,8 @@
     align-items: center;
     gap: 0.5rem;
     padding: 0.5rem 1rem;
-    background: #e8e8e8;
-    color: #5a5a5a;
+    background: $color-bg-pill;
+    color: $color-bg-section-dark;
     font-size: 0.89rem;
     border-radius: 999px;
     margin-bottom: 2rem;
@@ -45,7 +46,7 @@
     margin: 0 0 1rem;
     font-size: clamp(1.75rem, 4vw, 2.5rem);
     font-weight: 900;
-    color: #2d2d2d;
+    color: $color-primary;
     line-height: 1.2;
 
     .hero-highlight {
@@ -57,7 +58,7 @@
     margin: 0;
     font-size: 1rem;
     line-height: 1.5;
-    color: #555;
+    color: $color-bg-pill;
 }
 
 // Layout: img1 sozinha à esquerda; img2 em cima; img3 e img4 embaixo

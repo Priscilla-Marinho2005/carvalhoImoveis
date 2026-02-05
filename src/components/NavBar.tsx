@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import { Menu, X } from "lucide-react"
 import { motion, AnimatePresence } from "motion/react"
 import logo from "/logo.jpeg"
@@ -6,22 +6,32 @@ import "../style/components/_navBar.scss"
 
 export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false)
+    const [isPastHero, setIsPastHero] = useState(false)
+
+    useEffect(() => {
+        const hero = document.querySelector(".hero")
+        if (!hero) return
+        const observer = new IntersectionObserver(
+            ([entry]) => setIsPastHero(!entry.isIntersecting),
+            { threshold: 0 }
+        )
+        observer.observe(hero)
+        return () => observer.disconnect()
+    }, [])
 
     const closeMenu = () => setIsMenuOpen(false)
     const toggleMenu = () => setIsMenuOpen((prev) => !prev)
 
     return (
         <>
-            <header className="navbar">
-                <div className="logo-container">
-                    <img id="logo" src={logo} alt="Logo New Palace" title="New Palace" />
-                    <span>
-                        <span id="logo-new">New</span> Palace
-                    </span>
-                </div>
-
-                {/* Menu desktop: visível apenas em telas maiores */}
+            <header className={`navbar ${isPastHero ? "navbar--scrolled" : ""}`}>
                 <nav className="navbar-desktop" aria-label="Menu principal">
+                    <div className="logo-container">
+                        <img id="logo" src={logo} alt="Logo New Palace" title="New Palace" />
+                        <span>
+                            <span id="logo-new">New</span> Palace
+                        </span>
+                    </div>
                     <ul className="menu">
                         <li><a href="#">Início</a></li>
                         <li><a href="#">Sobre Nós</a></li>

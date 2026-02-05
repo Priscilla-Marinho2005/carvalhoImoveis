@@ -1,36 +1,4 @@
-import imgStartRecife from "../assets/images/startRecife/empreendimentoStartRecife.jpg";
-import imgStartCostaDourada from "../assets/images/startCostaDourada/StartCostaDouradaGuarita.jpg";
-import imgStartCostaDourada2 from "../assets/images/startCostaDourada2/startCostaDourada2Portaria.png";
-import imgDirecionalPaulista from "../assets/images/direcionalPaulista/direcionalPaulista.jpg";
-import imgAuroraDosPassaros from "../assets/images/auroraDosPassaros/empreendimentoAuroraDosPassaros.jpg";
-import imgBosqueDasAcacias from "../assets/images/bosqueDasAcacias/empreendimentoBosqueDasAcacias.jpg";
-import imgBotanikTorre from "../assets/images/botanikTorre/empreendimentoBotanikTorre.jpg";
-import imgBrisaDosNobres from "../assets/images/brisadosNobres/empreendimentoBrisaDosNobres.jpg";
-import imgBrisasDeIgarassu from "../assets/images/brisasDeigarassu/empreendimentoBrisasDeIgarassu.webp";
-import imgCandeiasGarden from "../assets/images/candeiasGarden/candeiasGardenPiscina.jpg";
-import imgCittaSanMartin from "../assets/images/cittaSanMartin/CittaSanMartin.jpg";
-import imgCondomioRioCapibaribe from "../assets/images/condomioRioCapibaribe/CondominioRioCapibaribe.jpg";
-import imgConquistaJaboatao from "../assets/images/conquistaJaboatao/empreendimentoConquistaJaboatao.jpg";
-import imgLikeBoaVista from "../assets/images/likeBoaVista/empreendimentoLikeBoaVista.png";
-import imgMadaStudios from "../assets/images/madaStudios/empreendimentoMada.webp";
-import imgMoradaBeberibe from "../assets/images/moradaBeberibe/moradaBeberibe.jpg";
-import imgMoradaCapibaribe2 from "../assets/images/moradaCapibaribe2/moradaCapibaribe2.jpg";
-import imgNascenteDoCapibaribe from "../assets/images/nascenteDoCapibaribe/nascenteDoCapibaribe.jpg";
-import imgPatioNattu from "../assets/images/patioNattu/empreendimentoPatioNattiu.jpg";
-import imgPatioSolare from "../assets/images/patioSolare/empreendimentoPatioSolare.jpg";
-import imgPremier from "../assets/images/premier/PremierResidence.jpg";
-import imgRealPrime from "../assets/images/residencialRealPrime/empreendimentoRealPrime.jpg";
-import imgRooftopOlindaPrime from "../assets/images/rooftopOlindaPrime/empreendimentoRooftopOlindaPrime.jpg";
-import imgTivoStudio from "../assets/images/tivoStudio/empreendimentoTivo.jpg";
-import imgTorresDeOlinda from "../assets/images/torresDeOlinda/empreendimentoTorresDeOlinda.jpg";
-import imgValeCaxanga from "../assets/images/valeCaxanga/valeCaxanga.jpg";
-import imgVarzeaPrime from "../assets/images/varzeaPrime/empreendimentoVarzeaPrime.jpg";
-import imgVilaDasPalmeiras from "../assets/images/vilaDasPalmeiras/vilaDasPalmeiras.jpg";
-import imgVistaDoGolf from "../assets/images/vistaDoGolf/vistaDoGolf.jpg";
-import imgVivaCasaAmarela from "../assets/images/vivaCasaAmarela/vivaCasaAmarela.jpg";
-import imgVivaVidaJardimBotanico from "../assets/images/vivaVidaJardimBotânico/empreendimentoVivaVidaJardimBotanico.jpg";
-import imgVivaVidaPrimavera from "../assets/images/vivaVidaPrimavera/vivaVivaPimavera.jpg";
-import imgVivaVidaSaoLorenco from "../assets/images/vivaVidaSaoLorenco/empreendimentoVivaVidaSaoLorenco.jpg";
+import { getCloudinaryUrl } from "../config/cloudinary";
 
 export interface Property {
     id: string;
@@ -47,7 +15,7 @@ export interface Property {
 export const properties: Property[] = [
     {
         id: "1",
-        image: imgStartRecife,
+        image: getCloudinaryUrl("v1770326815/empreendimentoStartRecife_qfyekj.jpg"),
         name: "Condomínio Start Recife",
         location: "Guabiraba, Recife - PE",
         city: "recife",
@@ -57,7 +25,7 @@ export const properties: Property[] = [
     },
     {
         id: "2",
-        image: imgStartCostaDourada,
+        image: getCloudinaryUrl("v1770326804/StartCostaDouradaGuarita_psiyam.jpg"),
         name: "Start Costa Dourada",
         location: "Cabo de Santo Agostinho - PE",
         city: "cabo",
@@ -67,7 +35,7 @@ export const properties: Property[] = [
     },
     {
         id: "3",
-        image: imgStartCostaDourada2,
+        image: getCloudinaryUrl("v1770326809/startCostaDourada2Portaria_d2iyva.png"),
         name: "Condomínio Start Costa Dourada II",
         location: "Cabo de Santo Agostinho - PE",
         city: "cabo",
@@ -77,7 +45,7 @@ export const properties: Property[] = [
     },
     {
         id: "4",
-        image: imgDirecionalPaulista,
+        image: getCloudinaryUrl("v1770326728/direcionalPaulista_b6amo2.jpg"),
         name: "Direcional Paulista",
         location: "Maranguape I, Paulista - PE",
         city: "paulista",
@@ -87,7 +55,7 @@ export const properties: Property[] = [
     },
     {
         id: "5",
-        image: imgAuroraDosPassaros,
+        image: getCloudinaryUrl("/v1770326635/empreendimentoAuroraDosPassaros_vdadki.jpg"),
         name: "Aurora dos Passaros",
         location: "Aurora, Paulista - PE",
         city: "paulista",
@@ -97,7 +65,7 @@ export const properties: Property[] = [
     },
     {
         id: "6",
-        image: imgBosqueDasAcacias,
+        image: getCloudinaryUrl("v1770326653/empreendimentoBosqueDasAcacias_p5zg4x.jpg"),
         name: "Bosque das Acácias",
         location: "Dois Carneiros - Jab. dos Guararapes",
         city: "jaboatao",
@@ -107,7 +75,7 @@ export const properties: Property[] = [
     },
     {
         id: "7",
-        image: imgBotanikTorre,
+        image: getCloudinaryUrl("v1770326674/empreendimentoBotanikTorre_fwmjkx.jpg"),
         name: "Botanik Torre",
         location: "Torre, Recife - PE",
         city: "recife",
@@ -117,7 +85,7 @@ export const properties: Property[] = [
     },
     {
         id: "8",
-        image: imgBrisaDosNobres,
+        image: getCloudinaryUrl("v1770326692/empreendimentoBrisaDosNobres_kcaqav.jpg"),
         name: "Brisa dos Nobres",
         location: "Cordeiro, Recife - PE",
         city: "recife",
@@ -127,7 +95,7 @@ export const properties: Property[] = [
     },
     {
         id: "9",
-        image: imgBrisasDeIgarassu,
+        image: getCloudinaryUrl("v1770326700/empreendimentoBrisasDeIgarassu_xvj9cf.webp"),
         name: "Brisas de Igarassu",
         location: "Santa Luzia, Igarassu - PE",
         city: "igarassu",
@@ -137,7 +105,7 @@ export const properties: Property[] = [
     },
     {
         id: "10",
-        image: imgCandeiasGarden,
+        image: getCloudinaryUrl("v1770326705/candeiasGardenPiscina_vnqoqq.jpg"),
         name: "Candeias Garden",
         location: "Candeias, Jab. dos Guararapes - PE",
         city: "jaboatao",
@@ -147,7 +115,7 @@ export const properties: Property[] = [
     },
     {
         id: "11",
-        image: imgCittaSanMartin,
+        image: getCloudinaryUrl("v1770326708/CittaSanMartin_s9swhk.jpg"),
         name: "Citta San Martin",
         location: "San Martin, Recife - PE",
         city: "recife",
@@ -157,7 +125,7 @@ export const properties: Property[] = [
     },
     {
         id: "12",
-        image: imgCondomioRioCapibaribe,
+        image: getCloudinaryUrl("v1770326717/CondominioRioCapibaribe_vkvbnp.jpg"),
         name: "Condomínio Rio Capibaribe",
         location: "Capibaribe, São Lourenço da Mata - PE",
         city: "sao-lourenço-da-mata",
@@ -167,7 +135,7 @@ export const properties: Property[] = [
     },
     {
         id: "13",
-        image: imgConquistaJaboatao,
+        image: getCloudinaryUrl("v1770326726/empreendimentoConquistaJaboatao_i9r3fs.jpg"),
         name: "Conquista Jaboatão",
         location: "Sucupira - Jab. dos Guararapes - PE",
         city: "jaboatao",
@@ -177,7 +145,7 @@ export const properties: Property[] = [
     },
     {
         id: "14",
-        image: imgLikeBoaVista,
+        image: getCloudinaryUrl("v1770326731/empreendimentoLikeBoaVista_bmd9f0.png"),
         name: "Like Boa Vista",
         location: "Santo Amaro, Recife - PE",
         city: "recife",
@@ -187,7 +155,7 @@ export const properties: Property[] = [
     },
     {
         id: "15",
-        image: imgMadaStudios,
+        image: getCloudinaryUrl("v1770326736/empreendimentoMada_bmlh8h.webp"),
         name: "Mada Studios",
         location: "Madalena, Recife - PE",
         city: "recife",
@@ -197,7 +165,7 @@ export const properties: Property[] = [
     },
     {
         id: "16",
-        image: imgMoradaBeberibe,
+        image: getCloudinaryUrl("v1770326740/moradaBeberibe_lsyiln.jpg"),
         name: "Morada Beberibe",
         location: "Dois Unidos, Zona Norte, Recife - PE",
         city: "recife",
@@ -207,7 +175,7 @@ export const properties: Property[] = [
     },
     {
         id: "17",
-        image: imgMoradaCapibaribe2,
+        image: getCloudinaryUrl("v1770326744/moradaCapibaribe2_l8wwau.jpg"),
         name: "Morada Capibaribe II",
         location: "Dois Unidos, Recife - PE",
         city: "recife",
@@ -217,7 +185,7 @@ export const properties: Property[] = [
     },
     {
         id: "18",
-        image: imgNascenteDoCapibaribe,
+        image: getCloudinaryUrl("v1770326757/nascenteDoCapibaribe_wrisce.jpg"),
         name: "Nascente do Capibaribe",
         location: "Parq. Capibaribe, São Lourenço da Mata",
         city: "sao-lourenço-da-mata",
@@ -237,7 +205,7 @@ export const properties: Property[] = [
     },*/
     {
         id: "20",
-        image: imgPatioNattu,
+        image: getCloudinaryUrl("v1770326777/empreendimentoPatioNattiu_of87jn.jpg"),
         name: "Patio Nattú",
         location: "Caxangá, Recife - PE",
         city: "recife",
@@ -247,7 +215,7 @@ export const properties: Property[] = [
     },
     {
         id: "21",
-        image: imgPatioSolare,
+        image: getCloudinaryUrl("v1770326783/empreendimentoPatioSolare_r3p0ow.jpg"),
         name: "Patio Solare",
         location: "Imbiribeira, Recife - PE",
         city: "recife",
@@ -257,7 +225,7 @@ export const properties: Property[] = [
     },
     {
         id: "22",
-        image: imgPremier,
+        image: getCloudinaryUrl("v1770326789/PremierResidence_tuwzyt.jpg"),
         name: "Premier Residence",
         location: "Iputinga, Recife- PE",
         city: "recife",
@@ -267,7 +235,7 @@ export const properties: Property[] = [
     },
     {
         id: "23",
-        image: imgRealPrime,
+        image: getCloudinaryUrl("v1770326793/empreendimentoRealPrime_hheams.jpg"),
         name: "Residencial Real Prime",
         location: "Santa Mônica, Camaragibe - PE",
         city: "camaragibe",
@@ -277,7 +245,7 @@ export const properties: Property[] = [
     },
     {
         id: "24",
-        image: imgRooftopOlindaPrime,
+        image: getCloudinaryUrl("v1770326797/empreendimentoRooftopOlindaPrime_okl7cm.jpg"),
         name: "Rooftop Olinda Prime",
         location: "Jardim Atlântico, Olinda - PE",
         city: "olinda",
@@ -287,7 +255,7 @@ export const properties: Property[] = [
     },
     {
         id: "25",
-        image: imgTivoStudio,
+        image: getCloudinaryUrl("v1770326821/empreendimentoTivo_f527q9.jpg"),
         name: "Tivo Studio",
         location: "Aflitos, Recife - PE",
         city: "recife",
@@ -297,7 +265,7 @@ export const properties: Property[] = [
     },
     {
         id: "26",
-        image: imgTorresDeOlinda,
+        image: getCloudinaryUrl("v1770326825/empreendimentoTorresDeOlinda_vimrf6.jpg"),
         name: "Torres de Olinda",
         location: "Jardim Brasil, Olinda - PE",
         city: "olinda",
@@ -307,7 +275,7 @@ export const properties: Property[] = [
     },
     {
         id: "27",
-        image: imgValeCaxanga,
+        image: getCloudinaryUrl("v1770326520/valeCaxanga_muiwc0.jpg"),
         name: "Vale Caxangá",
         location: "Várzea, Recife - PE",
         city: "recife",
@@ -317,7 +285,7 @@ export const properties: Property[] = [
     },
     {
         id: "28",
-        image: imgVarzeaPrime,
+        image: getCloudinaryUrl("v1770326529/empreendimentoVarzeaPrime_v13ypy.jpg"),
         name: "Varzea Prime",
         location: "Varzea, Recife - PE",
         city: "recife",
@@ -327,7 +295,7 @@ export const properties: Property[] = [
     },
     {
         id: "29",
-        image: imgVilaDasPalmeiras,
+        image: getCloudinaryUrl("v1770326536/vilaDasPalmeiras_rotubu.jpg"),
         name: "Vila das Palmeiras",
         location: "Maranguape II, Paulista - PE",
         city: "paulista",
@@ -337,7 +305,7 @@ export const properties: Property[] = [
     },
     {
         id: "30",
-        image: imgVistaDoGolf,
+        image: getCloudinaryUrl("v1770326542/vistaDoGolf_tficg4.jpg"),
         name: "Vista do Golf",
         location: "Várzea, Zona Norte, Recife - PE",
         city: "recife",
@@ -347,7 +315,7 @@ export const properties: Property[] = [
     },
     {
         id: "31",
-        image: imgVivaCasaAmarela,
+        image: getCloudinaryUrl("v1770326546/vivaCasaAmarela_fotora.jpg"),
         name: "Viva Casa Amarela",
         location: "Vasco da Gama, Recife - PE",
         city: "recife",
@@ -357,7 +325,7 @@ export const properties: Property[] = [
     },
     {
         id: "32",
-        image: imgVivaVidaJardimBotanico,
+        image: getCloudinaryUrl("v1770326554/empreendimentoVivaVidaJardimBotanico_iecfpy.jpg"),
         name: "Viva Vida Jardim Botânico",
         location: "Curado III, Jab. dos Guararapes - PE",
         city: "jaboatao",
@@ -367,7 +335,7 @@ export const properties: Property[] = [
     },
     {
         id: "33",
-        image: imgVivaVidaPrimavera,
+        image: getCloudinaryUrl("v1770326598/vivaVivaPimavera_leoqch.jpg"),
         name: "Viva Vida Primavera",
         location: "Nova Tiúma, São Lourenço da Mata - PE",
         city: "sao-lourenço-da-mata",
@@ -377,7 +345,7 @@ export const properties: Property[] = [
     },
     {
         id: "34",
-        image: imgVivaVidaSaoLorenco,
+        image: getCloudinaryUrl("v1770326603/empreendimentoVivaVidaSaoLorenco_la7nsj.jpg"),
         name: "Viva Vida São Lourenço",
         location: "São Lourenço da Mata - PE",
         city: "sao-lourenço-da-mata",

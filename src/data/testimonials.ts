@@ -6,17 +6,12 @@ export interface Testimonial {
 
 export const testimonials: Testimonial[] = [
     {
-        text: "Gostaria de agradecer à Imobiliária New Palace que fez do impossível possível para a realização desse sonho. Não apenas um atendimento profissional, mas uma verdadeira parceria! Sou imensamente grato a toda equipe que deu todo apoio e suporte em todo processo do início ao fim!",
-        role: "Compradora"
-    },
-    {
-        text: "Processo transparente e equipe muito profissional. Consegui o imóvel ideal no prazo que precisava.",
-        name: "João Santos",
+        text: "Gostaria de agradecer a @debora.siillva que fez do impossível possível para a realização desse sonho. Não apenas em um relacionamento de cliente e corretora, mais de amigos!. Sou imensamente grato a @imobiliarianewpalace que deu todo apoio e suporte em todo processo do início ao fim!.",
         role: "Comprador",
     },
     {
-        text: "A New Palace tornou a burocracia mais simples. Super indico para quem está em busca da casa própria.",
-        name: "Ana Oliveira",
-        role: "Compradora",
+        text: "Querida @debora.siillva, Quero expressar minha profunda gratidão por toda a ajuda e dedicação que você me ofereceu durante a compra do meu imóvel. Sei que não foi um processo fácil, mas com sua experiência, paciência e cuidado, tudo se tornou mais tranquilo e seguro. Você esteve ao meu lado em cada etapa, respondendo minhas dúvidas, orientando-me com clareza. Esse imóvel representa muito para mim, e saber que consegui alcançá-lo com sua ajuda torna essa conquista ainda mais especial. Muito obrigado por tudo!",
+        name: "paulo_silva_885",
+        role: "Comprador"
     },
 ];

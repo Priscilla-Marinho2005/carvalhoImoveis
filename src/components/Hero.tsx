@@ -2,10 +2,7 @@ import { useState, useEffect } from "react";
 import Navbar from "./NavBar";
 import { MapPin } from "lucide-react";
 import { motion } from "motion/react";
-import imagem1 from '../../src/assets/heroImages/empreendimentoBrisaDosNobres.jpg';
-import imagem2 from '../../src/assets/heroImages/StartCostaDouradaGuarita.jpg';
-import imagem3 from '../../src/assets/heroImages/empreendimentoLikeBoaVista.png';
-import imagem4 from '../../src/assets/heroImages/empreendimentoStartRecife.jpg';
+import { getCloudinaryUrl } from "../config/cloudinary";
 import '../../src/style/components/_hero.scss';
 
 const MOBILE_BREAKPOINT = 768;
@@ -65,26 +62,30 @@ export default function Hero() {
 
                 <div className="hero-images">
                     <motion.img
-                        src={imagem1}
-                        alt=""
+                        src={getCloudinaryUrl("v1770326692/empreendimentoBrisaDosNobres_kcaqav.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326692/empreendimentoBrisaDosNobres_kcaqav.jpg"}
+                        alt="Brisas Dos Nobres"
+                        title="Brisas Dos Nobres"
                         className="hero-img-1"
                         {...(isMobile ? staticProps : motionProps(0, [0, -8, 0]))}
                     />
                     <motion.img
-                        src={imagem2}
-                        alt=""
+                        src={getCloudinaryUrl("v1770326804/StartCostaDouradaGuarita_psiyam.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326804/StartCostaDouradaGuarita_psiyam.jpg"}
+                        alt="Start Costa Dourada"
+                        title="Start Costa Dourada"
                         className="hero-img-2"
                         {...(isMobile ? staticProps : motionProps(1, [0, -6, 0]))}
                     />
                     <motion.img
-                        src={imagem3}
-                        alt=""
+                        src={getCloudinaryUrl("v1770326731/empreendimentoLikeBoaVista_bmd9f0.png") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326731/empreendimentoLikeBoaVista_bmd9f0.png"}
+                        alt="Like Boa Vista"
+                        title="Like Boa Vista"
                         className="hero-img-3"
                         {...(isMobile ? staticProps : motionProps(2, [0, -6, 0]))}
                     />
                     <motion.img
-                        src={imagem4}
-                        alt=""
+                        src={getCloudinaryUrl("v1770326815/empreendimentoStartRecife_qfyekj.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326815/empreendimentoStartRecife_qfyekj.jpg"}
+                        alt="Start Recife"
+                        title="Start Recife"
                         className="hero-img-4"
                         {...(isMobile ? staticProps : motionProps(3, [0, -6, 0]))}
                     />

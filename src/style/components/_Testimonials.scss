@@ -2,7 +2,7 @@
 
 .testimonials {
     padding: 2rem 1.5rem;
-    background: #f5f5f5;
+    background: $color-bg-section-dark;
 }
 
 .testimonials-content {
@@ -22,6 +22,7 @@
 
 .testimonials-col-title {
     min-width: 0;
+    color: $color-primary;
 }
 
 .testimonials-col-card {
@@ -30,9 +31,9 @@
 
 // Card branco, cantos arredondados, sombra
 .testimonials-card {
-    background: #fff;
+    background: $color-primary;
     border-radius: 16px;
-    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 24px $color-shadow;
     padding: 2rem;
     position: relative;
 }
@@ -49,7 +50,7 @@
     font-size: 1rem;
     line-height: 1.65;
     font-style: italic;
-    color: #2d2d2d;
+    color: $color-text-dark;
     margin: 0;
 }
 
@@ -81,14 +82,14 @@
     font-family: $font-family-logo;
     font-size: 1rem;
     font-weight: 700;
-    color: #2d2d2d;
+    color: $color-text-dark;
     display: block;
 }
 
 .testimonials-card-role {
     font-family: $font-family-logo;
     font-size: 0.875rem;
-    color: #6b6b6b;
+    color: $color-gray;
 }
 
 .testimonials-card-nav {
@@ -100,9 +101,9 @@
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    border: 1px solid #e0e0e0;
-    background: #f8f8f8;
-    color: #4a4a4a;
+    border: 1px solid $color-border-light;
+    background: $color-bg-light;
+    color: $color-text-muted;
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -110,8 +111,8 @@
     transition: background 0.2s, border-color 0.2s;
 
     &:hover {
-        background: #eee;
-        border-color: #ccc;
+        background: $color-bg-card-hover;
+        border-color: $color-border;
     }
 }
 
@@ -122,7 +123,7 @@
     gap: 0.5rem;
     margin-top: 1.5rem;
     padding-top: 1rem;
-    border-top: 1px solid #f0f0f0;
+    border-top: 1px solid $color-border-lighter;
 }
 
 .testimonials-card-dot {
@@ -130,13 +131,13 @@
     height: 8px;
     border-radius: 50%;
     border: none;
-    background: #d0d0d0;
+    background: $color-bg-dot;
     cursor: pointer;
     padding: 0;
     transition: background 0.2s, width 0.2s;
 
     &:hover {
-        background: #b0b0b0;
+        background: $color-bg-dot-hover;
     }
 
     &.active {

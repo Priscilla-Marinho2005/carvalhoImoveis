@@ -42,7 +42,7 @@ export default function Testimonials() {
     const testimonial = testimonials[active];
 
     return (
-        <section className="testimonials">
+        <section className="testimonials" id="depoimentos">
             <div className="testimonials-content">
                 <div className="testimonials-col testimonials-col-title">
                     <TitleSections

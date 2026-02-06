@@ -5,7 +5,7 @@ import { getCloudinaryVideoUrl } from "../config/cloudinary";
 
 export default function Abount() {
     return (
-        <section className="abount">
+        <section className="abount" id="sobre">
             <div className="abount-content">
                 <div className="abount-col abount-col-text">
                     <TitleSections title="SOBRE NÓS" description="Realizamos sonhos e construímos legados desde 2023." />

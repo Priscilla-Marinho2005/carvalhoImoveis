@@ -31,7 +31,7 @@ export default function Properties() {
     }, [filter]);
 
     return (
-        <section className="properties">
+        <section className="properties" id="empreendimentos">
             <TitleSections
                 title="EMPREENDIMENTOS"
                 description="Conheça nossos imóveis disponíveis."

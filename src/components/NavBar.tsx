@@ -2,7 +2,13 @@ import { useState, useEffect } from "react"
 import { Menu, X } from "lucide-react"
 import { motion, AnimatePresence } from "motion/react"
 import logo from "/logo.jpeg"
+import { scrollToSection } from "../utils/scroll"
 import "../style/components/_navBar.scss"
+
+const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string, closeMenu?: () => void) => {
+    e.preventDefault()
+    scrollToSection(sectionId, closeMenu)
+}
 
 export default function Navbar() {
     const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -26,19 +32,19 @@ export default function Navbar() {
         <>
             <header className={`navbar ${isPastHero ? "navbar--scrolled" : ""}`}>
                 <nav className="navbar-desktop" aria-label="Menu principal">
-                    <div className="logo-container">
+                    <a href="#inicio" className="logo-container" onClick={(e) => handleNavClick(e, "inicio")}>
                         <img id="logo" src={logo} alt="Logo New Palace" title="New Palace" />
                         <span>
                             <span id="logo-new">New</span> Palace
                         </span>
-                    </div>
+                    </a>
                     <ul className="menu">
-                        <li><a href="#">Início</a></li>
-                        <li><a href="#">Sobre Nós</a></li>
-                        <li><a href="#">Depoimentos</a></li>
-                        <li><a href="#">Empreendimentos</a></li>
+                        <li><a href="#inicio" onClick={(e) => handleNavClick(e, "inicio")}>Início</a></li>
+                        <li><a href="#sobre" onClick={(e) => handleNavClick(e, "sobre")}>Sobre Nós</a></li>
+                        <li><a href="#depoimentos" onClick={(e) => handleNavClick(e, "depoimentos")}>Depoimentos</a></li>
+                        <li><a href="#empreendimentos" onClick={(e) => handleNavClick(e, "empreendimentos")}>Empreendimentos</a></li>
                     </ul>
-                    <a href="#" className="navbar-cta">Fale Conosco</a>
+                    <a href="#contato" className="navbar-cta" onClick={(e) => handleNavClick(e, "contato")}>Fale Conosco</a>
                 </nav>
 
                 {/* Hamburger: visível apenas em telas menores */}
@@ -94,14 +100,14 @@ export default function Navbar() {
                             </button>
 
                             <ul className="menu">
-                                <li><a href="#" onClick={closeMenu}>Início</a></li>
-                                <li><a href="#" onClick={closeMenu}>Sobre Nós</a></li>
-                                <li><a href="#" onClick={closeMenu}>Depoimentos</a></li>
-                                <li><a href="#" onClick={closeMenu}>Empreendimentos</a></li>
+                                <li><a href="#inicio" onClick={(e) => handleNavClick(e, "inicio", closeMenu)}>Início</a></li>
+                                <li><a href="#sobre" onClick={(e) => handleNavClick(e, "sobre", closeMenu)}>Sobre Nós</a></li>
+                                <li><a href="#depoimentos" onClick={(e) => handleNavClick(e, "depoimentos", closeMenu)}>Depoimentos</a></li>
+                                <li><a href="#empreendimentos" onClick={(e) => handleNavClick(e, "empreendimentos", closeMenu)}>Empreendimentos</a></li>
                             </ul>
 
                             <div className="menu-drawer-cta">
-                                <a href="#" onClick={closeMenu}>Fale Conosco</a>
+                                <a href="#contato" onClick={(e) => handleNavClick(e, "contato", closeMenu)}>Fale Conosco</a>
                             </div>
                         </motion.div>
                     </>

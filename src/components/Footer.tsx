@@ -64,7 +64,7 @@ export default function Footer() {
             </div>
 
             <div className="footer-bottom">
-                <p>&copy; 2026 New Palace Imobiliária. Todos os direitos reservados.</p>
+                <p>&copy; {new Date().getFullYear()} New Palace Imobiliária. Todos os direitos reservados.</p>
             </div>
         </footer>
     );

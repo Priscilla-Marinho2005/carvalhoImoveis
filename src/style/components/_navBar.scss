@@ -1,4 +1,4 @@
-@import "../scss/_variables.scss";
+@use "../scss/variables" as *;
 
 // Navbar fixo: no topo = #fff; ao descer = #232428 com transparência
 .navbar {

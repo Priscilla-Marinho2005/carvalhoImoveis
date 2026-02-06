@@ -1,4 +1,4 @@
-@import "../scss/_variables.scss";
+@use "../scss/variables" as *;
 
 // Hero: fundo escuro; padding-top para não ficar atrás do navbar fixo
 .hero {

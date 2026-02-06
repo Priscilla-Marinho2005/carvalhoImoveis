@@ -1,4 +1,4 @@
-@import "../scss/_variables.scss";
+@use "../scss/variables" as *;
 
 .properties {
     padding: 2rem 1rem 3rem;

@@ -1,48 +1,61 @@
-import { useState, useEffect } from "react";
 import Navbar from "./NavBar";
 import { MapPin } from "lucide-react";
 import { motion } from "motion/react";
 import { getCloudinaryUrl } from "../config/cloudinary";
 import '../../src/style/components/_hero.scss';
 
-const MOBILE_BREAKPOINT = 768;
-
-const floatTransition = {
-    repeat: Infinity,
-    repeatType: "reverse" as const,
-    duration: 4,
-    ease: "easeInOut" as const,
-};
-
-const stagger = [0, 0.1, 0.2, 0.3];
+const entranceDuration = 0.7;
+const entranceEase = "easeOut" as const;
+const staggerDelay = 0.1;
 
 export default function Hero() {
-    const [isMobile, setIsMobile] = useState(false);
-
-    useEffect(() => {
-        const mq = window.matchMedia(`(max-width: ${MOBILE_BREAKPOINT}px)`);
-        const update = () => setIsMobile(mq.matches);
-        update();
-        mq.addEventListener("change", update);
-        return () => mq.removeEventListener("change", update);
-    }, []);
-
-    const staticProps = {
-        initial: { opacity: 1 },
-        animate: { opacity: 1 },
-        transition: { duration: 0 },
-    };
-
-    const motionProps = (index: number, yValues: number[]) => ({
-        initial: { opacity: 0 },
-        animate: { opacity: 1, y: yValues },
+    // Img 1: esquerda → direita
+    const motionImg1 = {
+        initial: { x: -50, opacity: 0.7 },
+        animate: { x: 0, opacity: 1 },
         whileHover: { scale: 1.03 },
         transition: {
-            opacity: { duration: 0.5, delay: stagger[index] },
-            y: { ...floatTransition, delay: 0.6 + stagger[index] },
+            x: { duration: entranceDuration, ease: entranceEase, delay: staggerDelay * 0 },
+            opacity: { duration: 0.4, delay: staggerDelay * 0 },
             scale: { duration: 0.25 },
         },
-    });
+    };
+
+    // Img 2: cima → baixo
+    const motionImg2 = {
+        initial: { y: -40, opacity: 0.7 },
+        animate: { y: 0, opacity: 1 },
+        whileHover: { scale: 1.03 },
+        transition: {
+            y: { duration: entranceDuration, ease: entranceEase, delay: staggerDelay * 1 },
+            opacity: { duration: 0.4, delay: staggerDelay * 1 },
+            scale: { duration: 0.25 },
+        },
+    };
+
+    // Img 3: baixo → cima
+    const motionImg3 = {
+        initial: { y: 40, opacity: 0.7 },
+        animate: { y: 0, opacity: 1 },
+        whileHover: { scale: 1.03 },
+        transition: {
+            y: { duration: entranceDuration, ease: entranceEase, delay: staggerDelay * 2 },
+            opacity: { duration: 0.4, delay: staggerDelay * 2 },
+            scale: { duration: 0.25 },
+        },
+    };
+
+    // Img 4: direita → esquerda
+    const motionImg4 = {
+        initial: { x: 50, opacity: 0.7 },
+        animate: { x: 0, opacity: 1 },
+        whileHover: { scale: 1.03 },
+        transition: {
+            x: { duration: entranceDuration, ease: entranceEase, delay: staggerDelay * 3 },
+            opacity: { duration: 0.4, delay: staggerDelay * 3 },
+            scale: { duration: 0.25 },
+        },
+    };
 
     return (
         <header className="hero">
@@ -66,28 +79,28 @@ export default function Hero() {
                         alt="Brisas Dos Nobres"
                         title="Brisas Dos Nobres"
                         className="hero-img-1"
-                        {...(isMobile ? staticProps : motionProps(0, [0, -8, 0]))}
+                        {...motionImg1}
                     />
                     <motion.img
                         src={getCloudinaryUrl("v1770326804/StartCostaDouradaGuarita_psiyam.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326804/StartCostaDouradaGuarita_psiyam.jpg"}
                         alt="Start Costa Dourada"
                         title="Start Costa Dourada"
                         className="hero-img-2"
-                        {...(isMobile ? staticProps : motionProps(1, [0, -6, 0]))}
+                        {...motionImg2}
                     />
                     <motion.img
                         src={getCloudinaryUrl("v1770326731/empreendimentoLikeBoaVista_bmd9f0.png") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326731/empreendimentoLikeBoaVista_bmd9f0.png"}
                         alt="Like Boa Vista"
                         title="Like Boa Vista"
                         className="hero-img-3"
-                        {...(isMobile ? staticProps : motionProps(2, [0, -6, 0]))}
+                        {...motionImg3}
                     />
                     <motion.img
                         src={getCloudinaryUrl("v1770326815/empreendimentoStartRecife_qfyekj.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326815/empreendimentoStartRecife_qfyekj.jpg"}
                         alt="Start Recife"
                         title="Start Recife"
                         className="hero-img-4"
-                        {...(isMobile ? staticProps : motionProps(3, [0, -6, 0]))}
+                        {...motionImg4}
                     />
                 </div>
             </div>

@@ -44,6 +44,15 @@
     position: relative;
 }
 
+// Área de slide com overflow para animação
+.testimonials-card-slider {
+    overflow: hidden;
+}
+
+.testimonials-card-inner {
+    width: 100%;
+}
+
 @media (min-width: $breakpoint-sm) {
     .testimonials-card {
         border-radius: 16px;

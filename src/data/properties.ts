@@ -193,16 +193,16 @@ export const properties: Property[] = [
         bathrooms: 1,
         area: 57.81,
     },
-    /*
     {
         id: "19",
-        image: "../../src/assets/images/pacoDeco/empreendimentoPacoDeco.jpg",
-        name: "Direcional Paulista",
-        location: "Maranguape I, Paulista - PE",
-        bedrooms: 2,
-        bathrooms: 1,
-        area: 48.62,
-    },*/
+        image: getCloudinaryUrl("v1770326768/empreendimentoPacoDeco_vcchu7.jpg"),
+        name: "Paço Decó",
+        location: "Madalena, Recife - PE",
+        city: "recife",
+        bedrooms: 3,
+        bathrooms: 4,
+        area: 108,
+    },
     {
         id: "20",
         image: getCloudinaryUrl("v1770326777/empreendimentoPatioNattiu_of87jn.jpg"),

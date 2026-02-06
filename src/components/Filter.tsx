@@ -24,6 +24,8 @@ export default function Filter({ values, cities, onChange }: FilterProps) {
             <span className="filter-title">Filtre os Empreendimentos:</span>
             <label className="filter-label">
                 <select
+                    id="filter-city"
+                    name="city"
                     className="filter-select"
                     value={values.city}
                     onChange={(e) =>
@@ -41,6 +43,8 @@ export default function Filter({ values, cities, onChange }: FilterProps) {
             </label>
             <label className="filter-label">
                 <select
+                    id="filter-bedrooms"
+                    name="bedrooms"
                     className="filter-select"
                     value={values.bedrooms}
                     onChange={(e) =>

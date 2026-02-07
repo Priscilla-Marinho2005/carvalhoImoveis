@@ -15,14 +15,10 @@ export default function Navbar() {
     const [isPastHero, setIsPastHero] = useState(false)
 
     useEffect(() => {
-        const hero = document.querySelector(".hero")
-        if (!hero) return
-        const observer = new IntersectionObserver(
-            ([entry]) => setIsPastHero(!entry.isIntersecting),
-            { threshold: 0 }
-        )
-        observer.observe(hero)
-        return () => observer.disconnect()
+        const handleScroll = () => setIsPastHero(window.scrollY > 50)
+        handleScroll()
+        window.addEventListener("scroll", handleScroll, { passive: true })
+        return () => window.removeEventListener("scroll", handleScroll)
     }, [])
 
     const closeMenu = () => setIsMenuOpen(false)

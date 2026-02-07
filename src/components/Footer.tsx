@@ -57,7 +57,7 @@ export default function Footer() {
                         </li>
                         <li>
                             <BriefcaseBusiness size={18} className="footer-icon" aria-hidden />
-                            <a href={`https://wa.me/55${import.meta.env.VITE_WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="footer-fale-conosco">Fale Conosco</a>
+                            <a href={`https://wa.me/55${import.meta.env.VITE_WHATSAPP_NUMBER}`} target="_blank" rel="noopener noreferrer" className="footer-fale-conosco">Trabalhe Conosco</a>
                         </li>
                     </ul>
                 </div>

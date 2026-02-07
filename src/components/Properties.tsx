@@ -1,4 +1,5 @@
 import { useState, useMemo } from "react";
+import { Link } from "react-router-dom";
 import { MapPin, BedDouble, Bath, Square } from "lucide-react";
 import TitleSections from "./TitleSections";
 import Filter, { type FilterValues } from "./Filter";
@@ -72,12 +73,12 @@ export default function Properties() {
                                         {item.area} m²
                                     </span>
                                 </div>
-                                <a
-                                    href={item.link ?? "#"}
+                                <Link
+                                    to="/Properties"
                                     className="properties-card-btn"
                                 >
                                     Saiba Mais
-                                </a>
+                                </Link>
                             </div>
                         </article>
                     ))}

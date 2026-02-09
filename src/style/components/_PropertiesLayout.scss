@@ -1,4 +1,6 @@
 @use '../scss/variables' as *;
+@use "sass:color";
+
 
 .properties-layout {
     background-color: $color-secondary;
@@ -152,6 +154,84 @@
     box-sizing: border-box;
 }
 
+.properties-other {
+    background-color: #ffffff;
+    width: 100%;
+    box-sizing: border-box;
+
+    &--centered {
+        display: block;
+    }
+
+    &__container {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 1rem;
+        box-sizing: border-box;
+    }
+
+    &__inner {
+        text-align: center;
+        padding: 3.5rem 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    &__cta {
+        margin-top: 1rem;
+    }
+
+    &__btn {
+        display: inline-block;
+        padding: 0.85rem 1.25rem;
+        background: $color-primary;
+        color: $color-text-dark;
+        border: none;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: transform 0.18s, box-shadow 0.18s;
+
+        &:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        }
+    }
+
+    &__btn-wrap {
+        position: relative;
+        display: inline-block;
+    }
+
+    &__btn-shadow {
+        position: absolute;
+        left: -10%;
+        right: -10%;
+        top: 50%;
+        transform: translateY(-50%);
+        height: 56%;
+        border-radius: 10px;
+        background: rgba(0, 0, 0, 0.12);
+        filter: blur(12px);
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    &__btn {
+        position: relative;
+        z-index: 1;
+    }
+
+    @media (max-width: 700px) {
+        &__inner {
+            padding: 2.5rem 1rem;
+        }
+    }
+}
+
 .properties-main__content {
     margin-top: 2.5rem;
     margin-bottom: 2rem;
@@ -204,7 +284,7 @@
         align-items: center;
         gap: 0.5rem;
         padding: 1rem 0.75rem;
-        background: darken($color-secondary, 3%);
+        background: color.adjust($color-secondary, $lightness: -3%);
         border-radius: 8px;
     }
 
@@ -472,7 +552,7 @@
         align-items: center;
         gap: 0.5rem;
         padding: 1.25rem 1rem;
-        background: darken($color-secondary, 3%);
+        background: color.adjust($color-secondary, $lightness: -3%);
         border-radius: 8px;
     }
 

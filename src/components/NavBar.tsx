@@ -1,16 +1,13 @@
 import { useState, useEffect } from "react"
+import { useNavigate } from "react-router-dom"
 import { Menu, X } from "lucide-react"
 import { motion, AnimatePresence } from "motion/react"
 import logo from "/logo.jpeg"
 import { scrollToSection } from "../utils/scroll"
 import "../style/components/_navBar.scss"
 
-const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string, closeMenu?: () => void) => {
-    e.preventDefault()
-    scrollToSection(sectionId, closeMenu)
-}
-
 export default function Navbar() {
+    const navigate = useNavigate()
     const [isMenuOpen, setIsMenuOpen] = useState(false)
     const [isPastHero, setIsPastHero] = useState(false)
 
@@ -23,6 +20,29 @@ export default function Navbar() {
 
     const closeMenu = () => setIsMenuOpen(false)
     const toggleMenu = () => setIsMenuOpen((prev) => !prev)
+
+    const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string, closeMenuCb?: () => void) => {
+        e.preventDefault()
+
+        const element = document.getElementById(sectionId)
+        if (element) {
+            scrollToSection(sectionId, closeMenuCb)
+            return
+        }
+
+        // If element not on current page, navigate to home then scroll
+        navigate("/", { replace: false })
+        setTimeout(() => {
+            const el = document.getElementById(sectionId)
+            if (el) {
+                scrollToSection(sectionId, closeMenuCb)
+            } else {
+                // fallback to hash navigation
+                window.location.href = `/#${sectionId}`
+            }
+            if (closeMenuCb) closeMenuCb()
+        }, 120)
+    }
 
     return (
         <>

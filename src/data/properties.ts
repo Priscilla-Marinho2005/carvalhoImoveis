@@ -1,4 +1,5 @@
 import { getCloudinaryUrl } from "../config/cloudinary";
+import type { ImageItem, PlantaItem } from "../components/PropertiesLayout";
 
 export interface Property {
     id: string;
@@ -10,6 +11,12 @@ export interface Property {
     bathrooms: number;
     area: number;
     link?: string;
+    description?: string;
+    price?: string;
+    deliveryDate?: string;
+    whatsapp?: string;
+    carouselImages?: ImageItem[];
+    plantaData?: PlantaItem[];
 }
 
 export const properties: Property[] = [
@@ -92,6 +99,7 @@ export const properties: Property[] = [
         bedrooms: 3,
         bathrooms: 3,
         area: 68,
+        link: "/brisas-dos-nobres",
     },
     {
         id: "9",

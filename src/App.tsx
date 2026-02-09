@@ -8,6 +8,8 @@ import Companies from './components/Companies';
 import Footer from './components/Footer';
 
 import BrisasDosNobres from './pages/BrisasDosNobres';
+import DirecionalPaulista from './pages/DirecionalPaulista';
+import PropertyPage from './pages/PropertyPage';
 
 function App() {
   return (
@@ -28,6 +30,8 @@ function App() {
           }
         />
         <Route path="/brisas-dos-nobres" element={<BrisasDosNobres />} />
+        <Route path="/direcional-paulista" element={<DirecionalPaulista />} />
+        <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>
   );

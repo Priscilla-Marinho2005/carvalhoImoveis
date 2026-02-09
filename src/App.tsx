@@ -6,7 +6,8 @@ import Properties from './components/Properties';
 import Contacts from './components/Contacts';
 import Companies from './components/Companies';
 import Footer from './components/Footer';
-import PropertiesLayout from './components/PropertiesLayout';
+
+import BrisasDosNobres from './pages/BrisasDosNobres';
 
 function App() {
   return (
@@ -26,7 +27,7 @@ function App() {
             </>
           }
         />
-        <Route path="/Properties" element={<PropertiesLayout />} />
+        <Route path="/brisas-dos-nobres" element={<BrisasDosNobres />} />
       </Routes>
     </div>
   );

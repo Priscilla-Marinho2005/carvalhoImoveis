@@ -88,7 +88,7 @@ export default function VivaVidaSaoLorenco() {
                     "Bicicletário",
                     "Playground",
                 ]}
-                price="R$ 197.000,00"
+                price="A partir de R$ 197.000,00"
                 deliveryDate="Prazo de Entrega: Maio 2026"
                 carouselImages={carouselImages}
                 plantaData={plantaData}

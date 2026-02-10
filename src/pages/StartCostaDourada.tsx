@@ -43,7 +43,7 @@ const plantaData: PlantaItem[] = [
     }
 ];
 
-export default function ResidencialRealPrime() {
+export default function StartCostaDourada() {
     const navigate = useNavigate();
     const handleBack = useCallback(() => {
         navigate("/", { replace: false });
@@ -75,7 +75,7 @@ export default function ResidencialRealPrime() {
                     "Praça",
                     "Area de Jogos e Esportes"
                 ]}
-                price="R$ 245.000,00"
+                price="A partir de R$ 245.000,00"
                 deliveryDate="Prazo de Entrega: Em 1 Mês"
                 carouselImages={carouselImages}
                 plantaData={plantaData}

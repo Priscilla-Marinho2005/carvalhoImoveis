@@ -82,7 +82,7 @@ export default function ResidencialRealPrime() {
           "Playground",
           "Espaços Gourmet",
         ]}
-        price="R$ 250.000,00"
+        price="A partir de R$ 250.000,00"
         deliveryDate="Prazo de Entrega: Maio 2027"
         carouselImages={carouselImages}
         plantaData={plantaData}

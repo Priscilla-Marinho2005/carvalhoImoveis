@@ -55,6 +55,7 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 44.75,
+        link: "/start-costa-dourada2",
     },
     {
         id: "4",

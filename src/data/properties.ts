@@ -56,6 +56,8 @@ export const properties: Property[] = [
         bathrooms: 1,
         area: 44.75,
         link: "/start-costa-dourada2",
+        price: "R$ 225.000,00",
+        deliveryDate: "Prazo de Entrega: Em 36 Meses"
     },
     {
         id: "4",

@@ -258,7 +258,7 @@ export default function PropertiesLayout({
                             </ul>
                         </div>
                         <div className="properties-details__block properties-details__block--leisure">
-                            <h3 className="properties-details__block-title">ÁREAS DE LAZER</h3>
+                            <h3 className="properties-details__block-title">DIFERENCIAIS</h3>
                             <ul className="properties-details__leisure-list">
                                 {(leisureAreas ?? []).map((item, idx) => (
                                     <li key={idx}>{item}</li>

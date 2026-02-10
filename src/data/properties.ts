@@ -29,6 +29,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 42,
+        link: "/start-recife",
+        price: "R$ 211.000,00",
+        deliveryDate: "Prazo de Entrega: Em 2027"
     },
     {
         id: "2",
@@ -38,7 +41,10 @@ export const properties: Property[] = [
         city: "cabo",
         bedrooms: 2,
         bathrooms: 1,
-        area: 46.5,
+        area: 47.38,
+        link: "/start-costa-dourada",
+        price: "R$ 245.000,00",
+        deliveryDate: "Prazo de Entrega: Em 1 Mês"
     },
     {
         id: "3",
@@ -390,10 +396,13 @@ export const properties: Property[] = [
         id: "34",
         image: getCloudinaryUrl("v1770326603/empreendimentoVivaVidaSaoLorenco_la7nsj.jpg"),
         name: "Viva Vida São Lourenço",
-        location: "São Lourenço da Mata - PE",
+        location: "Nova Tiúma, São Lourenço da Mata - PE",
         city: "sao-lourenço-da-mata",
         bedrooms: 2,
         bathrooms: 1,
         area: 36.24,
+        link: "/viva-vida-sao-lorenco",
+        price: "R$ 197.000,00",
+        deliveryDate: "Prazo de Entrega: Maio 2026",
     }
 ];

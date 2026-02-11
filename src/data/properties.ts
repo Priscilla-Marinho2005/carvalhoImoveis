@@ -106,7 +106,10 @@ export const properties: Property[] = [
         city: "jaboatao",
         bedrooms: 2,
         bathrooms: 1,
-        area: 37.81,
+        area: 40.81,
+        link: "/bosque-das-acacias",
+        price: "A partir de R$ 202.000,00",
+        deliveryDate: "Prazo de Entrega: Setembro de 2028",
     },
     {
         id: "8",

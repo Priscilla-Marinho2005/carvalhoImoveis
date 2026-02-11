@@ -15,6 +15,7 @@ import StartCostaDourada2 from './pages/StartCostaDourada2';
 import BrisasDosNobres from './pages/BrisasDosNobres';
 import DirecionalPaulista from './pages/DirecionalPaulista';
 import AuroraDosPassaros from './pages/AuroraDosPassaros';
+import BosqueDasAcacias from './pages/BosqueDasAcacias';
 
 import VivaVidaSaoLorenco from './pages/VivaVidaSaoLorenco';
 import ResidencialRealPrime from './pages/ResidencialRealPrime';
@@ -42,6 +43,7 @@ function App() {
         <Route path="/start-costa-dourada" element={<StartCostaDourada />} />
         <Route path="/start-costa-dourada2" element={<StartCostaDourada2 />} />
         <Route path="/aurora-dos-passaros" element={<AuroraDosPassaros />} />
+        <Route path="/bosque-das-acacias" element={<BosqueDasAcacias />} />
         
         <Route path="/brisas-dos-nobres" element={<BrisasDosNobres />} />
         <Route path="/direcional-paulista" element={<DirecionalPaulista />} />

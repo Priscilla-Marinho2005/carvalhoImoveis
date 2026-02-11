@@ -132,8 +132,10 @@ export const properties: Property[] = [
         city: "recife",
         bedrooms: 3,
         bathrooms: 3,
-        area: 68,
+        area: 71.20,
         link: "/brisas-dos-nobres",
+        price: "A partir de R$ 430.000,00",
+        deliveryDate: "Prazo de Entrega: Setembro 2026",
     },
     {
         id: "10",

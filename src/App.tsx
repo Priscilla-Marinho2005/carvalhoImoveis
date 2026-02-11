@@ -43,12 +43,12 @@ function App() {
         <Route path="/start-recife" element={<StartRecife />} />
         <Route path="/start-costa-dourada" element={<StartCostaDourada />} />
         <Route path="/start-costa-dourada2" element={<StartCostaDourada2 />} />
+        <Route path="/direcional-paulista" element={<DirecionalPaulista />} />
         <Route path="/aurora-dos-passaros" element={<AuroraDosPassaros />} />
         <Route path="/bosque-das-acacias" element={<BosqueDasAcacias />} />
         <Route path="/botanik-torre" element={<BotanikTorre />} />
-        
         <Route path="/brisas-dos-nobres" element={<BrisasDosNobres />} />
-        <Route path="/direcional-paulista" element={<DirecionalPaulista />} />
+        
         <Route path="/viva-vida-sao-lorenco" element={<VivaVidaSaoLorenco />} />
         <Route path="/residencial-real-prime" element={<ResidencialRealPrime />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />

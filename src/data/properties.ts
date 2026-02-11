@@ -22,6 +22,19 @@ export interface Property {
 export const properties: Property[] = [
     {
         id: "1",
+        image: getCloudinaryUrl("v1770837207/patioHoriFachada_fexmxb.jpg"),
+        name: "Patio Hori",
+        location: "Caxangá, Recife - PE",
+        city: "recife",
+        bedrooms: 2,
+        bathrooms: 2,
+        area: 52.28,
+        link: "/patio-hori",
+        price: "R$ 295.000,00",
+        deliveryDate: "Prazo de Entrega: Julho de 2028"
+    },
+    {
+        id: "2",
         image: getCloudinaryUrl("v1770326815/empreendimentoStartRecife_qfyekj.jpg"),
         name: "Condomínio Start Recife",
         location: "Guabiraba, Recife - PE",
@@ -34,7 +47,7 @@ export const properties: Property[] = [
         deliveryDate: "Prazo de Entrega: Em 2027"
     },
     {
-        id: "2",
+        id: "3",
         image: getCloudinaryUrl("v1770326804/StartCostaDouradaGuarita_psiyam.jpg"),
         name: "Start Costa Dourada",
         location: "Cabo de Santo Agostinho - PE",
@@ -47,7 +60,7 @@ export const properties: Property[] = [
         deliveryDate: "Prazo de Entrega: Em 1 Mês"
     },
     {
-        id: "3",
+        id: "4",
         image: getCloudinaryUrl("v1770326809/startCostaDourada2Portaria_d2iyva.png"),
         name: "Condomínio Start Costa Dourada II",
         location: "Cabo de Santo Agostinho - PE",
@@ -60,7 +73,7 @@ export const properties: Property[] = [
         deliveryDate: "Prazo de Entrega: Em 36 Meses"
     },
     {
-        id: "4",
+        id: "5",
         image: getCloudinaryUrl("v1770326728/direcionalPaulista_b6amo2.jpg"),
         name: "Direcional Paulista",
         location: "Maranguape I, Paulista - PE",
@@ -73,7 +86,7 @@ export const properties: Property[] = [
         deliveryDate: "Prazo de Entrega: Dezembro de 2028",
     },
     {
-        id: "5",
+        id: "6",
         image: getCloudinaryUrl("/v1770326635/empreendimentoAuroraDosPassaros_vdadki.jpg"),
         name: "Aurora dos Passaros",
         location: "Aurora, Paulista - PE",
@@ -86,7 +99,7 @@ export const properties: Property[] = [
         deliveryDate: "Prazo de Entrega: Dezembro de 2028",
     },
     {
-        id: "6",
+        id: "7",
         image: getCloudinaryUrl("v1770326653/empreendimentoBosqueDasAcacias_p5zg4x.jpg"),
         name: "Bosque das Acácias",
         location: "Dois Carneiros - Jab. dos Guararapes",
@@ -96,7 +109,7 @@ export const properties: Property[] = [
         area: 37.81,
     },
     {
-        id: "7",
+        id: "8",
         image: getCloudinaryUrl("v1770326674/empreendimentoBotanikTorre_fwmjkx.jpg"),
         name: "Botanik Torre",
         location: "Torre, Recife - PE",
@@ -106,7 +119,7 @@ export const properties: Property[] = [
         area: 76.45,
     },
     {
-        id: "8",
+        id: "9",
         image: getCloudinaryUrl("v1770326692/empreendimentoBrisaDosNobres_kcaqav.jpg"),
         name: "Brisa dos Nobres",
         location: "Cordeiro, Recife - PE",
@@ -117,7 +130,7 @@ export const properties: Property[] = [
         link: "/brisas-dos-nobres",
     },
     {
-        id: "9",
+        id: "10",
         image: getCloudinaryUrl("v1770326700/empreendimentoBrisasDeIgarassu_xvj9cf.webp"),
         name: "Brisas de Igarassu",
         location: "Santa Luzia, Igarassu - PE",
@@ -127,7 +140,7 @@ export const properties: Property[] = [
         area: 40.40,
     },
     {
-        id: "10",
+        id: "11",
         image: getCloudinaryUrl("v1770326705/candeiasGardenPiscina_vnqoqq.jpg"),
         name: "Candeias Garden",
         location: "Candeias, Jab. dos Guararapes - PE",
@@ -137,7 +150,7 @@ export const properties: Property[] = [
         area: 40.28,
     },
     {
-        id: "11",
+        id: "12",
         image: getCloudinaryUrl("v1770326708/CittaSanMartin_s9swhk.jpg"),
         name: "Citta San Martin",
         location: "San Martin, Recife - PE",
@@ -147,7 +160,7 @@ export const properties: Property[] = [
         area: 34.73,
     },
     {
-        id: "12",
+        id: "13",
         image: getCloudinaryUrl("v1770326717/CondominioRioCapibaribe_vkvbnp.jpg"),
         name: "Condomínio Rio Capibaribe",
         location: "Capibaribe, São Lourenço da Mata - PE",
@@ -157,7 +170,7 @@ export const properties: Property[] = [
         area: 57.81,
     },
     {
-        id: "13",
+        id: "14",
         image: getCloudinaryUrl("v1770326726/empreendimentoConquistaJaboatao_i9r3fs.jpg"),
         name: "Conquista Jaboatão",
         location: "Sucupira - Jab. dos Guararapes - PE",
@@ -167,7 +180,7 @@ export const properties: Property[] = [
         area: 36.24,
     },
     {
-        id: "14",
+        id: "15",
         image: getCloudinaryUrl("v1770326731/empreendimentoLikeBoaVista_bmd9f0.png"),
         name: "Like Boa Vista",
         location: "Santo Amaro, Recife - PE",
@@ -177,7 +190,7 @@ export const properties: Property[] = [
         area: 42.66,
     },
     {
-        id: "15",
+        id: "16",
         image: getCloudinaryUrl("v1770326736/empreendimentoMada_bmlh8h.webp"),
         name: "Mada Studios",
         location: "Madalena, Recife - PE",
@@ -187,7 +200,7 @@ export const properties: Property[] = [
         area: 26,
     },
     {
-        id: "16",
+        id: "17",
         image: getCloudinaryUrl("v1770326740/moradaBeberibe_lsyiln.jpg"),
         name: "Morada Beberibe",
         location: "Dois Unidos, Zona Norte, Recife - PE",
@@ -197,7 +210,7 @@ export const properties: Property[] = [
         area: 36,
     },
     {
-        id: "17",
+        id: "18",
         image: getCloudinaryUrl("v1770326744/moradaCapibaribe2_l8wwau.jpg"),
         name: "Morada Capibaribe II",
         location: "Dois Unidos, Recife - PE",
@@ -207,7 +220,7 @@ export const properties: Property[] = [
         area: 48.62,
     },
     {
-        id: "18",
+        id: "19",
         image: getCloudinaryUrl("v1770326757/nascenteDoCapibaribe_wrisce.jpg"),
         name: "Nascente do Capibaribe",
         location: "Parq. Capibaribe, São Lourenço da Mata",
@@ -217,7 +230,7 @@ export const properties: Property[] = [
         area: 57.81,
     },
     {
-        id: "19",
+        id: "20",
         image: getCloudinaryUrl("v1770326768/empreendimentoPacoDeco_vcchu7.jpg"),
         name: "Paço Decó",
         location: "Madalena, Recife - PE",
@@ -227,7 +240,7 @@ export const properties: Property[] = [
         area: 108,
     },
     {
-        id: "20",
+        id: "21",
         image: getCloudinaryUrl("v1770326777/empreendimentoPatioNattiu_of87jn.jpg"),
         name: "Patio Nattú",
         location: "Caxangá, Recife - PE",
@@ -237,7 +250,7 @@ export const properties: Property[] = [
         area: 45.26,
     },
     {
-        id: "21",
+        id: "22",
         image: getCloudinaryUrl("v1770326783/empreendimentoPatioSolare_r3p0ow.jpg"),
         name: "Patio Solare",
         location: "Imbiribeira, Recife - PE",
@@ -247,7 +260,7 @@ export const properties: Property[] = [
         area: 49.11,
     },
     {
-        id: "22",
+        id: "23",
         image: getCloudinaryUrl("v1770326789/PremierResidence_tuwzyt.jpg"),
         name: "Premier Residence",
         location: "Iputinga, Recife- PE",
@@ -257,7 +270,7 @@ export const properties: Property[] = [
         area: 37.95,
     },
     {
-        id: "23",
+        id: "24",
         image: getCloudinaryUrl("v1770326793/empreendimentoRealPrime_hheams.jpg"),
         name: "Residencial Real Prime",
         location: "Santa Mônica, Camaragibe - PE",
@@ -267,7 +280,7 @@ export const properties: Property[] = [
         area: 40.28,
     },
     {
-        id: "24",
+        id: "25",
         image: getCloudinaryUrl("v1770326797/empreendimentoRooftopOlindaPrime_okl7cm.jpg"),
         name: "Rooftop Olinda Prime",
         location: "Jardim Atlântico, Olinda - PE",
@@ -277,7 +290,7 @@ export const properties: Property[] = [
         area: 39.78,
     },
     {
-        id: "25",
+        id: "26",
         image: getCloudinaryUrl("v1770326821/empreendimentoTivo_f527q9.jpg"),
         name: "Tivo Studio",
         location: "Aflitos, Recife - PE",
@@ -287,7 +300,7 @@ export const properties: Property[] = [
         area: 25.86,
     },
     {
-        id: "26",
+        id: "27",
         image: getCloudinaryUrl("v1770326825/empreendimentoTorresDeOlinda_vimrf6.jpg"),
         name: "Torres de Olinda",
         location: "Jardim Brasil, Olinda - PE",
@@ -297,7 +310,7 @@ export const properties: Property[] = [
         area: 45.46,
     },
     {
-        id: "27",
+        id: "28",
         image: getCloudinaryUrl("v1770326520/valeCaxanga_muiwc0.jpg"),
         name: "Vale Caxangá",
         location: "Várzea, Recife - PE",
@@ -307,7 +320,7 @@ export const properties: Property[] = [
         area: 61.53,
     },
     {
-        id: "28",
+        id: "29",
         image: getCloudinaryUrl("v1770326529/empreendimentoVarzeaPrime_v13ypy.jpg"),
         name: "Varzea Prime",
         location: "Varzea, Recife - PE",
@@ -317,7 +330,7 @@ export const properties: Property[] = [
         area: 46.45,
     },
     {
-        id: "29",
+        id: "30",
         image: getCloudinaryUrl("v1770326536/vilaDasPalmeiras_rotubu.jpg"),
         name: "Vila das Palmeiras",
         location: "Maranguape II, Paulista - PE",
@@ -327,7 +340,7 @@ export const properties: Property[] = [
         area: 60.05,
     },
     {
-        id: "30",
+        id: "31",
         image: getCloudinaryUrl("v1770326542/vistaDoGolf_tficg4.jpg"),
         name: "Vista do Golf",
         location: "Várzea, Zona Norte, Recife - PE",
@@ -337,7 +350,7 @@ export const properties: Property[] = [
         area: 36.70,
     },
     {
-        id: "31",
+        id: "32",
         image: getCloudinaryUrl("v1770326546/vivaCasaAmarela_fotora.jpg"),
         name: "Viva Casa Amarela",
         location: "Vasco da Gama, Recife - PE",
@@ -347,7 +360,7 @@ export const properties: Property[] = [
         area: 36.50,
     },
     {
-        id: "32",
+        id: "33",
         image: getCloudinaryUrl("v1770326554/empreendimentoVivaVidaJardimBotanico_iecfpy.jpg"),
         name: "Viva Vida Jardim Botânico",
         location: "Curado III, Jab. dos Guararapes - PE",
@@ -357,7 +370,7 @@ export const properties: Property[] = [
         area: 36.24,
     },
     {
-        id: "33",
+        id: "34",
         image: getCloudinaryUrl("v1770326598/vivaVivaPimavera_leoqch.jpg"),
         name: "Viva Vida Primavera",
         location: "Nova Tiúma, São Lourenço da Mata - PE",
@@ -367,7 +380,7 @@ export const properties: Property[] = [
         area: 36,
     },
     {
-        id: "34",
+        id: "35",
         image: getCloudinaryUrl("v1770326603/empreendimentoVivaVidaSaoLorenco_la7nsj.jpg"),
         name: "Viva Vida São Lourenço",
         location: "Nova Tiúma, São Lourenço da Mata - PE",

@@ -6,7 +6,9 @@ import Properties from './components/Properties';
 import Contacts from './components/Contacts';
 import Companies from './components/Companies';
 import Footer from './components/Footer';
+import PropertyPage from './pages/PropertyPage';
 
+import PatioHori from './pages/PatioHori';
 import StartRecife from './pages/StartRecife';
 import StartCostaDourada from './pages/StartCostaDourada';
 import StartCostaDourada2 from './pages/StartCostaDourada2';
@@ -14,7 +16,6 @@ import BrisasDosNobres from './pages/BrisasDosNobres';
 import DirecionalPaulista from './pages/DirecionalPaulista';
 import AuroraDosPassaros from './pages/AuroraDosPassaros';
 
-import PropertyPage from './pages/PropertyPage';
 import VivaVidaSaoLorenco from './pages/VivaVidaSaoLorenco';
 import ResidencialRealPrime from './pages/ResidencialRealPrime';
 
@@ -36,7 +37,8 @@ function App() {
             </>
           }
         />
-        <Route path="/start-recife" element={<StartRecife />} />+
+        <Route path="/patio-hori" element={<PatioHori />} />
+        <Route path="/start-recife" element={<StartRecife />} />
         <Route path="/start-costa-dourada" element={<StartCostaDourada />} />
         <Route path="/start-costa-dourada2" element={<StartCostaDourada2 />} />
         <Route path="/aurora-dos-passaros" element={<AuroraDosPassaros />} />

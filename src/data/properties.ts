@@ -172,6 +172,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 34.73,
+        link: "/citta-san-martin",
+        price: "A partir de R$ 220.000,00",
+        deliveryDate: "Prazo de Entrega: Em 2028",
     },
     {
         id: "13",

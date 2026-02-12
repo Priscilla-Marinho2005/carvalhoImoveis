@@ -145,7 +145,10 @@ export const properties: Property[] = [
         city: "igarassu",
         bedrooms: 2,
         bathrooms: 1,
-        area: 40.40,
+        area: 47.25,
+        link: "/brisas-de-igarassu",
+        price: "A partir de R$ 199.000,00",
+        deliveryDate: "Prazo de Entrega: Novembro de 2026",
     },
     {
         id: "11",

@@ -159,6 +159,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 40.28,
+        link: "/candeias-garden",
+        price: "A partir de R$ 211.000,00",
+        deliveryDate: "Prazo de Entrega: Outubro de 2028",
     },
     {
         id: "12",

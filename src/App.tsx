@@ -14,6 +14,7 @@ import StartCostaDourada from './pages/StartCostaDourada';
 import StartCostaDourada2 from './pages/StartCostaDourada2';
 import BrisasDosNobres from './pages/BrisasDosNobres';
 import BrisasDeIgarassu from './pages/BrisasDeIgarassu';
+import CandeiasGarden from './pages/CandeiasGarden';
 import DirecionalPaulista from './pages/DirecionalPaulista';
 import AuroraDosPassaros from './pages/AuroraDosPassaros';
 import BosqueDasAcacias from './pages/BosqueDasAcacias';
@@ -50,6 +51,7 @@ function App() {
         <Route path="/botanik-torre" element={<BotanikTorre />} />
         <Route path="/brisas-dos-nobres" element={<BrisasDosNobres />} />
         <Route path="/brisas-de-igarassu" element={<BrisasDeIgarassu />} />
+        <Route path="/candeias-garden" element={<CandeiasGarden />} />
         
         <Route path="/viva-vida-sao-lorenco" element={<VivaVidaSaoLorenco />} />
         <Route path="/residencial-real-prime" element={<ResidencialRealPrime />} />

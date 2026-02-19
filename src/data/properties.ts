@@ -198,6 +198,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 36.24,
+        link: "/conquista-jaboatao",
+        price: "A partir de R$ 212.000,00",
+        deliveryDate: "Prazo de Entrega: Dezembro 2027",
     },
     {
         id: "15",

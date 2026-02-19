@@ -24,6 +24,7 @@ import BotanikTorre from './pages/BotanikTorre';
 import ConquistaJaboatão from './pages/ConquistaJaboatão';
 import VivaVidaSaoLorenco from './pages/VivaVidaSaoLorenco';
 import ResidencialRealPrime from './pages/ResidencialRealPrime';
+import LikeBoaVista from './pages/LikeBoaVista';
 
 function App() {
   return (
@@ -59,6 +60,7 @@ function App() {
         <Route path="/viva-vida-sao-lorenco" element={<VivaVidaSaoLorenco />} />
         <Route path="/residencial-real-prime" element={<ResidencialRealPrime />} />
         <Route path="/conquista-jaboatao" element={<ConquistaJaboatão />} />
+        <Route path="/like-boa-vista" element={<LikeBoaVista />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

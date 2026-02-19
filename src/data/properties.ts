@@ -211,6 +211,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 42.66,
+        link: "/like-boa-vista",
+        price: "A partir de R$ 305.000,00",
+        deliveryDate: "Prazo de Entrega: 36 Meses",
     },
     {
         id: "16",

@@ -184,7 +184,10 @@ export const properties: Property[] = [
         city: "sao-lourenço-da-mata",
         bedrooms: 2,
         bathrooms: 1,
-        area: 57.81,
+        area: 56.38,
+        link: "/condominio-rio-capibaribe",
+        price: "A partir de R$ 200.500,00",
+        deliveryDate: "Prazo de Entrega: Dezembro de 2026",
     },
     {
         id: "14",

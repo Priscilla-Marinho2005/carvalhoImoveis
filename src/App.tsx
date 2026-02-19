@@ -25,6 +25,7 @@ import ConquistaJaboatão from './pages/ConquistaJaboatão';
 import VivaVidaSaoLorenco from './pages/VivaVidaSaoLorenco';
 import ResidencialRealPrime from './pages/ResidencialRealPrime';
 import LikeBoaVista from './pages/LikeBoaVista';
+import MadaStudios from './pages/MadaStudios';
 
 function App() {
   return (
@@ -61,6 +62,7 @@ function App() {
         <Route path="/residencial-real-prime" element={<ResidencialRealPrime />} />
         <Route path="/conquista-jaboatao" element={<ConquistaJaboatão />} />
         <Route path="/like-boa-vista" element={<LikeBoaVista />} />
+        <Route path="/mada-studios" element={<MadaStudios />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

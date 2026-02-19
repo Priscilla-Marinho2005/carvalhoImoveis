@@ -224,6 +224,9 @@ export const properties: Property[] = [
         bedrooms: 1,
         bathrooms: 1,
         area: 26,
+        link: "/mada-studios",
+        price: "A partir de R$ 275.000,00",
+        deliveryDate: "Prazo de Entrega: Setembro de 2027",
     },
     {
         id: "17",

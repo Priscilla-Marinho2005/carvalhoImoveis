@@ -88,7 +88,7 @@ const plantaData: PlantaItem[] = [
     },
 ];
 
-export default function ConquistaJaboatão() {
+export default function LikeBoaVista() {
     const navigate = useNavigate();
     const handleBack = useCallback(() => {
         navigate("/", { replace: false });
@@ -102,7 +102,7 @@ export default function ConquistaJaboatão() {
         <>
             <Navbar />
             <PropertiesLayout
-                title="Conquista Jaboatão"
+                title="Like Boa Vista"
                 location="R. do Príncipe, 120, Boa Vista, Recife - PE"
                 description="O Like Boa Vista combina a praticidade do centro com o conforto de um condomínio completo. Apartamentos de 2 quartos com varanda, em plantas tipo ou térreo (Torres A e B). Diferenciais como academia, gazebo gourmet, área pet, quadra, coworking e piscina para quem busca viver bem no coração do Recife."
                 locationDescription="No bairro Boa Vista, um dos mais tradicionais e centrais de Recife, o empreendimento está a poucos minutos do Shopping Boa Vista, da Estação BRT, da UNICAP e do IMP. Localização privilegiada com infraestrutura consolidada e fácil acesso a tudo."

@@ -289,6 +289,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 2,
         area: 45.26,
+        link: "/patio-nattu",
+        price: "A partir de R$ 285.000,00",
+        deliveryDate: "Prazo de Entrega: Agosto de 2027",
     },
     {
         id: "22",

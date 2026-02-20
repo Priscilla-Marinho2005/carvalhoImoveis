@@ -30,6 +30,7 @@ import MoradaBeberibe from './pages/MoradaBeberibe';
 import MoradaCapibaribe2 from './pages/MoradaCapibaribe2';
 import NascenteDoCapibaribe from './pages/NascenteDoCapibaribe';
 import PacoDeco from './pages/PacoDeco';
+import PatioNattu from './pages/PatioNattu';
 
 function App() {
   return (
@@ -50,6 +51,7 @@ function App() {
           }
         />
         <Route path="/patio-hori" element={<PatioHori />} />
+        <Route path="/patio-nattu" element={<PatioNattu />} />
         <Route path="/start-recife" element={<StartRecife />} />
         <Route path="/start-costa-dourada" element={<StartCostaDourada />} />
         <Route path="/start-costa-dourada2" element={<StartCostaDourada2 />} />

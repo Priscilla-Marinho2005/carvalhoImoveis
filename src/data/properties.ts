@@ -237,6 +237,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 36,
+        link: "/morada-beberibe",
+        price: "A partir de R$ 230.000,00",
+        deliveryDate: "Prazo de Entrega: Em 27 Meses",
     },
     {
         id: "18",

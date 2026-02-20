@@ -263,6 +263,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 57.81,
+        link: "/nascente-do-capibaribe",
+        price: "A partir de R$ 190.000,00",
+        deliveryDate: "Prazo de Entrega: Dezembro de 2026",
     },
     {
         id: "20",

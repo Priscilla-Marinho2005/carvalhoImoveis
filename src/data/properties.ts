@@ -300,8 +300,11 @@ export const properties: Property[] = [
         location: "Imbiribeira, Recife - PE",
         city: "recife",
         bedrooms: 2,
-        bathrooms: 1,
+        bathrooms: 2,
         area: 49.11,
+        link: "/patio-solare",
+        price: "A partir de R$ 350.000,00",
+        deliveryDate: "Prazo de Entrega: Junho de 2028",
     },
     {
         id: "23",

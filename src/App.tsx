@@ -31,6 +31,7 @@ import MoradaCapibaribe2 from './pages/MoradaCapibaribe2';
 import NascenteDoCapibaribe from './pages/NascenteDoCapibaribe';
 import PacoDeco from './pages/PacoDeco';
 import PatioNattu from './pages/PatioNattu';
+import PatioSolare from './pages/PatioSolare';
 
 function App() {
   return (
@@ -73,6 +74,7 @@ function App() {
         <Route path="/morada-capibaribe2" element={<MoradaCapibaribe2 />} />  
         <Route path="/nascente-do-capibaribe" element={<NascenteDoCapibaribe />} />
         <Route path="/paco-deco" element={<PacoDeco />} />
+        <Route path="/patio-solare" element={<PatioSolare />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

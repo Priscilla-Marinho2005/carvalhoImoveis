@@ -276,6 +276,9 @@ export const properties: Property[] = [
         bedrooms: 3,
         bathrooms: 4,
         area: 108,
+        link: "/paco-deco",
+        price: "A partir de R$ 1.164.000,00",
+        deliveryDate: "Prazo de Entrega: Setembro de 2027",
     },
     {
         id: "21",

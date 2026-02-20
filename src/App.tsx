@@ -29,6 +29,7 @@ import MadaStudios from './pages/MadaStudios';
 import MoradaBeberibe from './pages/MoradaBeberibe';
 import MoradaCapibaribe2 from './pages/MoradaCapibaribe2';
 import NascenteDoCapibaribe from './pages/NascenteDoCapibaribe';
+import PacoDeco from './pages/PacoDeco';
 
 function App() {
   return (
@@ -69,6 +70,7 @@ function App() {
         <Route path="/morada-beberibe" element={<MoradaBeberibe />} />
         <Route path="/morada-capibaribe2" element={<MoradaCapibaribe2 />} />  
         <Route path="/nascente-do-capibaribe" element={<NascenteDoCapibaribe />} />
+        <Route path="/paco-deco" element={<PacoDeco />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

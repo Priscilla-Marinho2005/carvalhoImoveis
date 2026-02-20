@@ -27,6 +27,7 @@ import ResidencialRealPrime from './pages/ResidencialRealPrime';
 import LikeBoaVista from './pages/LikeBoaVista';
 import MadaStudios from './pages/MadaStudios';
 import MoradaBeberibe from './pages/MoradaBeberibe';
+import MoradaCapibaribe2 from './pages/MoradaCapibaribe2';
 
 function App() {
   return (
@@ -65,6 +66,7 @@ function App() {
         <Route path="/like-boa-vista" element={<LikeBoaVista />} />
         <Route path="/mada-studios" element={<MadaStudios />} />
         <Route path="/morada-beberibe" element={<MoradaBeberibe />} />
+        <Route path="/morada-capibaribe2" element={<MoradaCapibaribe2 />} />  
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

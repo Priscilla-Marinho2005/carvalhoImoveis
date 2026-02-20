@@ -249,7 +249,10 @@ export const properties: Property[] = [
         city: "recife",
         bedrooms: 2,
         bathrooms: 1,
-        area: 48.62,
+        area: 36,
+        link: "/morada-capibaribe2",
+        price: "A partir de R$ 220.000,00",
+        deliveryDate: "Prazo de Entrega: Em 2027",
     },
     {
         id: "19",

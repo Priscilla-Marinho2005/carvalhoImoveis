@@ -365,8 +365,11 @@ export const properties: Property[] = [
         location: "Jardim Brasil, Olinda - PE",
         city: "olinda",
         bedrooms: 2,
-        bathrooms: 1,
+        bathrooms: 2,
         area: 45.46,
+        link: "/torres-de-olinda",
+        price: "A partir de R$ 278.000,00",
+        deliveryDate: "Prazo de Entrega: Abril 2026",
     },
     {
         id: "28",

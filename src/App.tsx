@@ -35,6 +35,7 @@ import PatioSolare from './pages/PatioSolare';
 import PremierResidence from './pages/PremierResidence';
 import RooftopOlindaPrime from './pages/RooftopOlindaPrime';
 import TivoStudio from './pages/TivoStudio';
+import TorresDeOlinda from './pages/TorresDeOlinda';
 
 function App() {
   return (
@@ -81,6 +82,7 @@ function App() {
         <Route path="/premier-residence" element={<PremierResidence />} />
         <Route path="/rooftop-olinda-prime" element={<RooftopOlindaPrime />} />
         <Route path="/tivo-studio" element={<TivoStudio />} />
+        <Route path="/torres-de-olinda" element={<TorresDeOlinda />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

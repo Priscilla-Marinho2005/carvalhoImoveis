@@ -353,7 +353,10 @@ export const properties: Property[] = [
         city: "recife",
         bedrooms: 1,
         bathrooms: 1,
-        area: 25.86,
+        area: 20.74,
+        link: "/tivo-studio",
+        price: "A partir de R$ 269.000,00",
+        deliveryDate: "Prazo de Entrega: Agosto 2027",
     },
     {
         id: "27",

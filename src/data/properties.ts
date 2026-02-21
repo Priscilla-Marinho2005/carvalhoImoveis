@@ -328,6 +328,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 40.28,
+        link: "/residencial-real-prime",
+        price: "A partir de R$ 250.000,00",
+        deliveryDate: "Prazo de Entrega: Maio de 2027",
     },
     {
         id: "25",

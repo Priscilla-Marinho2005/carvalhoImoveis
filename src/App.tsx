@@ -33,6 +33,7 @@ import PacoDeco from './pages/PacoDeco';
 import PatioNattu from './pages/PatioNattu';
 import PatioSolare from './pages/PatioSolare';
 import PremierResidence from './pages/PremierResidence';
+import RooftopOlindaPrime from './pages/RooftopOlindaPrime';
 
 function App() {
   return (
@@ -77,6 +78,7 @@ function App() {
         <Route path="/paco-deco" element={<PacoDeco />} />
         <Route path="/patio-solare" element={<PatioSolare />} />
         <Route path="/premier-residence" element={<PremierResidence />} />
+        <Route path="/rooftop-olinda-prime" element={<RooftopOlindaPrime />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

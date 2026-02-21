@@ -341,6 +341,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 39.78,
+        link: "/rooftop-olinda-prime",
+        price: "A partir de R$ 205.000,00",
+        deliveryDate: "Prazo de Entrega: Junho 2028",
     },
     {
         id: "26",

@@ -29,7 +29,7 @@ const plantaData: PlantaItem[] = [
     }
 ];
 
-export default function StartCostaDourada() {
+export default function RooftopOlindaPrime() {
     const navigate = useNavigate();
     const handleBack = useCallback(() => {
         navigate("/", { replace: false });

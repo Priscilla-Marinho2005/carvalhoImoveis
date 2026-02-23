@@ -432,6 +432,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 36.50,
+        link: "/viva-casa-amarela",
+        price: "A partir de R$ 220.000,00",
+        deliveryDate: "Prazo de Entrega: Em 2027",
     },
     {
         id: "33",

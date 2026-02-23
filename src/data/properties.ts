@@ -406,6 +406,9 @@ export const properties: Property[] = [
         bedrooms: 3,
         bathrooms: 2,
         area: 60.05,
+        link: "/vila-das-palmeiras",
+        price: "A partir de R$ 245.000,00",
+        deliveryDate: "Prazo de Entrega: Dezembro de 2025",
     },
     {
         id: "31",

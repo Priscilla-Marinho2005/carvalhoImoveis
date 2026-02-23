@@ -68,7 +68,8 @@ export default function BosqueDasAcacias() {
             <Navbar />
             <PropertiesLayout
                 title="Bosque das Acácias"
-                location="Rua das Oliveiras, 155 - Dois Carneiros, Jab. dos Guararapes - PE"
+                location="Rua das Oliveiras, 155 - Dois Carneiros, Jaboatão dos Guararapes - PE"
+                locationUrl={"https://maps.app.goo.gl/b4m8HbbUCSSaqNka7"}
                 description="Empreendimento com unidades de 2 quartos e 1 banheiro, em plantas Com Garden, Com Varanda ou Sem Varanda. Infraestrutura completa de lazer: piscina, salão de festas, sala de ginástica, redário, playground, churrasqueira, campinho, bicicletário e área pet."
                 locationDescription="Localizado em Dois Carneiros, Jaboatão dos Guararapes, com fácil acesso ao Terminal Integrado, Hospital e Escolas."
                 locationHighlights={[

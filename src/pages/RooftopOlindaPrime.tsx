@@ -45,6 +45,7 @@ export default function RooftopOlindaPrime() {
             <PropertiesLayout
                 title="Rooftop Olinda Prime"
                 location="R. Rodizita, 390a - Jardim Atlântico, Olinda - PE"
+                locationUrl={"https://maps.app.goo.gl/bLYXhtCC8AreuVPEA"}
                 description="Condomínio vertical com rooftop exclusivo: apartamentos de 2 quartos, academia, coworking, área gourmet e piscina. Conforto e praticidade em Olinda."
                 locationDescription="Situado no Jardim Atlântico, em Olinda, com fácil acesso ao Shopping Patteo Olinda, hospitais e principais vias da região metropolitana."
                 locationHighlights={[

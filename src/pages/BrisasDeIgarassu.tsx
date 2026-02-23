@@ -68,6 +68,7 @@ export default function BrisasDeIgarassu() {
         <PropertiesLayout
             title="Brisas de Igarassu"
             location="Alameda dos Otis, S/N, Santa Luzia, Igarassu - PE"
+                locationUrl={"https://maps.app.goo.gl/QgWqAYStR3qPTHuh9"}
             description="Apartamentos de 40,40 m² com 2 quartos e 1 banheiro, em um condomínio completo com áreas de lazer. Localização privilegiada em Santa Luzia, com acesso rápido à BR-101 e todo o conforto que sua família merece."
             locationDescription="Situado em Santa Luzia, bairro em expansão de Igarassu, o empreendimento fica a poucos minutos da BR-101 e conecta-se facilmente ao Recife e demais cidades da região metropolitana. Comércio, escolas e serviços próximos garantem o dia a dia prático."
             locationHighlights={[

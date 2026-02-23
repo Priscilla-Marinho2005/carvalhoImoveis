@@ -55,6 +55,7 @@ export default function PremierResidence() {
             <PropertiesLayout
                 title="Premier Residence"
                 location="Rua Lago Verde, 151, Iputinga - Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/ZrHzZt3xans6X9gQA"}
                 description="O Premier Residence oferece apartamentos de 48,25 m² a 49,11 m² com 2 quartos, 1 banheiro e opção com ou sem varanda. Condomínio com piscina adulto e infantil, salão de festas, academia, quadra, espaço kids e playground — conforto e lazer na Iputinga."
                 locationDescription="Na Iputinga, na Rua Lago Verde, o empreendimento fica próximo ao Mercadinho Iputinga, ao Hospital Barão de Lucena e à Escola Luz do Saber. Bairro residencial da Zona Oeste com boa infraestrutura, tranquilidade e acesso facilitado às principais vias de Recife."
                 locationHighlights={[

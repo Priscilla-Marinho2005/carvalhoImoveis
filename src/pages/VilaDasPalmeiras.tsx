@@ -59,6 +59,7 @@ export default function VilaDasPalmeiras() {
             <PropertiesLayout
                 title="Vila das Palmeiras"
                 location="Maranguape II, Paulista - PE"
+                locationUrl={"https://maps.app.goo.gl/sU8VBBCYEYpPtS8Y7"}
                 description="Condomínio com apartamentos de 2 quartos (43 a 46 m²), varanda e área de lazer completa: piscina, área pet, coworking, churrasqueira, mini campo, pista de cooper, playground e salão de festas. Bicicletário e portaria com guarita para sua segurança."
                 locationDescription="Na Rua Ministro Mário Andreaza, coração da Várzea, com fácil acesso à TI TIP, supermercados e Hospital das Clínicas a poucos minutos. Região consolidada de Recife com ótima oferta de serviços e transporte."
                 locationHighlights={[

@@ -65,7 +65,8 @@ export default function CandeiasGarden() {
         <Navbar />
         <PropertiesLayout
             title="Candeias Garden"
-            location="Rua Nova Friburgo, Candeias, Jaboatão dos Guararapes - PE"
+            location="R. Cel. Kléber de Andrade, 1720 - Candeias, Jaboatão dos Guararapes - PE"
+                locationUrl={"https://maps.app.goo.gl/a49pUhpM4FaASqzC8"}
             description="Apartamentos de 40,28 m² com 2 quartos e 1 banheiro em Candeias, a poucos minutos da praia. Condomínio com áreas de lazer completas — piscina, salão de festas, academia e muito mais — para o dia a dia da sua família."
             locationDescription="Candeias é um dos bairros mais valorizados de Jaboatão dos Guararapes, com praias próximas, comércio variado e boa infraestrutura. Transporte público, escolas e supermercados facilitam o cotidiano e garantem qualidade de vida."
             locationHighlights={[

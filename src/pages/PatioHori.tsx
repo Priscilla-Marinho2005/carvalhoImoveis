@@ -67,6 +67,7 @@ export default function PatioHori() {
         <PropertiesLayout
             title="Patio Hori"
             location="Caxangá, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/63y28EfPd5KBEumf8"}
             description="O Patio Hori fica próximo à UPA da Caxangá, oferece todo o conforto e comodidade que você precisa para uma vida com mais qualidade."
             locationDescription="Caxangá é um bairro em crescimento, com ótima infraestrutura urbana e fácil acesso às principais vias da região."
             locationHighlights={[

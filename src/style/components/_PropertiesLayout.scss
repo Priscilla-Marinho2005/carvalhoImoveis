@@ -514,6 +514,16 @@
         color: $color-gray;
         font-size: 0.95rem;
         margin-bottom: 0.5rem;
+
+        &-link {
+            color: inherit;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+
+            &:hover {
+                color: $color-yellow;
+            }
+        }
     }
 
     &__icon {

@@ -46,6 +46,7 @@ export default function TivoStudio() {
             <PropertiesLayout
                 title="Tivo Studio"
                 location="R. Teles Júnior, 16 - Aflitos, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/etS9vFbqouqXMPVH6"}
                 description="Estúdios compactos e funcionais no coração dos Aflitos, com coworking, academia, lavanderia, minimarket, piscina, rooftop e spa. Ideal para quem busca praticidade e estilo de vida moderno."
                 locationDescription="No bairro dos Aflitos, região valorizada de Recife, próximo à Universidade Católica e ao comércio local, com excelente acesso ao transporte público."
                 locationHighlights={[

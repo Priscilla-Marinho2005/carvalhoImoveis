@@ -42,6 +42,7 @@ export default function VistaDoGolf() {
             <PropertiesLayout
                 title="Vista do Golf"
                 location="R. Emíliano Braga, 1069 - Várzea - Zona Norte, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/fHuSr1e6brC84UMF7"}
                 description="Condomínio residencial na Várzea com apartamentos de 2 quartos e unidades. Completa área de lazer com academia, salão de festas, playground e espaço pet."
                 locationDescription="Na Rua Emíliano Braga, região da Várzea — Zona Norte de Recife, com acesso facilitado a comércio, serviços e principais vias da cidade."
                 locationHighlights={[

@@ -56,6 +56,7 @@ export default function TorresDeOlinda() {
             <PropertiesLayout
                 title="Torres de Olinda"
                 location="Av. Transamazônica - Jardim Brasil, Olinda - PE"
+                locationUrl={"https://maps.app.goo.gl/hy23BqFx88eGAK7k9"}
                 description="Empreendimento com unidades de 2 quartos e 2 banheiros, em opções com garden ou tipo. Completa área de lazer com piscina, praça de jogos, fitness, gazebo, playground e redário."
                 locationDescription="Localizado no Jardim Brasil, Olinda, na Av. Transamazônica, com fácil acesso a academias, supermercados e universidades."
                 locationHighlights={[

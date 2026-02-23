@@ -54,6 +54,7 @@ export default function DirecionalPaulista() {
       <PropertiesLayout
         title="Direcional Paulista"
         location="Maranguape I, Paulista - PE"
+                locationUrl={"https://maps.app.goo.gl/pE77sVjJ3Ddqyhh5A"}
         description="Direcional Paulista é um empreendimento pensado para quem busca praticidade e conforto em Maranguape I. Unidades de 2 quartos com opções de planta com garden e planta tipo."
         locationDescription="Maranguape I, Paulista - bairro em crescimento com boa infraestrutura e acesso rápido às vias principais."
         locationHighlights={[

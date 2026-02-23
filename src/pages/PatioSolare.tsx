@@ -61,6 +61,7 @@ export default function PatioSolare() {
         <PropertiesLayout
             title="Patio Solare"
             location="R. Professsor Pedro Augusto Carneiro Leão, 13 - Imbiribeira, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/49XjSTYyyNPPmNwDA"}
             description="O Patio Solare oferece apartamentos de 48,25 m² a 49,11 m² com 2 quartos, 2 banheiros e opção com varanda. Condomínio completo com piscina adulto e infantil, salão de festas, academia, spa, mini campo, brinquedoteca, churrasqueira, redário e self market — lazer e bem-estar na Imbiribeira."
             locationDescription="Na Imbiribeira, na R. Professor Pedro Augusto Carneiro Leão, o empreendimento fica próximo ao Colégio CGE, ao Shopping Recife e à Praia de Boa Viagem. Bairro consolidado da Zona Sul com excelente infraestrutura, comércio e fácil acesso às principais vias."
             locationHighlights={[

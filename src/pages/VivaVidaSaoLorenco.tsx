@@ -73,6 +73,7 @@ export default function VivaVidaSaoLorenco() {
             <PropertiesLayout
                 title="Viva Vida São Lourenço"
                 location="Nova Tiúma, São Lourenço da Mata - PE"
+                locationUrl={"https://maps.app.goo.gl/MoUE8LHhV2uZ9TWc9"}
                 description="Empreendimento com unidades de 2 quartos e opções PCD. Ótima infraestrutura de lazer e segurança."
                 locationDescription="Localizado em Nova Tiúma, com fácil acesso a comércios e serviços locais."
                 locationHighlights={[

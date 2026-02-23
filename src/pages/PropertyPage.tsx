@@ -32,6 +32,7 @@ export default function PropertyPage() {
     <PropertiesLayout
       title={property.name}
       location={property.location}
+      locationUrl={property.location ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(property.location)}` : undefined}
       description={property.description ?? ""}
       locationDescription={property.description ?? property.location ?? ""}
       locationHighlights={property.location ? [property.location] : []}

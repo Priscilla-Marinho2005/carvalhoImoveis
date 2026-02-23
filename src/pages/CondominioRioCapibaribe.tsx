@@ -58,6 +58,7 @@ export default function CondominioRioCapibaribe() {
         <PropertiesLayout
             title="Condomínio Rio Capibaribe"
             location="R. Expedicionário Constantino Avelino de Sá, Capibaribe, São Lourenço da Mata - PE"
+                locationUrl={"https://maps.app.goo.gl/HEUF43v2KXX9Du9Y8"}
             description="Apartamentos de 56,38 m² com 2 quartos e 1 banheiro em Capibaribe. Piscina, salão de festas, quadra de areia, playground, churrasqueira, academia, sistema de energia solar no condomínio, reduzindo custos e trazendo sustentabilidade para o dia a dia."
             locationDescription="Em Capibaribe, São Lourenço da Mata, o empreendimento fica em área com boa infraestrutura e acesso às principais vias da Região Metropolitana. Hospital Maria Vitória, Atacadão e escolas como o Colégio Várzea Fria ficam próximos, facilitando o cotidiano das famílias."
             locationHighlights={[

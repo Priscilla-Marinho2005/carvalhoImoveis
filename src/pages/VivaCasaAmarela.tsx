@@ -45,6 +45,7 @@ export default function VistaDoGolf() {
             <PropertiesLayout
                 title="Vista do Golf"
                 location="Rua Luiz Cesário de Melo, 55 - Vasco da Gama, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/rs8bZdBwiuD6HQ8r5"}
                 description="Condomínio residencial em Casa Amarela com apartamentos de 2 quartos. Área de lazer completa com churrascaria, salão de festas, playground, play pet, espaço funcional e oficina."
                 locationDescription="Na Rua Luiz Cesário de Melo, região do Vasco da Gama — Casa Amarela, Zona Norte de Recife, com fácil acesso a comércio, serviços e principais vias da cidade."
                 locationHighlights={[

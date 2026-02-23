@@ -44,7 +44,8 @@ export default function StartRecife() {
             <Navbar />
             <PropertiesLayout
                 title="Condomínio Start Recife"
-                location="Estrada da Mumbeca, Guabiraba,  Recife - PE"
+                location="Estrada da Mumbeca, Guabiraba, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/ksm7EX7x7iywrgKD7"}
                 description="Empreendimento com 2 quartos, opções com varanda. Projetado para oferecer conforto e lazer."
                 locationDescription="Localizado em Recife, com fácil acesso a comércios e transporte."
                 locationHighlights={[

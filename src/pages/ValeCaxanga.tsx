@@ -65,6 +65,7 @@ export default function ValeCaxanga() {
             <PropertiesLayout
                 title="Vale Caxanga Golf Club"
                 location="R. Caxangá Ágape, 4643 - Várzea, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/NWCavtLAnaWUgaKg8"}
                 description="Condomínio de alto padrão com apartamentos de 2 quartos (47 a 61 m²), opções PCD e ampla área de lazer: piscina, academia, coworking, brinquedoteca, churrasqueira, quadra e pet place. Portaria com guarita e infraestrutura completa."
                 locationDescription="Na região da Várzea, próximo ao Caxangá, com excelente conectividade, supermercados, hospitais e academia a poucos minutos. Zona consolidada de Recife com fácil acesso ao centro e principais vias."
                 locationHighlights={[

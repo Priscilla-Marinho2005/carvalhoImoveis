@@ -59,6 +59,7 @@ export default function BotanikTorre() {
         <PropertiesLayout
             title="Botanik Torre"
             location="R. Real da Torre, 1130 - Torre, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/b4m8HbbUCSSaqNka7"}
             description="O Botanik Torre fica próximo à UPA da Caxangá, oferece todo o conforto e comodidade que você precisa para uma vida com mais qualidade."
             locationDescription="Torre é um bairro em crescimento, com ótima infraestrutura urbana e fácil acesso às principais vias da região."
             locationHighlights={[

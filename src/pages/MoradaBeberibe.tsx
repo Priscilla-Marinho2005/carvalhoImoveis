@@ -99,6 +99,7 @@ export default function MoradaBeberibe() {
             <PropertiesLayout
                 title="Morada Beberibe"
                 location="Av. Arlindo dos Oito Baixos, s/n - Dois Unidos - Zona Norte - Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/1WAkP2kiroyToL6aA"}
                 description="O Morada Beberibe oferece apartamentos de 36 m² com 2 quartos e 1 banheiro, nas plantas Varanda ou Sem Varanda. Condomínio completo com piscina, espaço fitness, churrasqueira, playground, Pet Place e área de lazer — o equilíbrio ideal entre conforto e praticidade na Zona Norte."
                 locationDescription="Em Dois Unidos, bairro em expansão da Zona Norte de Recife, o empreendimento fica na Av. Arlindo dos Oito Baixos, com acesso fácil ao Novo Atacarejo, Upinha e academias da região. Área residencial com crescimento imobiliário e boa infraestrutura."
                 locationHighlights={[

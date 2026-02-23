@@ -87,6 +87,7 @@ export default function VivaVidaPrimavera() {
             <PropertiesLayout
                 title="Viva Vida Primavera"
                 location="Nova Tiúma, São Lourenço da Mata - PE"
+                locationUrl={"https://maps.app.goo.gl/NsgbkA6djvXVJbcf7"}
                 description="Condomínio com apartamentos de 36 m² em planta tipo, térreo garden e studio, com opção PCD. Área de lazer completa: piscina, salão de festas, redário, quadra, praça, playground, lounge, churrasqueira, car wash, bicicletário, área pet, área de jogos e área fitness. Praticidade e lazer no mesmo lugar."
                 locationDescription="Em Nova Tiúma, São Lourenço da Mata, região em expansão com excelente infraestrutura. Próximo ao Atacadão, Hospital Maria Vitória e à Escola Conde Pereira Carneiro. Ótima conexão com Recife e cidades vizinhas para quem busca qualidade de vida com preço acessível."
                 locationHighlights={[

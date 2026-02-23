@@ -43,7 +43,8 @@ export default function StartCostaDourada2() {
             <Navbar />
             <PropertiesLayout
                 title="Condomínio Start Costa Dourada II"
-                location="Ibimirim, s/n, Garapu, Cabo De Santo Agostinho -PE"
+                location="Ibimirim, s/n, Garapu, Cabo De Santo Agostinho - PE"
+                locationUrl={"https://maps.app.goo.gl/RNeWGzrJj97ZedXu8"}
                 description="Empreendimento com 2 quartos, opções sem varanda. Projetado para oferecer conforto e lazer."
                 locationDescription="Localizado no Cabo de Santo Agostinho, com fácil acesso a comércios e transporte."
                 locationHighlights={[

@@ -116,6 +116,7 @@ export default function MadaStudios() {
             <PropertiesLayout
                 title="Mada Studios"
                 location="R. Real da Torre, 479, Madalena - Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/9ChxdX8quRCYoBHk8"}
                 description="O Mada Studios é o projeto ideal para quem busca moradia inteligente e compacta. Studios de 26 m² com plantas Zirpoli, Padrão e Flatzz. Condomínio completo com academia, coworking, espaço gourmet, self market, sala de jogos, piscina e lavanderia compartilhada — tudo pensado para o dia a dia moderno na Madalena."
                 locationDescription="Na Madalena, bairro universitário e boêmio de Recife, o empreendimento fica próximo ao Beerdock, ao Hospital de Ávila e à Praça Eça de Queiroz. Região pulsante com ótima oferta de comércio, serviços e lazer, com fácil acesso às principais vias da cidade."
                 locationHighlights={[

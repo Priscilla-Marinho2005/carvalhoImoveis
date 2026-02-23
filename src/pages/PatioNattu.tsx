@@ -50,6 +50,7 @@ export default function PatioNattu() {
         <PropertiesLayout
             title="Patio Nattú"
             location="R. Adelmar Lafaiete, 16 - Caxangá, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/S3gsGtUDiy4KehhD8"}
             description="O Patio Nattú oferece apartamentos de 45,26 m² com 2 quartos, 2 banheiros e varanda. Condomínio completo com piscina adulto e infantil, salão de festas, academia, campo de areia, food truck, bicicletário e self market — lazer e praticidade no Caxangá."
             locationDescription="No Caxangá, na R. Adelmar Lafaiete, o empreendimento fica próximo ao Caxangá Golf Club, à Academia Being Fitness e ao Novo Atacarejo Várzea. Bairro em crescimento com boa infraestrutura urbana e fácil acesso às principais vias da região."
             locationHighlights={[

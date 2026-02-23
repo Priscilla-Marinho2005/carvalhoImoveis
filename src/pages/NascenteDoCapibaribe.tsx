@@ -51,6 +51,7 @@ export default function NascenteDoCapibaribe() {
         <PropertiesLayout
             title="Nascente do Capibaribe"
             location="R. Vinte e Nove-A, 3 - A1/3 - Parque Capibaribe, São Lourenço da Mata - PE"
+                locationUrl={"https://maps.app.goo.gl/1b7pfjn2dc22YVQQ6"}
             description="O Nascente do Capibaribe oferece apartamentos de 50,69 m² a 57,81 m², com 2 quartos, 1 banheiro e varanda. Condomínio com piscina adulto e infantil e áreas de lazer — opção de moradia em São Lourenço da Mata com ótimo custo-benefício."
             locationDescription="No Parque Capibaribe, em São Lourenço da Mata, o empreendimento fica na R. Vinte e Nove-A, próximo ao Hospital e Maternidade Petronila Campos, ao Novo Atacarejo e à Escola Municipal Clodoaldo Gomes de Araújo. Região residencial com boa infraestrutura e acesso facilitado."
             locationHighlights={[

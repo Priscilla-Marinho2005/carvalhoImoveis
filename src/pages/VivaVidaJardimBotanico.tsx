@@ -73,6 +73,7 @@ export default function VivaVidaJardimBotanico() {
             <PropertiesLayout
                 title="Viva Vida Jardim Botânico"
                 location="Av. Santa luzia, 536 – Curado III , Jaboatão dos Guararapes - PE"
+                locationUrl={"https://maps.app.goo.gl/Qun9JLGqx6JTmjQT6"}
                 description="Condomínio completo com apartamentos de 2 quartos e opções acessíveis PCD. Área de lazer ampla com piscina, quadra, churrascaria, salão de festas, varandas, academia, bicicletário, playground e praças. Segurança e infraestrutura de qualidade."
                 locationDescription="Situado no Curado III, em Jaboatão dos Guararapes, com fácil acesso à Av. Santa Luzia. Região em crescimento, próxima a comércios, serviços de saúde, escolas e transporte público."
                 locationHighlights={[

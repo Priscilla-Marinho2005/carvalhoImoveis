@@ -59,6 +59,7 @@ export default function StartCostaDourada() {
             <PropertiesLayout
                 title="Condomínio Start Costa Dourada"
                 location="Av. Almirante Paulo Moreira, Garapu, Cabo de Santo Agostinho - PE"
+                locationUrl={"https://maps.app.goo.gl/PHrwmwpzAGJEH1hZ6"}
                 description="Empreendimento com 2 quartos, opções sem varanda. Projetado para oferecer conforto e lazer."
                 locationDescription="Localizado no Cabo de Santo Agostinho, com fácil acesso a comércios e transporte."
                 locationHighlights={[

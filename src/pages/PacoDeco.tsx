@@ -89,6 +89,7 @@ export default function PacoDeco() {
             <PropertiesLayout
                 title="Paço Decó"
                 location="R. Real da Torre, 479 - Madalena, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/9ChxdX8quRCYoBHk8"}
                 description="O Paço Decó oferece apartamentos de alto padrão de 108 m², com 2 ou 3 quartos e 4 banheiros, em diversas plantas. Condomínio exclusivo com piscina e prainha, hidromassagem, academia, self market, gazebos, salão de festas, depósito para e-commerce e estacionamento com pontos de recarga — refinamento na Madalena."
                 locationDescription="Na Madalena, bairro nobre e boêmio de Recife, o empreendimento fica na R. Real da Torre, próximo ao Hospital De Ávila, ao Colégio Equipe e ao Mercado da Madalena. Região consolidada com excelente oferta de comércio, serviços e lazer, com fácil acesso ao centro da cidade."
                 locationHighlights={[

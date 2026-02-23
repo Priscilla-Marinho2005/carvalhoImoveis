@@ -68,6 +68,7 @@ export default function CittaSanMartin() {
         <PropertiesLayout
             title="Citta San Martin"
             location="R. Comendador Queirós de Oliveira, 220 - San Martin, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/jTimtPznFGWZmwgSA"}
             description="Apartamentos a partir de 33,62 m² com 2 quartos e 1 banheiro em San Martin. Condomínio com piscina, salão de festas, cine room e áreas de lazer para toda a família, em uma região privilegiada do Recife."
             locationDescription="San Martin é um bairro consolidado da Zona Norte do Recife, com fácil acesso à UFPE, ao Hospital da Mulher e aos principais corredores de transporte. Comércio, serviços e infraestrutura completos no entorno."
             locationHighlights={[

@@ -21,6 +21,7 @@ export type PlantaItem = {
 export interface PropertiesLayoutProps {
     title: string;
     location: string;
+    locationUrl?: string;
     description: string;
     locationDescription: string;
     locationHighlights: string[];
@@ -38,6 +39,7 @@ export interface PropertiesLayoutProps {
 export default function PropertiesLayout({
     title,
     location,
+    locationUrl,
     description,
     locationDescription,
     locationHighlights,
@@ -197,7 +199,13 @@ export default function PropertiesLayout({
                     <section className="properties-details">
                         <p className="properties-details__location">
                             <MapPin size={18} aria-hidden className="properties-details__icon" />
-                            {location}
+                            {locationUrl ? (
+                                <a href={locationUrl} target="_blank" rel="noopener noreferrer" className="properties-details__location-link">
+                                    {location}
+                                </a>
+                            ) : (
+                                location
+                            )}
                         </p>
                         <h2 className="properties-details__title">{title}</h2>
                         <p className="properties-details__description">{description}</p>

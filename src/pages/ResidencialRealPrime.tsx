@@ -68,6 +68,7 @@ export default function ResidencialRealPrime() {
       <PropertiesLayout
         title="Residencial Real Prime"
         location="Rua Maranguape, 516. Santa Mônica, Camaragibe - PE"
+                locationUrl={"https://maps.app.goo.gl/zg6WdhAy8wHA4rff8"}
         description="Empreendimento com 2 quartos, opções com área privativa e varanda. Projetado para oferecer conforto e lazer."
         locationDescription="Localizado em Santa Mônica, com fácil acesso a comércios e transporte."
         locationHighlights={[

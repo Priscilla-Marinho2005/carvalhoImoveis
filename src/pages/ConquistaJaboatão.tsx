@@ -134,6 +134,7 @@ export default function ConquistaJaboatão() {
             <PropertiesLayout
                 title="Conquista Jaboatão"
                 location="Via Principal, 459, Sucupira - Jaboatão dos Guararapes"
+                locationUrl={"https://maps.app.goo.gl/cPrhSgAnPAdPdz1j8"}
                 description="O Conquista Jaboatão entrega o melhor da vida em condomínio: apartamentos de 2 quartos em um projeto completo com piscina, área fitness, churrasqueira e pet place. Escolha entre plantas com garden, tipo ou adaptada (PCD) e viva com conforto e praticidade em Jaboatão dos Guararapes."
                 locationDescription="Localizado no Sucupira, uma das regiões mais valorizadas de Jaboatão dos Guararapes, o empreendimento oferece excelente infraestrutura urbana, proximidade com hospitais, terminais de transporte e fácil acesso às principais vias da Região Metropolitana do Recife."
                 locationHighlights={[

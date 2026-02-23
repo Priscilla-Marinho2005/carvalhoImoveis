@@ -70,6 +70,7 @@ export default function BrisasDosNobres() {
         <PropertiesLayout
             title="Brisa dos Nobres"
             location="R. Des. Virgílio de Sá Pereira, 567 - Cordeiro, Recife - PE"
+            locationUrl={"https://maps.app.goo.gl/rExv3Lvyjv1DuUSG7"}
             description="O Brisa dos Nobres combina localização estratégica com praticidade no dia a dia. O empreendimento está cercado por escolas, supermercados, farmácias e comércio diversificado — tudo que sua família precisa ao alcance."
             locationDescription="O Cordeiro é um bairro tradicional e consolidado do Recife, com infraestrutura completa e ótima conectividade. Ruas arborizadas, transporte público acessível e proximidade com as principais vias da região garantem praticidade e qualidade de vida."
             locationHighlights={[

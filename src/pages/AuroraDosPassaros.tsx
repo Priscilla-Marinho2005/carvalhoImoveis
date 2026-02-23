@@ -59,6 +59,7 @@ export default function AuroraDosPassaros() {
             <PropertiesLayout
                 title="Aurora dos Passaros"
                 location="Via Local D - Aurora, Paulista - PE"
+                locationUrl={`https://maps.app.goo.gl/y9HBNc6c5JKj43Fv8`}
                 description="Empreendimento com 2 quartos, opções com varandas e com jardins. Projetado para oferecer conforto e lazer."
                 locationDescription="Localizado na Paulista, com fácil acesso a comércios e transporte."
                 locationHighlights={[

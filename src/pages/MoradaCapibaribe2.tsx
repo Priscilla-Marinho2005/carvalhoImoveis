@@ -47,6 +47,7 @@ export default function MoradaCapibaribe2() {
             <PropertiesLayout
                 title="Morada Capibaribe II"
                 location="Dois Unidos, Recife - PE"
+                locationUrl={"https://maps.app.goo.gl/5gxA3hWh5mGZgNTj7"}
                 description="O Morada Capibaribe II oferece apartamentos de 36 m² com 2 quartos e 1 banheiro. Condomínio completo com piscina adulto e infantil, salão de festas, brinquedoteca, quadra, academia, oficina, churrasqueira e Pet Place — estrutura pensada para toda a família em Dois Unidos."
                 locationDescription="Em Dois Unidos, região da Zona Norte de Recife, o empreendimento fica próximo ao Hospital Agamenon Magalhães, ao Novo Atacarejo e à Escola de Referência em ensino médio de Beberibe. Bairro em desenvolvimento com boa oferta de serviços e acesso viário."
                 locationHighlights={[

@@ -419,6 +419,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 36.70,
+        link: "/vista-do-golf",
+        price: "A partir de R$ 232.376,00",
+        deliveryDate: "Prazo de Entrega: Em 18 Meses",
     },
     {
         id: "32",

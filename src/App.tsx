@@ -39,6 +39,7 @@ import TorresDeOlinda from './pages/TorresDeOlinda';
 import ValeCaxanga from './pages/ValeCaxanga';
 import VarzeaPrime from './pages/VarzeaPrime';
 import VilaDasPalmeiras from './pages/VilaDasPalmeiras';
+import VistaDoGolf from './pages/VistaDoGolf';
 
 function App() {
   return (
@@ -89,6 +90,7 @@ function App() {
         <Route path="/vale-caxanga" element={<ValeCaxanga />} />
         <Route path="/varzea-prime" element={<VarzeaPrime />} />
         <Route path="/vila-das-palmeiras" element={<VilaDasPalmeiras />} />
+        <Route path="/vista-do-golf" element={<VistaDoGolf />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

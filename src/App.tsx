@@ -41,6 +41,7 @@ import VarzeaPrime from './pages/VarzeaPrime';
 import VilaDasPalmeiras from './pages/VilaDasPalmeiras';
 import VistaDoGolf from './pages/VistaDoGolf';
 import VivaCasaAmarela from './pages/VivaCasaAmarela';
+import VivaVidaJardimBotanico from './pages/VivaVidaJardimBotanico';
 
 function App() {
   return (
@@ -93,6 +94,7 @@ function App() {
         <Route path="/vila-das-palmeiras" element={<VilaDasPalmeiras />} />
         <Route path="/vista-do-golf" element={<VistaDoGolf />} />
         <Route path="/viva-casa-amarela" element={<VivaCasaAmarela />} />
+        <Route path="/viva-vida-jardim-botanico" element={<VivaVidaJardimBotanico />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

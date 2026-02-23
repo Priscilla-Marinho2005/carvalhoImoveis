@@ -445,6 +445,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 36.24,
+        link: "/viva-vida-jardim-botanico",
+        price: "A partir de R$ 203.700,00",
+        deliveryDate: "Prazo de Entrega: Maio 2027",
     },
     {
         id: "34",

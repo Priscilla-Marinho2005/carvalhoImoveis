@@ -381,8 +381,8 @@ export const properties: Property[] = [
         bathrooms: 2,
         area: 61.53,
         link: "/vale-caxanga",
-        price: "A partir de R$ 278.000,00",
-        deliveryDate: "Prazo de Entrega: Abril 2026",
+        price: "A partir de R$ 319.000,00",
+        deliveryDate: "Prazo de Entrega: Em 2029",
     },
     {
         id: "29",
@@ -393,6 +393,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 46.45,
+        link: "/varzea-prime",
+        price: "A partir de R$ 221.990,00",
+        deliveryDate: "Prazo de Entrega: Setembro de 2028",
     },
     {
         id: "30",

@@ -380,6 +380,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 2,
         area: 61.53,
+        link: "/vale-caxanga",
+        price: "A partir de R$ 278.000,00",
+        deliveryDate: "Prazo de Entrega: Abril 2026",
     },
     {
         id: "29",

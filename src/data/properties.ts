@@ -458,6 +458,9 @@ export const properties: Property[] = [
         bedrooms: 2,
         bathrooms: 1,
         area: 36,
+        link: "/viva-vida-primavera",
+        price: "A partir de R$ 181.900,00",
+        deliveryDate: "Prazo de Entrega: Dezembro de 2028",
     },
     {
         id: "35",

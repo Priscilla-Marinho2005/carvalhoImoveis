@@ -42,6 +42,7 @@ import VilaDasPalmeiras from './pages/VilaDasPalmeiras';
 import VistaDoGolf from './pages/VistaDoGolf';
 import VivaCasaAmarela from './pages/VivaCasaAmarela';
 import VivaVidaJardimBotanico from './pages/VivaVidaJardimBotanico';
+import VivaVidaPrimavera from './pages/VivaVidaPrimavera';
 
 function App() {
   return (
@@ -95,6 +96,7 @@ function App() {
         <Route path="/vista-do-golf" element={<VistaDoGolf />} />
         <Route path="/viva-casa-amarela" element={<VivaCasaAmarela />} />
         <Route path="/viva-vida-jardim-botanico" element={<VivaVidaJardimBotanico />} />
+        <Route path="/viva-vida-primavera" element={<VivaVidaPrimavera />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

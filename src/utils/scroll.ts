@@ -1,5 +1,3 @@
-import { animate } from "motion";
-
 /**
  * Faz scroll suave até uma seção usando animação do Motion.
  * @param targetId - ID do elemento (ex: "inicio", "sobre")
@@ -9,13 +7,9 @@ export function scrollToSection(targetId: string, onComplete?: () => void): void
     const element = document.getElementById(targetId);
     if (!element) return;
 
-    const startY = window.scrollY;
-    const targetY = element.getBoundingClientRect().top + startY;
+    element.scrollIntoView({ behavior: "smooth", block: "start" });
 
-    animate(startY, targetY, {
-        duration: 0.8,
-        ease: [0.25, 0.46, 0.45, 0.94],
-        onUpdate: (value) => window.scrollTo(0, value),
-        onComplete,
-    });
+    if (onComplete) {
+        setTimeout(() => onComplete(), 800);
+    }
 }

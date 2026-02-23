@@ -1,6 +1,6 @@
 import '../style/components/_Companies.scss';
 import { getCloudinaryUrl } from "../config/cloudinary";
-import { motion } from "motion/react";
+import * as m from "motion/react-m";
 
 const LOGOS = [
     { id: 'ACLF', src: "v1770332083/logoACLF_ikixvu.png", alt: 'Logo ACLF', title: 'Logo ACLF' },
@@ -29,7 +29,7 @@ export default function Companies() {
             <h2 id='companies-title'>CONSTRUTORAS PARCEIRAS</h2>
 
             <div className="companies-content">
-                <motion.div
+                <m.div
                     className="companies-track"
                     animate={{ x: ['0%', '-50%'] }}
                     transition={{
@@ -40,14 +40,14 @@ export default function Companies() {
                     }}
                 >
                     {[...LOGOS, ...LOGOS].map((logo, index) => (
-                        <motion.img
+                        <m.img
                             key={`${logo.id}-${index}`}
                             src={getCloudinaryUrl(logo.src)}
                             alt={logo.alt}
                             title={logo.title}
                         />
                     ))}
-                </motion.div>
+                </m.div>
             </div>
         </section>
     );

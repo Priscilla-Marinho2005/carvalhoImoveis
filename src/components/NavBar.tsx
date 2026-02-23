@@ -1,7 +1,8 @@
 import { useState, useEffect } from "react"
 import { useNavigate } from "react-router-dom"
 import { Menu, X } from "lucide-react"
-import { motion, AnimatePresence } from "motion/react"
+import * as m from "motion/react-m";
+import { AnimatePresence } from "motion/react"
 import logo from "/logo.jpeg"
 import { scrollToSection } from "../utils/scroll"
 import "../style/components/_navBar.scss"
@@ -71,7 +72,7 @@ export default function Navbar() {
                     aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
                 >
                     <AnimatePresence mode="wait">
-                        <motion.span
+                        <m.span
                             key={isMenuOpen ? "close" : "open"}
                             initial={{ opacity: 0, rotate: -90 }}
                             animate={{ opacity: 1, rotate: 0 }}
@@ -80,7 +81,7 @@ export default function Navbar() {
                             className="menu-toggle-icon"
                         >
                             {isMenuOpen ? <X size={28} /> : <Menu size={28} />}
-                        </motion.span>
+                        </m.span>
                     </AnimatePresence>
                 </button>
             </header>
@@ -88,7 +89,7 @@ export default function Navbar() {
             <AnimatePresence>
                 {isMenuOpen && (
                     <>
-                        <motion.div
+                        <m.div
                             key="menu-overlay"
                             className="menu-overlay"
                             onClick={closeMenu}
@@ -98,7 +99,7 @@ export default function Navbar() {
                             transition={{ duration: 0.25 }}
                             aria-hidden="true"
                         />
-                        <motion.div
+                        <m.div
                             key="menu-drawer"
                             className="menu-drawer"
                             initial={{ x: "100%" }}
@@ -125,7 +126,7 @@ export default function Navbar() {
                             <div className="menu-drawer-cta">
                                 <a href="#contato" onClick={(e) => handleNavClick(e, "contato", closeMenu)}>Fale Conosco</a>
                             </div>
-                        </motion.div>
+                        </m.div>
                     </>
                 )}
             </AnimatePresence>

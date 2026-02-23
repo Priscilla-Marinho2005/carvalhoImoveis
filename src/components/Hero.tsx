@@ -1,6 +1,6 @@
 import Navbar from "./NavBar";
 import { MapPin } from "lucide-react";
-import { motion } from "motion/react";
+import * as m from "motion/react-m";
 import { getCloudinaryUrl } from "../config/cloudinary";
 import '../../src/style/components/_hero.scss';
 
@@ -74,28 +74,28 @@ export default function Hero() {
                 </div>
 
                 <div className="hero-images">
-                    <motion.img
+                    <m.img
                         src={getCloudinaryUrl("v1770326692/empreendimentoBrisaDosNobres_kcaqav.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326692/empreendimentoBrisaDosNobres_kcaqav.jpg"}
                         alt="Brisas Dos Nobres"
                         title="Brisas Dos Nobres"
                         className="hero-img-1"
                         {...motionImg1}
                     />
-                    <motion.img
+                    <m.img
                         src={getCloudinaryUrl("v1770326804/StartCostaDouradaGuarita_psiyam.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326804/StartCostaDouradaGuarita_psiyam.jpg"}
                         alt="Start Costa Dourada"
                         title="Start Costa Dourada"
                         className="hero-img-2"
                         {...motionImg2}
                     />
-                    <motion.img
+                    <m.img
                         src={getCloudinaryUrl("v1770326731/empreendimentoLikeBoaVista_bmd9f0.png") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326731/empreendimentoLikeBoaVista_bmd9f0.png"}
                         alt="Like Boa Vista"
                         title="Like Boa Vista"
                         className="hero-img-3"
                         {...motionImg3}
                     />
-                    <motion.img
+                    <m.img
                         src={getCloudinaryUrl("v1770326815/empreendimentoStartRecife_qfyekj.jpg") || "https://res.cloudinary.com/dkgjwrjpv/image/upload/v1770326815/empreendimentoStartRecife_qfyekj.jpg"}
                         alt="Start Recife"
                         title="Start Recife"

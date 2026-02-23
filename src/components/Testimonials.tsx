@@ -1,6 +1,7 @@
 import { useState, useCallback } from "react";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
-import { AnimatePresence, motion } from "motion/react";
+import * as m from "motion/react-m";
+import { AnimatePresence } from "motion/react";
 import TitleSections from "./TitleSections";
 import { testimonials } from "../data/testimonials";
 import "../style/components/_Testimonials.scss";
@@ -54,7 +55,7 @@ export default function Testimonials() {
                     <div className="testimonials-card">
                         <div className="testimonials-card-slider">
                             <AnimatePresence mode="wait" initial={false} custom={direction}>
-                                <motion.div
+                                <m.div
                                     key={active}
                                     custom={direction}
                                     variants={slideVariants}
@@ -95,7 +96,7 @@ export default function Testimonials() {
                                             </button>
                                         </div>
                                     </div>
-                                </motion.div>
+                                </m.div>
                             </AnimatePresence>
                         </div>
                         <div className="testimonials-card-dots">

@@ -1,7 +1,8 @@
 import { useState, useCallback, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { ChevronLeft, ChevronRight, MapPin, Square, BedDouble, Bath, Sun } from "lucide-react";
-import { motion, AnimatePresence } from "motion/react";
+import * as m from "motion/react-m";
+import { AnimatePresence } from "motion/react";
 import { getCloudinaryUrl } from "../config/cloudinary";
 import "../style/components/_PropertiesLayout.scss";
 import TitleSections from "./TitleSections";
@@ -148,7 +149,7 @@ export default function PropertiesLayout({
                     </button>
                     <div className="properties-carousel__viewport">
                         <AnimatePresence mode="wait" custom={direction} initial={false}>
-                            <motion.div
+                            <m.div
                                 key={currentIndex}
                                 custom={direction}
                                 variants={slideVariants}
@@ -163,7 +164,7 @@ export default function PropertiesLayout({
                                     title={carousel[currentIndex % carousel.length].alt}
                                     draggable={false}
                                 />
-                            </motion.div>
+                            </m.div>
                         </AnimatePresence>
 
                         <div className="properties-carousel__footer">
@@ -326,7 +327,7 @@ export default function PropertiesLayout({
                                     </button>
                                     <div className="properties-planta__viewport">
                                         <AnimatePresence mode="wait" custom={plantDirection} initial={false}>
-                                            <motion.div
+                                            <m.div
                                                 key={plantIndex}
                                                 custom={plantDirection}
                                                 variants={slideVariants}
@@ -341,7 +342,7 @@ export default function PropertiesLayout({
                                                     title={plantas[plantIndex].alt}
                                                     draggable={false}
                                                 />
-                                            </motion.div>
+                                            </m.div>
                                         </AnimatePresence>
                                     </div>
                                     <button
@@ -376,7 +377,7 @@ export default function PropertiesLayout({
                         <TitleSections title="CONTINUE EXPLORANDO" description="Veja outros empreendimentos disponíveis" />
                         <div className="properties-other__cta">
                             <div className="properties-other__btn-wrap">
-                                <motion.span
+                                <m.span
                                     className="properties-other__btn-shadow"
                                     aria-hidden
                                     animate={{ x: [-8, 8, -8] }}

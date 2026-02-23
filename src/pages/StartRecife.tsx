@@ -1,5 +1,3 @@
-import { useCallback } from "react";
-import { useNavigate } from "react-router-dom";
 import PropertiesLayout, { type ImageItem, type PlantaItem } from "../components/PropertiesLayout";
 import Navbar from "../components/NavBar";
 import Footer from "../components/Footer";
@@ -29,17 +27,7 @@ const plantaData: PlantaItem[] = [
     }
 ];
 
-export default function StartRecife() {
-    const navigate = useNavigate();
-    const handleBack = useCallback(() => {
-        navigate("/", { replace: false });
-        setTimeout(() => {
-            const el = document.getElementById("empreendimentos");
-            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-        }, 120);
-    }, [navigate]);
-
-    return (
+export default function StartRecife() {return (
         <>
             <Navbar />
             <PropertiesLayout
@@ -66,8 +54,7 @@ export default function StartRecife() {
                 deliveryDate="Prazo de Entrega: Em 2027"
                 carouselImages={carouselImages}
                 plantaData={plantaData}
-                onBackToProperties={handleBack}
-            />
+/>
             <Footer />
         </>
     );

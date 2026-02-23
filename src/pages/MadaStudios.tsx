@@ -1,5 +1,3 @@
-import { useCallback } from "react";
-import { useNavigate } from "react-router-dom";
 import PropertiesLayout, {
     type ImageItem,
     type PlantaItem,
@@ -100,17 +98,7 @@ const plantaData: PlantaItem[] = [
     },
 ];
 
-export default function MadaStudios() {
-    const navigate = useNavigate();
-    const handleBack = useCallback(() => {
-        navigate("/", { replace: false });
-        setTimeout(() => {
-            const el = document.getElementById("empreendimentos");
-            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-        }, 120);
-    }, [navigate]);
-
-    return (
+export default function MadaStudios() {return (
         <>
             <Navbar />
             <PropertiesLayout
@@ -136,8 +124,7 @@ export default function MadaStudios() {
                 deliveryDate="Prazo de Entrega: Setembro de 2027"
                 carouselImages={carouselImages}
                 plantaData={plantaData}
-                onBackToProperties={handleBack}
-            />
+/>
             <Footer />
         </>
     );

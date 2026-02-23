@@ -42,11 +42,6 @@ export default function PropertyPage() {
       whatsapp={property.whatsapp}
       carouselImages={property.carouselImages ?? []}
       plantaData={property.plantaData ?? []}
-      onBackToProperties={() => {
-        const el = document.getElementById("empreendimentos");
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-        else window.location.href = "/";
-      }}
     />
   );
 }

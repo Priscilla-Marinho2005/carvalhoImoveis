@@ -1,5 +1,3 @@
-import { useCallback } from "react";
-import { useNavigate } from "react-router-dom";
 import PropertiesLayout, {
     type ImageItem,
     type PlantaItem,
@@ -83,17 +81,7 @@ const plantaData: PlantaItem[] = [
     }
 ];
 
-export default function MoradaBeberibe() {
-    const navigate = useNavigate();
-    const handleBack = useCallback(() => {
-        navigate("/", { replace: false });
-        setTimeout(() => {
-            const el = document.getElementById("empreendimentos");
-            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-        }, 120);
-    }, [navigate]);
-
-    return (
+export default function MoradaBeberibe() {return (
         <>
             <Navbar />
             <PropertiesLayout
@@ -117,8 +105,7 @@ export default function MoradaBeberibe() {
                 deliveryDate="Prazo de Entrega: Em 27 Meses"
                 carouselImages={carouselImages}
                 plantaData={plantaData}
-                onBackToProperties={handleBack}
-            />
+/>
             <Footer />
         </>
     );

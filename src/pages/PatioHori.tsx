@@ -1,5 +1,3 @@
-import { useCallback } from "react";
-import { useNavigate } from "react-router-dom";
 import PropertiesLayout, { type ImageItem, type PlantaItem } from "../components/PropertiesLayout";
 import Navbar from "../components/NavBar";
 import Footer from "../components/Footer";
@@ -51,17 +49,7 @@ const plantaData: PlantaItem[] = [
     }
 ];
 
-export default function PatioHori() {
-    const navigate = useNavigate();
-    const handleBack = useCallback(() => {
-        navigate("/", { replace: false });
-        setTimeout(() => {
-            const el = document.getElementById("empreendimentos");
-            if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-        }, 120);
-    }, [navigate]);
-
-    return (
+export default function PatioHori() {return (
         <>
         <Navbar />
         <PropertiesLayout
@@ -90,8 +78,7 @@ export default function PatioHori() {
             deliveryDate="Prazo de Entrega: Julho de 2028"
             carouselImages={carouselImages}
             plantaData={plantaData}
-            onBackToProperties={handleBack}
-        />
+/>
         <Footer />
         </>
     );

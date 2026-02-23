@@ -1,4 +1,5 @@
 import { useState, useCallback, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import { ChevronLeft, ChevronRight, MapPin, Square, BedDouble, Bath, Sun } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { getCloudinaryUrl } from "../config/cloudinary";
@@ -33,7 +34,6 @@ export interface PropertiesLayoutProps {
     plantaData: PlantaItem[];
     initialCarouselIndex?: number;
     initialPlantIndex?: number;
-    onBackToProperties?: () => void;
 }
 
 export default function PropertiesLayout({
@@ -51,8 +51,8 @@ export default function PropertiesLayout({
     plantaData,
     initialCarouselIndex = 0,
     initialPlantIndex = 0,
-    onBackToProperties,
 }: PropertiesLayoutProps) {
+    const navigate = useNavigate();
     const carousel = carouselImages ?? [];
     const plantas = plantaData ?? [];
     const [currentIndex, setCurrentIndex] = useState(initialCarouselIndex);
@@ -370,28 +370,30 @@ export default function PropertiesLayout({
                 )}
             </main>
 
-            {onBackToProperties && (
-                <section className="properties-other properties-other--centered">
-                    <div className="properties-other__container">
-                        <div className="properties-other__inner">
-                            <TitleSections title="CONTINUE EXPLORANDO" description="Veja outros empreendimentos disponíveis" />
-                            <div className="properties-other__cta">
-                                <div className="properties-other__btn-wrap">
-                                    <motion.span
-                                        className="properties-other__btn-shadow"
-                                        aria-hidden
-                                        animate={{ x: [-8, 8, -8] }}
-                                        transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                                    />
-                                    <button type="button" className="properties-other__btn" onClick={onBackToProperties}>
-                                        Ver todos os imóveis
-                                    </button>
-                                </div>
+            <section className="properties-other properties-other--centered">
+                <div className="properties-other__container">
+                    <div className="properties-other__inner">
+                        <TitleSections title="CONTINUE EXPLORANDO" description="Veja outros empreendimentos disponíveis" />
+                        <div className="properties-other__cta">
+                            <div className="properties-other__btn-wrap">
+                                <motion.span
+                                    className="properties-other__btn-shadow"
+                                    aria-hidden
+                                    animate={{ x: [-8, 8, -8] }}
+                                    transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
+                                />
+                                <button
+                                    type="button"
+                                    className="properties-other__btn"
+                                    onClick={() => navigate("/", { state: { scrollToEmpreendimentos: true } })}
+                                >
+                                    Ver todos os imóveis
+                                </button>
                             </div>
                         </div>
                     </div>
-                </section>
-            )}
+                </div>
+            </section>
         </div>
     );
 }

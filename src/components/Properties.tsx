@@ -1,5 +1,5 @@
-import { useState, useMemo } from "react";
-import { Link } from "react-router-dom";
+import { useState, useMemo, useEffect, useRef } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { MapPin, BedDouble, Bath, Square } from "lucide-react";
 import TitleSections from "./TitleSections";
 import Filter, { type FilterValues } from "./Filter";
@@ -14,6 +14,16 @@ function getUniqueCitiesFromProperties(props: Property[]): string[] {
 }
 
 export default function Properties() {
+    const sectionRef = useRef<HTMLElement>(null);
+    const location = useLocation();
+
+    useEffect(() => {
+        const state = location.state as { scrollToEmpreendimentos?: boolean } | null;
+        if (state?.scrollToEmpreendimentos && sectionRef.current) {
+            sectionRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    }, [location.state]);
+
     const [filter, setFilter] = useState<FilterValues>({
         city: "",
         bedrooms: "",
@@ -32,7 +42,7 @@ export default function Properties() {
     }, [filter]);
 
     return (
-        <section className="properties" id="empreendimentos">
+        <section ref={sectionRef} className="properties" id="empreendimentos">
             <TitleSections
                 title="EMPREENDIMENTOS"
                 description="Conheça nossos imóveis disponíveis."

@@ -52,7 +52,14 @@
         padding: 0;
     }
 
-    @media (min-width: $breakpoint-nav) {
+    // Tablet: mantém 2 colunas
+    @media (min-width: 768px) and (max-width: 1024px) {
+        gap: 1.75rem;
+        padding: 0 0.5rem;
+    }
+
+    // Desktop: 3 colunas
+    @media (min-width: $breakpoint-nav-desktop) {
         grid-template-columns: repeat(3, 1fr);
         gap: 2rem;
     }

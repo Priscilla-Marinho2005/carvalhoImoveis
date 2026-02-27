@@ -2,18 +2,7 @@ import { useMemo } from "react";
 import { useParams, Navigate } from "react-router-dom";
 import PropertiesLayout from "../components/PropertiesLayout";
 import { properties } from "../data/properties";
-
-function slugifyLocal(value: string) {
-  return value
-    .toString()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .trim()
-    .replace(/\s+/g, "-")
-    .replace(/[^\w-]/g, "")
-    .replace(/--+/g, "-");
-}
+import slugify from "../utils/slugify";
 
 export default function PropertyPage() {
   const { slug } = useParams<{ slug?: string }>();
@@ -21,7 +10,7 @@ export default function PropertyPage() {
   const property = useMemo(() => {
     if (!slug) return undefined;
     return properties.find((p) => {
-      const pSlug = p.link ? p.link.replace(/^\//, "") : slugifyLocal(p.name);
+      const pSlug = p.link ? p.link.replace(/^\//, "") : slugify(p.name);
       return pSlug === slug;
     });
   }, [slug]);

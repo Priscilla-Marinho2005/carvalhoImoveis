@@ -6,47 +6,6 @@
 
 ## Fase 1 — Correções rápidas (1–2 horas)
 
-### 1. Corrigir link de fallback em Properties.tsx — **CRÍTICO**
-
-**Arquivo:** `src/components/Properties.tsx` (linha 86)
-
-**Problema:** `item.link ?? "/Properties"` aponta para rota inexistente.
-
-**Ação:** Trocar para `"/"` ou `"/#empreendimentos"`.
-
-**Impacto:** Alto — evita 404 quando `link` for undefined.  
-**Esforço:** 1 minuto.
-
----
-
-### 2. Corrigir URL do WhatsApp em Contacts.tsx — **CRÍTICO**
-
-**Arquivo:** `src/components/Contacts.tsx`
-
-**Problema:** Falta prefixo `55` (DDI do Brasil); número pode não funcionar.
-
-**Ação:**
-1. Criar `src/utils/whatsapp.ts` com `buildWhatsAppUrl(number)`.
-2. Usar em `Contacts.tsx`: `buildWhatsAppUrl(import.meta.env.VITE_WHATSAPP_NUMBER)`.
-
-**Impacto:** Alto — links de contato funcionam corretamente.  
-**Esforço:** ~15 minutos.
-
----
-
-### 3. Corrigir typos em dados — **LEVE**
-
-**Arquivo:** `src/data/properties.ts`
-
-**Problema:**
-- Linha 125: `"Janiero de 2026"` → `"Janeiro de 2026"`.
-- PatioHori e StartRecife: nomes de assets com typo (`Planra`, `Satart`).
-
-**Impacto:** Baixo — consistência e credibilidade.  
-**Esforço:** ~5 minutos.
-
----
-
 ### 4. Reutilizar slugify em PropertyPage.tsx — **MODERADO**
 
 **Arquivo:** `src/pages/PropertyPage.tsx`

@@ -4,38 +4,7 @@
 
 ---
 
-## Fase 1 — Correções rápidas (1–2 horas)
-
-### 4. Reutilizar slugify em PropertyPage.tsx — **MODERADO**
-
-**Arquivo:** `src/pages/PropertyPage.tsx`
-
-**Problema:** `slugifyLocal` duplicada — já existe em `utils/slugify.ts`.
-
-**Ação:** Remover `slugifyLocal`, importar e usar `slugify` de `../utils/slugify`.
-
-**Impacto:** Médio — elimina duplicação e risco de divergência.  
-**Esforço:** ~2 minutos.
-
----
-
 ## Fase 2 — Melhorias estruturais (4–8 horas)
-
-### 5. Unificar lógica de URL do WhatsApp
-
-**Arquivos:** `Contacts.tsx`, `Footer.tsx`, `PropertiesLayout.tsx`
-
-**Problema:** Lógica montada em 3 lugares diferentes, com comportamentos diferentes.
-
-**Ação:** 
-- Garantir que `buildWhatsAppUrl` esteja em `utils/whatsapp.ts`.
-- Substituir todas as montagens manuais por essa função.
-- Validar prefixo `55` e limpeza do número em todos os usos.
-
-**Impacto:** Médio — um único ponto de manutenção.  
-**Esforço:** ~30 minutos.
-
----
 
 ### 6. Criar pasta `src/types` e desacoplar dados
 

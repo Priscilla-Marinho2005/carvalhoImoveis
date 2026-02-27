@@ -4,6 +4,7 @@ import { ChevronLeft, ChevronRight, MapPin, Square, BedDouble, Bath, Sun } from 
 import * as m from "motion/react-m";
 import { AnimatePresence } from "motion/react";
 import { getCloudinaryUrl } from "../config/cloudinary";
+import { buildWhatsAppUrl } from "../utils/whatsapp";
 import "../style/components/_PropertiesLayout.scss";
 import TitleSections from "./TitleSections";
 
@@ -124,16 +125,8 @@ export default function PropertiesLayout({
         }),
     };
 
-    // build whatsapp href: prefer explicit prop; if numeric, prefix with wa.me/55; otherwise fallback to env var
     const envNumber = (import.meta.env.VITE_WHATSAPP_NUMBER as string) || "";
-    const cleanNumber = (s: string) => s.replace(/\D/g, "");
-    let whatsappHref = "";
-    if (whatsapp) {
-        if (/^https?:\/\//i.test(whatsapp)) whatsappHref = whatsapp;
-        else whatsappHref = `https://wa.me/55${cleanNumber(whatsapp)}`;
-    } else if (envNumber) {
-        whatsappHref = `https://wa.me/55${cleanNumber(envNumber)}`;
-    }
+    const whatsappHref = buildWhatsAppUrl(whatsapp || envNumber);
 
     return (
         <div className="properties-layout">

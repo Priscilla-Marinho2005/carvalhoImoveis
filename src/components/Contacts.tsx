@@ -1,9 +1,9 @@
 import TitleSections from './TitleSections';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
 import '../style/components/_Contacts.scss';
 
 export default function Contacts() {
-    const whatsappNumber = import.meta.env.VITE_WHATSAPP_NUMBER;
-    const whatsappUrl = `https://wa.me/${whatsappNumber}`;
+    const whatsappUrl = buildWhatsAppUrl(import.meta.env.VITE_WHATSAPP_NUMBER as string);
 
     return (
         <section className="contacts" id="contato">

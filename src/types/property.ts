@@ -31,6 +31,10 @@ export interface Property {
   price?: string;
   deliveryDate?: string;
   whatsapp?: string;
+  locationUrl?: string;
+  locationDescription?: string;
+  locationHighlights?: string[];
+  leisureAreas?: string[];
   carouselImages?: ImageItem[];
   plantaData?: PlantaItem[];
 }

@@ -8,42 +8,6 @@ import Companies from './components/Companies';
 import Footer from './components/Footer';
 import PropertyPage from './pages/PropertyPage';
 
-import PatioHori from './pages/PatioHori';
-import StartRecife from './pages/StartRecife';
-import StartCostaDourada from './pages/StartCostaDourada';
-import StartCostaDourada2 from './pages/StartCostaDourada2';
-import BrisasDosNobres from './pages/BrisasDosNobres';
-import BrisasDeIgarassu from './pages/BrisasDeIgarassu';
-import CandeiasGarden from './pages/CandeiasGarden';
-import CittaSanMartin from './pages/CittaSanMartin';
-import CondominioRioCapibaribe from './pages/CondominioRioCapibaribe';
-import DirecionalPaulista from './pages/DirecionalPaulista';
-import AuroraDosPassaros from './pages/AuroraDosPassaros';
-import BosqueDasAcacias from './pages/BosqueDasAcacias';
-import BotanikTorre from './pages/BotanikTorre';
-import ConquistaJaboatao from './pages/ConquistaJaboatao';
-import VivaVidaSaoLorenco from './pages/VivaVidaSaoLorenco';
-import ResidencialRealPrime from './pages/ResidencialRealPrime';
-import LikeBoaVista from './pages/LikeBoaVista';
-import MadaStudios from './pages/MadaStudios';
-import MoradaBeberibe from './pages/MoradaBeberibe';
-import MoradaCapibaribe2 from './pages/MoradaCapibaribe2';
-import NascenteDoCapibaribe from './pages/NascenteDoCapibaribe';
-import PacoDeco from './pages/PacoDeco';
-import PatioNattu from './pages/PatioNattu';
-import PatioSolare from './pages/PatioSolare';
-import PremierResidence from './pages/PremierResidence';
-import RooftopOlindaPrime from './pages/RooftopOlindaPrime';
-import TivoStudio from './pages/TivoStudio';
-import TorresDeOlinda from './pages/TorresDeOlinda';
-import ValeCaxanga from './pages/ValeCaxanga';
-import VarzeaPrime from './pages/VarzeaPrime';
-import VilaDasPalmeiras from './pages/VilaDasPalmeiras';
-import VistaDoGolf from './pages/VistaDoGolf';
-import VivaCasaAmarela from './pages/VivaCasaAmarela';
-import VivaVidaJardimBotanico from './pages/VivaVidaJardimBotanico';
-import VivaVidaPrimavera from './pages/VivaVidaPrimavera';
-
 function App() {
   return (
     <div>
@@ -62,41 +26,41 @@ function App() {
             </>
           }
         />
-        <Route path="/patio-hori" element={<PatioHori />} />
-        <Route path="/patio-nattu" element={<PatioNattu />} />
-        <Route path="/start-recife" element={<StartRecife />} />
-        <Route path="/start-costa-dourada" element={<StartCostaDourada />} />
-        <Route path="/start-costa-dourada2" element={<StartCostaDourada2 />} />
-        <Route path="/direcional-paulista" element={<DirecionalPaulista />} />
-        <Route path="/aurora-dos-passaros" element={<AuroraDosPassaros />} />
-        <Route path="/bosque-das-acacias" element={<BosqueDasAcacias />} />
-        <Route path="/botanik-torre" element={<BotanikTorre />} />
-        <Route path="/brisas-dos-nobres" element={<BrisasDosNobres />} />
-        <Route path="/brisas-de-igarassu" element={<BrisasDeIgarassu />} />
-        <Route path="/candeias-garden" element={<CandeiasGarden />} />
-        <Route path="/citta-san-martin" element={<CittaSanMartin />} />
-        <Route path="/condominio-rio-capibaribe" element={<CondominioRioCapibaribe />} />
-        <Route path="/viva-vida-sao-lorenco" element={<VivaVidaSaoLorenco />} />
-        <Route path="/residencial-real-prime" element={<ResidencialRealPrime />} />
-        <Route path="/conquista-jaboatao" element={<ConquistaJaboatao />} />
-        <Route path="/like-boa-vista" element={<LikeBoaVista />} />
-        <Route path="/mada-studios" element={<MadaStudios />} />
-        <Route path="/morada-beberibe" element={<MoradaBeberibe />} />
-        <Route path="/morada-capibaribe2" element={<MoradaCapibaribe2 />} />  
-        <Route path="/nascente-do-capibaribe" element={<NascenteDoCapibaribe />} />
-        <Route path="/paco-deco" element={<PacoDeco />} />
-        <Route path="/patio-solare" element={<PatioSolare />} />
-        <Route path="/premier-residence" element={<PremierResidence />} />
-        <Route path="/rooftop-olinda-prime" element={<RooftopOlindaPrime />} />
-        <Route path="/tivo-studio" element={<TivoStudio />} />
-        <Route path="/torres-de-olinda" element={<TorresDeOlinda />} />
-        <Route path="/vale-caxanga" element={<ValeCaxanga />} />
-        <Route path="/varzea-prime" element={<VarzeaPrime />} />
-        <Route path="/vila-das-palmeiras" element={<VilaDasPalmeiras />} />
-        <Route path="/vista-do-golf" element={<VistaDoGolf />} />
-        <Route path="/viva-casa-amarela" element={<VivaCasaAmarela />} />
-        <Route path="/viva-vida-jardim-botanico" element={<VivaVidaJardimBotanico />} />
-        <Route path="/viva-vida-primavera" element={<VivaVidaPrimavera />} />
+        <Route path="/patio-hori" element={<PropertyPage slug="patio-hori" />} />
+        <Route path="/patio-nattu" element={<PropertyPage slug="patio-nattu" />} />
+        <Route path="/start-recife" element={<PropertyPage slug="start-recife" />} />
+        <Route path="/start-costa-dourada" element={<PropertyPage slug="start-costa-dourada" />} />
+        <Route path="/start-costa-dourada2" element={<PropertyPage slug="start-costa-dourada2" />} />
+        <Route path="/direcional-paulista" element={<PropertyPage slug="direcional-paulista" />} />
+        <Route path="/aurora-dos-passaros" element={<PropertyPage slug="aurora-dos-passaros" />} />
+        <Route path="/bosque-das-acacias" element={<PropertyPage slug="bosque-das-acacias" />} />
+        <Route path="/botanik-torre" element={<PropertyPage slug="botanik-torre" />} />
+        <Route path="/brisas-dos-nobres" element={<PropertyPage slug="brisas-dos-nobres" />} />
+        <Route path="/brisas-de-igarassu" element={<PropertyPage slug="brisas-de-igarassu" />} />
+        <Route path="/candeias-garden" element={<PropertyPage slug="candeias-garden" />} />
+        <Route path="/citta-san-martin" element={<PropertyPage slug="citta-san-martin" />} />
+        <Route path="/condominio-rio-capibaribe" element={<PropertyPage slug="condominio-rio-capibaribe" />} />
+        <Route path="/viva-vida-sao-lorenco" element={<PropertyPage slug="viva-vida-sao-lorenco" />} />
+        <Route path="/residencial-real-prime" element={<PropertyPage slug="residencial-real-prime" />} />
+        <Route path="/conquista-jaboatao" element={<PropertyPage slug="conquista-jaboatao" />} />
+        <Route path="/like-boa-vista" element={<PropertyPage slug="like-boa-vista" />} />
+        <Route path="/mada-studios" element={<PropertyPage slug="mada-studios" />} />
+        <Route path="/morada-beberibe" element={<PropertyPage slug="morada-beberibe" />} />
+        <Route path="/morada-capibaribe2" element={<PropertyPage slug="morada-capibaribe2" />} />
+        <Route path="/nascente-do-capibaribe" element={<PropertyPage slug="nascente-do-capibaribe" />} />
+        <Route path="/paco-deco" element={<PropertyPage slug="paco-deco" />} />
+        <Route path="/patio-solare" element={<PropertyPage slug="patio-solare" />} />
+        <Route path="/premier-residence" element={<PropertyPage slug="premier-residence" />} />
+        <Route path="/rooftop-olinda-prime" element={<PropertyPage slug="rooftop-olinda-prime" />} />
+        <Route path="/tivo-studio" element={<PropertyPage slug="tivo-studio" />} />
+        <Route path="/torres-de-olinda" element={<PropertyPage slug="torres-de-olinda" />} />
+        <Route path="/vale-caxanga" element={<PropertyPage slug="vale-caxanga" />} />
+        <Route path="/varzea-prime" element={<PropertyPage slug="varzea-prime" />} />
+        <Route path="/vila-das-palmeiras" element={<PropertyPage slug="vila-das-palmeiras" />} />
+        <Route path="/vista-do-golf" element={<PropertyPage slug="vista-do-golf" />} />
+        <Route path="/viva-casa-amarela" element={<PropertyPage slug="viva-casa-amarela" />} />
+        <Route path="/viva-vida-jardim-botanico" element={<PropertyPage slug="viva-vida-jardim-botanico" />} />
+        <Route path="/viva-vida-primavera" element={<PropertyPage slug="viva-vida-primavera" />} />
         <Route path="/properties/:slug" element={<PropertyPage />} />
       </Routes>
     </div>

@@ -1,11 +1,19 @@
 import { useMemo } from "react";
 import { useParams, Navigate } from "react-router-dom";
+import Navbar from "../components/NavBar";
+import Footer from "../components/Footer";
 import PropertiesLayout from "../components/PropertiesLayout";
 import { properties } from "../data/properties";
 import slugify from "../utils/slugify";
 
-export default function PropertyPage() {
-  const { slug } = useParams<{ slug?: string }>();
+interface PropertyPageProps {
+  /** Quando a rota não tem :slug (ex: /patio-hori), passa o slug por prop */
+  slug?: string;
+}
+
+export default function PropertyPage({ slug: slugProp }: PropertyPageProps = {}) {
+  const { slug: slugParam } = useParams<{ slug?: string }>();
+  const slug = slugProp ?? slugParam;
 
   const property = useMemo(() => {
     if (!slug) return undefined;
@@ -17,21 +25,27 @@ export default function PropertyPage() {
 
   if (!property) return <Navigate to="/" replace />;
 
+  const locationUrl = property.locationUrl ?? (property.location ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(property.location)}` : undefined);
+
   return (
-    <PropertiesLayout
-      title={property.name}
-      location={property.location}
-      locationUrl={property.location ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(property.location)}` : undefined}
-      description={property.description ?? ""}
-      locationDescription={property.description ?? property.location ?? ""}
-      locationHighlights={property.location ? [property.location] : []}
-      leisureAreas={[]}
-      price={property.price ?? ""}
-      deliveryDate={property.deliveryDate ?? ""}
-      whatsapp={property.whatsapp}
-      carouselImages={property.carouselImages ?? []}
-      plantaData={property.plantaData ?? []}
-    />
+    <>
+      <Navbar />
+      <PropertiesLayout
+        title={property.name}
+        location={property.location}
+        locationUrl={locationUrl}
+        description={property.description ?? ""}
+        locationDescription={property.locationDescription ?? property.description ?? property.location ?? ""}
+        locationHighlights={property.locationHighlights ?? (property.location ? [property.location] : [])}
+        leisureAreas={property.leisureAreas ?? []}
+        price={property.price ?? ""}
+        deliveryDate={property.deliveryDate ?? ""}
+        whatsapp={property.whatsapp}
+        carouselImages={property.carouselImages ?? []}
+        plantaData={property.plantaData ?? []}
+      />
+      <Footer />
+    </>
   );
 }
 

@@ -83,7 +83,7 @@ export default function Properties() {
                                         {item.area} m²
                                     </span>
                                 </div>
-                                <Link to={item.link ?? "/Properties"} className="properties-card-btn">
+                                <Link to={item.link ?? "/"} className="properties-card-btn">
                                     Saiba Mais
                                 </Link>
                             </div>

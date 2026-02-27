@@ -1,23 +1,7 @@
 import { getCloudinaryUrl } from "../config/cloudinary";
-import type { ImageItem, PlantaItem } from "../components/PropertiesLayout";
+import type { Property } from "../types/property";
 
-export interface Property {
-    id: string;
-    image: string;
-    name: string;
-    location: string;
-    city: string;
-    bedrooms: number;
-    bathrooms: number;
-    area: number;
-    link?: string;
-    description?: string;
-    price?: string;
-    deliveryDate?: string;
-    whatsapp?: string;
-    carouselImages?: ImageItem[];
-    plantaData?: PlantaItem[];
-}
+export type { Property } from "../types/property";
 
 export const properties: Property[] = [
     {

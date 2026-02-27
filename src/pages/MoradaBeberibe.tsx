@@ -1,7 +1,5 @@
-import PropertiesLayout, {
-    type ImageItem,
-    type PlantaItem,
-} from "../components/PropertiesLayout";
+import PropertiesLayout from "../components/PropertiesLayout";
+import type { ImageItem, PlantaItem } from "../types/property";
 import Navbar from "../components/NavBar";
 import Footer from "../components/Footer";
 

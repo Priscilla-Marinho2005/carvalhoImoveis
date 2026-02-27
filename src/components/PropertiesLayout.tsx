@@ -5,21 +5,9 @@ import * as m from "motion/react-m";
 import { AnimatePresence } from "motion/react";
 import { getCloudinaryUrl } from "../config/cloudinary";
 import { buildWhatsAppUrl } from "../utils/whatsapp";
+import type { ImageItem, PlantaItem } from "../types/property";
 import "../style/components/_PropertiesLayout.scss";
 import TitleSections from "./TitleSections";
-
-export type ImageItem = { id: number; src: string; alt: string; title?: string};
-export type PlantaItem = {
-    id: number;
-    name: string;
-    src: string;
-    alt: string;
-    title?: string;
-    area: string;
-    quartos: number;
-    banheiros: number;
-    varanda: boolean;
-};
 
 export interface PropertiesLayoutProps {
     title: string;

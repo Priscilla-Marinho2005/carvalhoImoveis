@@ -122,7 +122,7 @@ export const properties: Property[] = [
         area: 76.45,
         link: "/botanik-torre",
         price: "A partir de R$ 799.000,00",
-        deliveryDate: "Prazo de Entrega: Janiero de 2026",
+        deliveryDate: "Prazo de Entrega: Janeiro de 2026",
     },
     {
         id: "9",

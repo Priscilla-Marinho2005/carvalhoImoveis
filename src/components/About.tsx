@@ -1,15 +1,15 @@
 import TitleSections from './TitleSections';
 import '../../src/style/components/_titleSrction.scss';
-import '../../src/style/components/_Abount.scss';
+import '../../src/style/components/_About.scss';
 import { getCloudinaryVideoUrl } from "../config/cloudinary";
 
-export default function Abount() {
+export default function About() {
     return (
-        <section className="abount" id="sobre">
-            <div className="abount-content">
-                <div className="abount-col abount-col-text">
+        <section className="about" id="sobre">
+            <div className="about-content">
+                <div className="about-col about-col-text">
                     <TitleSections title="SOBRE NÓS" description="Realizamos sonhos e construímos legados desde 2023." />
-                    <div className="abount-text">
+                    <div className="about-text">
                         <p>Fundada pelos sócios <span>Alexssander França</span> e <span>Jonathas Luz</span>, a New Palace nasceu com um propósito simples: transformar o sonho da casa própria em realidade de forma transparente e humana.</p>
 
                         <br />
@@ -17,8 +17,8 @@ export default function Abount() {
                         <p>Em pouco tempo, nos destacamos com parcerias sólidas junto às principais construtoras do país, incluindo reconhecimento de excelência no programa Minha Casa Minha Vida.</p>
                     </div>
                 </div>
-                <div className="abount-col abount-col-video">
-                    <div className="abount-video-container">
+                <div className="about-col about-col-video">
+                    <div className="about-video-container">
                         <video autoPlay muted loop playsInline controls>
                             <source src={getCloudinaryVideoUrl("v1770331993/videoApresentacao_baqcum.mp4") || "https://res.cloudinary.com/dkgjwrjpv/video/upload/v1770331993/videoApresentacao_baqcum.mp4"} type="video/mp4" />
                         </video>
@@ -26,9 +26,9 @@ export default function Abount() {
                 </div>
             </div>
 
-            <hr className="abount-hr" />
+            <hr className="about-hr" />
 
-            <div className="abount-stats">
+            <div className="about-stats">
                 <p>
                     <span>700+</span>
                     Imóveis Vendidos

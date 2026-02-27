@@ -6,21 +6,6 @@
 
 ## Fase 2 — Melhorias estruturais (4–8 horas)
 
-### 6. Criar pasta `src/types` e desacoplar dados
-
-**Arquivos:** Novo `src/types/property.ts`, `data/properties.ts`, `components/PropertiesLayout.tsx`
-
-**Problema:** `data/properties.ts` importa `ImageItem` e `PlantaItem` de componente.
-
-**Ação:**
-- Criar `src/types/property.ts` com `Property`, `ImageItem`, `PlantaItem`.
-- Atualizar imports em `properties.ts` e `PropertiesLayout.tsx`.
-
-**Impacto:** Médio — arquitetura mais limpa.  
-**Esforço:** ~20 minutos.
-
----
-
 ### 7. Renomear componente Abount → About
 
 **Arquivos:** `Abount.tsx`, `_Abount.scss`, `App.tsx`, imports

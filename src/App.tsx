@@ -1,6 +1,6 @@
 import { Routes, Route } from 'react-router-dom';
 import Hero from './components/Hero';
-import Abount from './components/Abount';
+import About from './components/About';
 import Testimonials from './components/Testimonials';
 import Properties from './components/Properties';
 import Contacts from './components/Contacts';
@@ -53,7 +53,7 @@ function App() {
           element={
             <>
               <Hero />
-              <Abount />
+              <About />
               <Testimonials />
               <Properties />
               <Contacts />

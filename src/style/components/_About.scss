@@ -1,6 +1,6 @@
 @use "../scss/variables" as *;
 
-.abount {
+.about {
     padding: 2rem 1rem;
 
     @media (min-width: $breakpoint-sm) {
@@ -12,7 +12,7 @@
     }
 }
 
-.abount-content {
+.about-content {
     display: grid;
     grid-template-columns: 1fr;
     gap: 2rem;
@@ -26,7 +26,7 @@
     }
 }
 
-.abount-col-text {
+.about-col-text {
     min-width: 0;
     margin-top: 0.5rem;
 
@@ -35,7 +35,7 @@
     }
 }
 
-.abount-text {
+.about-text {
     font-family: $font-family-logo;
     margin-top: 2rem;
     font-size: 1rem;
@@ -59,11 +59,11 @@
     }
 }
 
-.abount-col-video {
+.about-col-video {
     min-width: 0;
 }
 
-.abount-video-container {
+.about-video-container {
     position: relative;
     width: 100%;
     max-width: 280px;
@@ -81,7 +81,7 @@
     }
 }
 
-.abount-hr {
+.about-hr {
     margin-top: 2rem;
     border: none;
     height: 1px;
@@ -93,7 +93,7 @@
     }
 }
 
-.abount-stats {
+.about-stats {
     font-family: $font-family-logo;
     display: grid;
     grid-template-columns: 1fr 1fr;

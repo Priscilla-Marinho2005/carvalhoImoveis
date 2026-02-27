@@ -21,7 +21,7 @@ import DirecionalPaulista from './pages/DirecionalPaulista';
 import AuroraDosPassaros from './pages/AuroraDosPassaros';
 import BosqueDasAcacias from './pages/BosqueDasAcacias';
 import BotanikTorre from './pages/BotanikTorre';
-import ConquistaJaboatão from './pages/ConquistaJaboatão';
+import ConquistaJaboatao from './pages/ConquistaJaboatao';
 import VivaVidaSaoLorenco from './pages/VivaVidaSaoLorenco';
 import ResidencialRealPrime from './pages/ResidencialRealPrime';
 import LikeBoaVista from './pages/LikeBoaVista';
@@ -78,7 +78,7 @@ function App() {
         <Route path="/condominio-rio-capibaribe" element={<CondominioRioCapibaribe />} />
         <Route path="/viva-vida-sao-lorenco" element={<VivaVidaSaoLorenco />} />
         <Route path="/residencial-real-prime" element={<ResidencialRealPrime />} />
-        <Route path="/conquista-jaboatao" element={<ConquistaJaboatão />} />
+        <Route path="/conquista-jaboatao" element={<ConquistaJaboatao />} />
         <Route path="/like-boa-vista" element={<LikeBoaVista />} />
         <Route path="/mada-studios" element={<MadaStudios />} />
         <Route path="/morada-beberibe" element={<MoradaBeberibe />} />

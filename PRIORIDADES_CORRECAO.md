@@ -4,34 +4,6 @@
 
 ---
 
-## Fase 2 — Melhorias estruturais (4–8 horas)
-
-### 7. Renomear componente Abount → About
-
-**Arquivos:** `Abount.tsx`, `_Abount.scss`, `App.tsx`, imports
-
-**Problema:** Typo no nome do componente.
-
-**Ação:** Renomear arquivos e todas as referências para `About`.
-
-**Impacto:** Leve — nomenclatura correta.  
-**Esforço:** ~10 minutos.
-
----
-
-### 8. Renomear ConquistaJaboatão.tsx → ConquistaJaboatao.tsx
-
-**Arquivos:** `ConquistaJaboatão.tsx`, `App.tsx`
-
-**Problema:** Caractere `ã` pode gerar problemas em CI/CD e ambientes.
-
-**Ação:** Renomear arquivo e ajustar import em `App.tsx`.
-
-**Impacto:** Médio — evita problemas de encoding.  
-**Esforço:** ~5 minutos.
-
----
-
 ## Fase 3 — Refatoração arquitetural (1–3 dias)
 
 ### 9. Migrar para roteamento dinâmico — **CRÍTICO**

@@ -114,7 +114,7 @@ const plantaData: PlantaItem[] = [
     },
 ];
 
-export default function ConquistaJaboatão() {return (
+export default function ConquistaJaboatao() {return (
         <>
             <Navbar />
             <PropertiesLayout

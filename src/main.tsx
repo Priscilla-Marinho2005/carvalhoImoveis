@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom'
 import { LazyMotion, domAnimation } from 'motion/react'
 import App from './App.tsx'
 import ScrollRestoration from './components/ScrollRestoration'
+import './style/style.scss'
 
 if ("scrollRestoration" in history) {
   try {

@@ -6,38 +6,6 @@
 
 ## Fase 3 — Refatoração arquitetural (1–3 dias)
 
-### 9. Migrar para roteamento dinâmico — **CRÍTICO**
-
-**Arquivos:** `App.tsx`, `data/properties.ts`, 33 páginas estáticas
-
-**Problema:** 33 páginas quase iguais e 33 rotas manuais.
-
-**Ação:**
-1. Expandir cada item em `properties.ts` com `carouselImages` e `plantaData` (usar dados das páginas estáticas).
-2. Manter uma rota dinâmica: `/empreendimento/:slug` (ou mapear paths atuais).
-3. Remover as 33 páginas estáticas.
-4. Simplificar `App.tsx` para roteamento baseado em `properties`.
-
-**Impacto:** Muito alto — facilita manutenção e escala.  
-**Esforço:** 1–2 dias (depende do volume de dados a migrar).
-
----
-
-### 10. Implementar lazy loading de rotas
-
-**Arquivo:** `App.tsx`, `main.tsx`
-
-**Problema:** Bundle inicial carrega todas as páginas.
-
-**Ação:**
-- Usar `React.lazy()` para `PropertyPage` e página home.
-- Envolver em `<Suspense>` com fallback de loading.
-
-**Impacto:** Médio — melhora tempo de carregamento inicial.  
-**Esforço:** ~30 minutos (mais simples após o item 9).
-
----
-
 ### 11. Adicionar validação de variáveis de ambiente
 
 **Arquivo:** Novo `src/config/env.ts` ou dentro de `config/`

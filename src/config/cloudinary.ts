@@ -3,7 +3,8 @@
  * Configure VITE_CLOUDINARY_CLOUD_NAME no .env (veja docs/CLOUDINARY.md).
  * Se não estiver configurado, retorna path vazio e o código deve usar fallback local.
  */
-const cloudName = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME as string | undefined;
+import { env } from "./env";
+const cloudName = env.VITE_CLOUDINARY_CLOUD_NAME || undefined;
 const baseImageUrl = cloudName
     ? `https://res.cloudinary.com/${cloudName}/image/upload`
     : "";

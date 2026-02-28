@@ -1,6 +1,7 @@
 import '../style/components/_Footer.scss';
 import { MapPin, Phone, Mail, Instagram, BriefcaseBusiness } from 'lucide-react';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
+import { env } from '../config/env';
 import logo from '/logo.jpeg';
 import { scrollToSection } from '../utils/scroll';
 
@@ -10,7 +11,7 @@ const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: strin
 };
 
 export default function Footer() {
-    const whatsappUrl = buildWhatsAppUrl(import.meta.env.VITE_WHATSAPP_NUMBER as string);
+    const whatsappUrl = buildWhatsAppUrl(env.VITE_WHATSAPP_NUMBER);
     return (
         <footer className="footer">
             <div className="footer-top">
@@ -28,7 +29,7 @@ export default function Footer() {
                     <div className="footer-social">
                         <a href="https://www.instagram.com/imobiliarianewpalace/" aria-label="Instagram"><Instagram size={18} /></a>
                         <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><Phone size={18} /></a>
-                        <a href={`https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${import.meta.env.VITE_EMAIL}&su=${encodeURIComponent('Contato - New Palace Imobiliária')}`} target="_blank" rel="noopener noreferrer" aria-label="E-mail"><Mail size={18} /></a>
+                        <a href={`https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${env.VITE_EMAIL}&su=${encodeURIComponent('Contato - New Palace Imobiliária')}`} target="_blank" rel="noopener noreferrer" aria-label="E-mail"><Mail size={18} /></a>
                     </div>
                 </div>
 
@@ -55,7 +56,7 @@ export default function Footer() {
                         </li>
                         <li>
                             <Mail size={18} className="footer-icon" aria-hidden />
-                            <a href={`https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${import.meta.env.VITE_EMAIL}&su=${encodeURIComponent('Contato - New Palace Imobiliária')}`} target="_blank" rel="noopener noreferrer">{import.meta.env.VITE_EMAIL}</a>
+                            <a href={`https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${env.VITE_EMAIL}&su=${encodeURIComponent('Contato - New Palace Imobiliária')}`} target="_blank" rel="noopener noreferrer">{env.VITE_EMAIL}</a>
                         </li>
                         <li>
                             <BriefcaseBusiness size={18} className="footer-icon" aria-hidden />

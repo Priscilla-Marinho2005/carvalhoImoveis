@@ -5,6 +5,7 @@ import * as m from "motion/react-m";
 import { AnimatePresence } from "motion/react";
 import { getCloudinaryUrl } from "../config/cloudinary";
 import { buildWhatsAppUrl } from "../utils/whatsapp";
+import { env } from "../config/env";
 import type { ImageItem, PlantaItem } from "../types/property";
 import "../style/components/_PropertiesLayout.scss";
 import TitleSections from "./TitleSections";
@@ -113,7 +114,7 @@ export default function PropertiesLayout({
         }),
     };
 
-    const envNumber = (import.meta.env.VITE_WHATSAPP_NUMBER as string) || "";
+    const envNumber = env.VITE_WHATSAPP_NUMBER;
     const whatsappHref = buildWhatsAppUrl(whatsapp || envNumber);
 
     return (

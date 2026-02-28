@@ -1,5 +1,5 @@
 import TitleSections from './TitleSections';
-import '../../src/style/components/_titleSrction.scss';
+import '../style/components/_titleSection.scss';
 import '../../src/style/components/_About.scss';
 import { getCloudinaryVideoUrl } from "../config/cloudinary";
 

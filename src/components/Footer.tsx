@@ -1,3 +1,4 @@
+import { useNavigate } from 'react-router-dom';
 import '../style/components/_Footer.scss';
 import { MapPin, Phone, Mail, Instagram, BriefcaseBusiness } from 'lucide-react';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
@@ -5,13 +6,32 @@ import { env } from '../config/env';
 import logo from '/logo.jpeg';
 import { scrollToSection } from '../utils/scroll';
 
-const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string) => {
-    e.preventDefault();
-    scrollToSection(sectionId);
-};
+function useHandleNavClick() {
+    const navigate = useNavigate();
+
+    return (e: React.MouseEvent<HTMLAnchorElement>, sectionId: string) => {
+        e.preventDefault();
+        const element = document.getElementById(sectionId);
+        if (element) {
+            scrollToSection(sectionId);
+            return;
+        }
+        navigate("/");
+        setTimeout(() => {
+            const el = document.getElementById(sectionId);
+            if (el) {
+                scrollToSection(sectionId);
+            } else {
+                window.location.href = `/#${sectionId}`;
+            }
+        }, 120);
+    };
+}
 
 export default function Footer() {
     const whatsappUrl = buildWhatsAppUrl(env.VITE_WHATSAPP_NUMBER);
+    const handleNavClick = useHandleNavClick();
+
     return (
         <footer className="footer">
             <div className="footer-top">

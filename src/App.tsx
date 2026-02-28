@@ -7,7 +7,10 @@ const PropertyPage = lazy(() => import('./pages/PropertyPage'));
 function LoadingFallback() {
   return (
     <div className="loading-fallback">
-      Carregando...
+      <div className="loading-fallback__track">
+        <div className="loading-fallback__bar" />
+      </div>
+      <span className="loading-fallback__text">Carregando...</span>
     </div>
   );
 }

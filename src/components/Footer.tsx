@@ -68,7 +68,7 @@ export default function Footer() {
                     <ul>
                         <li>
                             <MapPin size={18} className="footer-icon" aria-hidden />
-                            <span>Av. Afonso Olindense, 216 - Várzea<br />Recife - PE, Brasil</span>
+                            <span>Av. Caxangá, 5405 - Várzea<br />Recife - PE, Brasil</span>
                         </li>
                         <li>
                             <Phone size={18} className="footer-icon" aria-hidden />

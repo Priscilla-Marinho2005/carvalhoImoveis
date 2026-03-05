@@ -1,25 +1,11 @@
-import { lazy, Suspense } from 'react';
 import { Routes, Route } from 'react-router-dom';
-
-const HomePage = lazy(() => import('./pages/HomePage'));
-const PropertyPage = lazy(() => import('./pages/PropertyPage'));
-
-function LoadingFallback() {
-  return (
-    <div className="loading-fallback">
-      <div className="loading-fallback__track">
-        <div className="loading-fallback__bar" />
-      </div>
-      <span className="loading-fallback__text">Carregando...</span>
-    </div>
-  );
-}
+import HomePage from './pages/HomePage';
+import PropertyPage from './pages/PropertyPage';
 
 function App() {
   return (
     <div>
-      <Suspense fallback={<LoadingFallback />}>
-        <Routes>
+      <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/patio-hori" element={<PropertyPage slug="patio-hori" />} />
           <Route path="/patio-nattu" element={<PropertyPage slug="patio-nattu" />} />
@@ -57,8 +43,7 @@ function App() {
           <Route path="/viva-vida-jardim-botanico" element={<PropertyPage slug="viva-vida-jardim-botanico" />} />
           <Route path="/viva-vida-primavera" element={<PropertyPage slug="viva-vida-primavera" />} />
           <Route path="/properties/:slug" element={<PropertyPage />} />
-        </Routes>
-      </Suspense>
+      </Routes>
     </div>
   );
 }

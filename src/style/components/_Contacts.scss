@@ -48,7 +48,7 @@
     grid-template-columns: 1fr;
     gap: 2rem;
     max-width: 1200px;
-    margin: 10% auto;
+    margin: 0 auto;
 
     @media (min-width: $breakpoint-nav) {
         grid-template-columns: 1fr 1fr;

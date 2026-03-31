@@ -14,4 +14,9 @@ export const testimonials: Testimonial[] = [
         name: "paulo_silva_885",
         role: "Comprador"
     },
+    {
+        text: "Sobre a compra, achei bacana. Sem enrolação, sem desvio de foco, tudo direto ao ponto. Basicamente, é isso o que eu gosto. Bem explicativos, receptivos, sem impasses, tudo direto ao ponto.",
+        name: "Caio Rodrigo",
+        role: "Comprador"
+    }
 ];

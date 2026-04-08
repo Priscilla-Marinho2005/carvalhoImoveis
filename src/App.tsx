@@ -44,6 +44,7 @@ function App() {
           <Route path="/viva-vida-primavera" element={<PropertyPage slug="viva-vida-primavera" />} />
           <Route path="/properties/:slug" element={<PropertyPage />} />
           <Route path="/brisa-mar" element={<PropertyPage slug="brisa-mar" />} />
+          <Route path="/residencial-jardins-candeias" element={<PropertyPage slug="residencial-jardins-candeias" />} />
       </Routes>
     </div>
   );

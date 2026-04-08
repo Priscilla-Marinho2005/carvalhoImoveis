@@ -1244,5 +1244,43 @@ export const properties: Property[] = [
             { id: 3, name: "Planta Garden", src: "v1774999197/brisaMarPlantaGarden_azlbql.png", alt: "Planta Garden", title: "Planta Garden", area: "47m²", quartos: 2, banheiros: 1, varanda: true },
             { id: 4, name: "Planta Garden e Suíte", src: "v1774999189/brisaMarGardenSuite_pvtzfv.png", alt: "Planta Garden e Suíte", title: "Planta Garden e Suíte", area: "49m²", quartos: 2, banheiros: 2, varanda: true },
         ],
-    }
+    },
+    {
+        id: "36",
+        image: getCloudinaryUrl("v1774999156/resJardinsCandeias_b8as8q.png"),
+        name: "Residencial Jardins Candeias",
+        location: "Candeias, Jaboatão dos Guararapes  - PE",
+        city: "jaboatao",
+        bedrooms: 2,
+        bathrooms: 1,
+        area: 48.81,
+        link: "/residencial-jardins-candeias",
+        price: "A partir de R$ 243.000,00",
+        deliveryDate: "Prazo de Entrega: Dezembro de 2028",
+        description:
+            "Unidades de 2 quartos com plantas a partir de cerca de 47 m², ideais para quem busca conforto e funcionalidade. O empreendimento oferece piscina, academia, playground, pista de cooper e estacionamento, reunindo lazer e praticidade no dia a dia.",
+        locationUrl: "https://maps.app.goo.gl/kD2vFd9NL6DQFJ4b7",
+        locationDescription:
+            "Localizado em Candeias, Jaboatão dos Guararapes, o bairro tem boa circulação e acesso a serviços do dia a dia. Mercado Leve Mais (Barra de Jangada), Hospital Santa Genoveva e Colégio Buarque de Gusmão ficam em torno de 10 a 15 minutos de carro.",
+        locationHighlights: [
+            "Mercado Leve Mais - Barra de Jangada - 10 minutos",
+            "Hospital Santa Genoveva - 15 minutos",
+            "Colégio Buarque de Gusmão - 10 minutos"],
+        leisureAreas: ["Piscina", "Academia", "Estacionamento","Playground", "Pista de Cooper"],
+        carouselImages: [
+            { id: 1, src: "v1774999156/resJardinsCandeias_b8as8q.png", alt: "Fachada Brisa Mar", title: "Fachada" },
+            {id: 2, src: "v1774999168/ResJardinsCandeiasSalao_dyom4p.png", alt: "Salão de Festas", title: "Salão de Festas" },
+            {id: 3, src: "v1774999157/ResJardinsCandeiasPlayground_kwemep.png", alt: "Pet Place", title: "Pet Place" },
+            {id: 4, src: "v1774999156/ResJardinsCandeiasPistaCooper_uwhhnu.png", alt: "Pista de Cooper", title: "Pista de Cooper" },
+            {id: 5, src: "v1774999156/ResJardinsCandeiasBrinquedoteca_dzxwok.png", alt: "Brinquedoteca", title: "Brinquedoteca" },
+            {id: 6, src: "v1774999156/ResJardinsCandeiasCozinhaEAreaDeServico_a4xmpr.png", alt: "Área de serviço", title: "Área de serviço" },
+            {id: 7, src: "v1774999157/ResJardinsCandeiasQuarto_uzgj2m.png", alt: "Quarto", title: "Quarto" },
+            
+        ],
+        plantaData: [
+            { id: 1, name: "Planta 1", src: "v1774999156/ResJardinsCandeiasPlanta1_mrqnyr.png", alt: "Planta 1", title: "Planta 1", area: "48.81m²", quartos: 2, banheiros: 1, varanda: true },
+            { id: 2, name: "Planta 2", src: "v1774999156/ResJardinsCandeiasPlanta2_mhvrqw.png", alt: "Planta 2", title: "Planta 2", area: "47.48m²", quartos: 2, banheiros: 1, varanda: true },
+            { id: 3, name: "Planta 3", src: "v1774999156/ResJardinsCandeiasPlanta3_mc1kqb.png", alt: "Planta 3", title: "Planta 3", area: "48.81m²", quartos: 2, banheiros: 1, varanda: true },
+        ],
+    },
 ];

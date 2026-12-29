@@ -1,6 +1,5 @@
 import { useState, useCallback, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
-import { ChevronLeft, ChevronRight, MapPin, Square, BedDouble, Bath, Sun } from "lucide-react";
+import { ChevronLeft, ChevronRight, MapPin, Square, BedDouble, Bath, X } from "lucide-react";
 import * as m from "motion/react-m";
 import { AnimatePresence } from "motion/react";
 import { getCloudinaryUrl } from "../config/cloudinary";
@@ -8,7 +7,6 @@ import { buildWhatsAppUrl } from "../utils/whatsapp";
 import { env } from "../config/env";
 import type { ImageItem, PlantaItem } from "../types/property";
 import "../style/components/_PropertiesLayout.scss";
-import TitleSections from "./TitleSections";
 
 export interface PropertiesLayoutProps {
     title: string;
@@ -24,7 +22,6 @@ export interface PropertiesLayoutProps {
     carouselImages: ImageItem[];
     plantaData: PlantaItem[];
     initialCarouselIndex?: number;
-    initialPlantIndex?: number;
 }
 
 export default function PropertiesLayout({
@@ -41,15 +38,12 @@ export default function PropertiesLayout({
     carouselImages,
     plantaData,
     initialCarouselIndex = 0,
-    initialPlantIndex = 0,
 }: PropertiesLayoutProps) {
-    const navigate = useNavigate();
     const carousel = carouselImages ?? [];
     const plantas = plantaData ?? [];
     const [currentIndex, setCurrentIndex] = useState(initialCarouselIndex);
     const [direction, setDirection] = useState<number>(0);
-    const [plantIndex, setPlantIndex] = useState(initialPlantIndex);
-    const [plantDirection, setPlantDirection] = useState<number>(0);
+    const [enlargedPlant, setEnlargedPlant] = useState<PlantaItem | null>(null);
     const totalSlides = carousel.length;
 
     const goNext = useCallback(() => {
@@ -70,29 +64,28 @@ export default function PropertiesLayout({
         [currentIndex]
     );
 
-    const goPlantNext = useCallback(() => {
-        setPlantDirection(1);
-        setPlantIndex((prev) => (prev + 1) % Math.max(1, plantas.length));
-    }, [plantas.length]);
-
-    const goPlantPrev = useCallback(() => {
-        setPlantDirection(-1);
-        setPlantIndex((prev) => (prev - 1 + Math.max(1, plantas.length)) % Math.max(1, plantas.length));
-    }, [plantas.length]);
-
-    const goToPlant = useCallback(
-        (index: number) => {
-            setPlantDirection(index > plantIndex ? 1 : -1);
-            setPlantIndex(index);
-        },
-        [plantIndex]
-    );
-
     useEffect(() => {
         if (totalSlides <= 1) return;
         const timer = setInterval(goNext, 5000);
         return () => clearInterval(timer);
     }, [goNext, totalSlides]);
+
+    useEffect(() => {
+        if (!enlargedPlant) return;
+
+        const onKeyDown = (event: KeyboardEvent) => {
+            if (event.key === "Escape") setEnlargedPlant(null);
+        };
+
+        const previousOverflow = document.body.style.overflow;
+        document.body.style.overflow = "hidden";
+        window.addEventListener("keydown", onKeyDown);
+
+        return () => {
+            document.body.style.overflow = previousOverflow;
+            window.removeEventListener("keydown", onKeyDown);
+        };
+    }, [enlargedPlant]);
 
     const slideVariants = {
         enter: (dir: number) => ({
@@ -193,22 +186,22 @@ export default function PropertiesLayout({
                         <h2 className="properties-details__title">{title}</h2>
                         <p className="properties-details__description">{description}</p>
                         <div className="properties-details__features">
-                            {plantas[plantIndex] && (
+                            {plantas[0] && (
                                 <>
                                     <div className="properties-details__card">
                                         <Square size={24} aria-hidden className="properties-details__card-icon" />
-                                        <span className="properties-details__card-value">{plantas[plantIndex].area}</span>
+                                        <span className="properties-details__card-value">{plantas[0].area}</span>
                                         <span className="properties-details__card-label">Área privativa</span>
                                     </div>
                                     <div className="properties-details__card">
                                         <BedDouble size={24} aria-hidden className="properties-details__card-icon" />
-                                        <span className="properties-details__card-value">{plantas[plantIndex].quartos}</span>
+                                        <span className="properties-details__card-value">{plantas[0].quartos}</span>
                                         <span className="properties-details__card-label">Quartos</span>
                                     </div>
                                     <div className="properties-details__card">
                                         <Bath size={24} aria-hidden className="properties-details__card-icon" />
-                                        <span className="properties-details__card-value">{plantas[plantIndex].banheiros}</span>
-                                        <span className="properties-details__card-label">Banheiro{plantas[plantIndex].banheiros > 1 ? "s" : ""}</span>
+                                        <span className="properties-details__card-value">{plantas[0].banheiros}</span>
+                                        <span className="properties-details__card-label">Banheiro{plantas[0].banheiros > 1 ? "s" : ""}</span>
                                     </div>
                                 </>
                             )}
@@ -263,120 +256,51 @@ export default function PropertiesLayout({
                     <section className="properties-main__content properties-planta-section">
                         <h3 className="properties-planta-section__title">Planta do Imóvel</h3>
                         <div className="properties-planta-section__grid">
-                            <div className="properties-planta-info">
-                                <h4 className="properties-planta-info__name">{plantas[plantIndex].name}</h4>
-                                <div className="properties-planta-info__specs">
-                                    <div className="properties-planta-info__item">
-                                        <Square size={24} aria-hidden className="properties-planta-info__icon" />
-                                        <div className="properties-planta-info__text">
-                                            <span className="properties-planta-info__value">{plantas[plantIndex].area}</span>
-                                            <span className="properties-planta-info__label">Área privativa</span>
-                                        </div>
-                                    </div>
-                                    <div className="properties-planta-info__item">
-                                        <BedDouble size={24} aria-hidden className="properties-planta-info__icon" />
-                                        <div className="properties-planta-info__text">
-                                            <span className="properties-planta-info__value">{plantas[plantIndex].quartos}</span>
-                                            <span className="properties-planta-info__label">Quartos</span>
-                                        </div>
-                                    </div>
-                                    <div className="properties-planta-info__item">
-                                        <Bath size={24} aria-hidden className="properties-planta-info__icon" />
-                                        <div className="properties-planta-info__text">
-                                            <span className="properties-planta-info__value">{plantas[plantIndex].banheiros}</span>
-                                            <span className="properties-planta-info__label">Banheiro{plantas[plantIndex].banheiros > 1 ? "s" : ""}</span>
-                                        </div>
-                                    </div>
-                                    <div className="properties-planta-info__item">
-                                        <Sun size={24} aria-hidden className="properties-planta-info__icon" />
-                                        <div className="properties-planta-info__text">
-                                            <span className="properties-planta-info__value">Varanda</span>
-                                            <span className="properties-planta-info__label">{plantas[plantIndex].varanda ? "Sim" : "Não"}</span>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div className="properties-planta">
-                                <div className="properties-planta__row">
-                                    <button
-                                        type="button"
-                                        className="properties-planta__btn properties-planta__btn--prev"
-                                        onClick={goPlantPrev}
-                                        aria-label="Planta anterior"
-                                    >
-                                        <ChevronLeft size={24} aria-hidden />
-                                    </button>
-                                    <div className="properties-planta__viewport">
-                                        <AnimatePresence mode="wait" custom={plantDirection} initial={false}>
-                                            <m.div
-                                                key={plantIndex}
-                                                custom={plantDirection}
-                                                variants={slideVariants}
-                                                initial="enter"
-                                                animate="center"
-                                                exit="exit"
-                                                className="properties-planta__slide"
-                                            >
-                                                <img
-                                                    src={getCloudinaryUrl(plantas[plantIndex].src)}
-                                                    alt={plantas[plantIndex].alt}
-                                                    title={plantas[plantIndex].alt}
-                                                    draggable={false}
-                                                />
-                                            </m.div>
-                                        </AnimatePresence>
-                                    </div>
-                                    <button
-                                        type="button"
-                                        className="properties-planta__btn properties-planta__btn--next"
-                                        onClick={goPlantNext}
-                                        aria-label="Próxima planta"
-                                    >
-                                        <ChevronRight size={24} aria-hidden />
-                                    </button>
-                                </div>
-                                <div className="properties-planta__dots" role="group" aria-label="Navegação plantas">
-                                    {plantas.map((_, index) => (
-                                        <button
-                                            key={plantas[index].id}
-                                            type="button"
-                                            aria-label={`Ir para planta ${index + 1}${index === plantIndex ? " (atual)" : ""}`}
-                                            className={`properties-planta__dot ${index === plantIndex ? "properties-planta__dot--active" : ""}`}
-                                            onClick={() => goToPlant(index)}
-                                        />
-                                    ))}
-                                </div>
-                            </div>
+                            {plantas.map((planta) => (
+                                <button
+                                    key={planta.id}
+                                    type="button"
+                                    className="properties-planta-section__item"
+                                    onClick={() => setEnlargedPlant(planta)}
+                                    aria-label={`Ampliar ${planta.alt || planta.name}`}
+                                >
+                                    <img
+                                        src={getCloudinaryUrl(planta.src)}
+                                        alt={planta.alt}
+                                        title={planta.alt}
+                                        draggable={false}
+                                    />
+                                </button>
+                            ))}
                         </div>
                     </section>
                 )}
             </main>
 
-            <section className="properties-other properties-other--centered">
-                <div className="properties-other__container">
-                    <div className="properties-other__inner">
-                        <TitleSections title="CONTINUE EXPLORANDO" description="Veja outros empreendimentos disponíveis" />
-                        <div className="properties-other__cta">
-                            <div className="properties-other__btn-wrap">
-                                <m.span
-                                    className="properties-other__btn-shadow"
-                                    aria-hidden
-                                    animate={{ x: [-8, 8, -8] }}
-                                    transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-                                />
-                                <button
-                                    type="button"
-                                    className="properties-other__btn"
-                                    onClick={() => navigate("/", { state: { scrollToEmpreendimentos: true } })}
-                                >
-                                    Ver todos os imóveis
-                                </button>
-                            </div>
-                        </div>
-                    </div>
+            {enlargedPlant && (
+                <div
+                    className="properties-planta-lightbox"
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label={enlargedPlant.alt || enlargedPlant.name}
+                    onClick={() => setEnlargedPlant(null)}
+                >
+                    <button
+                        type="button"
+                        className="properties-planta-lightbox__close"
+                        onClick={() => setEnlargedPlant(null)}
+                        aria-label="Fechar planta ampliada"
+                    >
+                        <X size={28} aria-hidden />
+                    </button>
+                    <img
+                        className="properties-planta-lightbox__image"
+                        src={getCloudinaryUrl(enlargedPlant.src)}
+                        alt={enlargedPlant.alt}
+                        onClick={(event) => event.stopPropagation()}
+                    />
                 </div>
-            </section>
+            )}
         </div>
     );
 }

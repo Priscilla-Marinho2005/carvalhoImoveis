@@ -1,5 +1,5 @@
 import { useState, useCallback } from "react";
-import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
+import { ChevronLeft, ChevronRight, Quote, Star } from "lucide-react";
 import * as m from "motion/react-m";
 import { AnimatePresence } from "motion/react";
 import TitleSections from "./TitleSections";
@@ -20,6 +20,16 @@ const slideVariants = {
         opacity: 0,
     }),
 };
+
+function GoogleStars({ size = 18 }: { size?: number }) {
+    return (
+        <span className="testimonials-stars" aria-hidden>
+            {Array.from({ length: 5 }, (_, index) => (
+                <Star key={index} size={size} fill="currentColor" />
+            ))}
+        </span>
+    );
+}
 
 export default function Testimonials() {
     const [active, setActive] = useState(0);
@@ -48,8 +58,13 @@ export default function Testimonials() {
                 <div className="testimonials-col testimonials-col-title">
                     <TitleSections
                         title="DEPOIMENTOS"
-                        description="O que nossos clientes dizem sobre a New Palace."
+                        description="O que nossos clientes dizem sobre a Carvalho Imóveis."
                     />
+                    <div className="testimonials-google" aria-label="Nota 5,0 no Google">
+                        <p className="testimonials-google-score">5,0</p>
+                        <GoogleStars size={22} />
+                        <p className="testimonials-google-label">Avaliação no Google</p>
+                    </div>
                 </div>
                 <div className="testimonials-col testimonials-col-card">
                     <div className="testimonials-card">
@@ -68,14 +83,30 @@ export default function Testimonials() {
                                     }}
                                     className="testimonials-card-inner"
                                 >
+                                    <div className="testimonials-card-rating">
+                                        <GoogleStars />
+                                        <span>5,0 no Google</span>
+                                    </div>
                                     <div className="testimonials-card-quote-area">
                                         <p className="testimonials-card-text">"{testimonial.text}"</p>
                                         <Quote className="testimonials-card-icon-quote" size={80} aria-hidden />
                                     </div>
                                     <div className="testimonials-card-footer">
                                         <div className="testimonials-card-author">
-                                            <strong className="testimonials-card-name">{testimonial.name}</strong>
-                                            {testimonial.role && <span className="testimonials-card-role">{testimonial.role}</span>}
+                                            {testimonial.name && (
+                                                <strong className="testimonials-card-name">{testimonial.name}</strong>
+                                            )}
+                                            {testimonial.role && (
+                                                <span className="testimonials-card-role">{testimonial.role}</span>
+                                            )}
+                                            <a
+                                                href={testimonial.googleUrl}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="testimonials-card-google-link"
+                                            >
+                                                Ver avaliação no Google
+                                            </a>
                                         </div>
                                         <div className="testimonials-card-nav">
                                             <button

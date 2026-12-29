@@ -13,7 +13,7 @@ function getEnv(key: string): string {
 function warnMissing(key: string, purpose: string) {
   if (isDev) {
     console.warn(
-      `[New Palace] Variável de ambiente ausente ou inválida: ${key}\n` +
+      `[Carvalho Imóveis] Variável de ambiente ausente ou inválida: ${key}\n` +
       `Configure no .env. ${purpose}`
     );
   }
@@ -39,13 +39,13 @@ if (isDev) {
     warnMissing("VITE_WHATSAPP_NUMBER", "Usado nos links de contato (WhatsApp).");
   } else if (!validateWhatsApp(rawWhatsApp)) {
     console.warn(
-      "[New Palace] VITE_WHATSAPP_NUMBER parece inválido. Use formato: 5581988680553 ou +55 81 98868-0553"
+      "[Carvalho Imóveis] VITE_WHATSAPP_NUMBER parece inválido. Use formato: 558181457031 ou +55 81 8145-7031"
     );
   }
   if (!rawEmail) {
     warnMissing("VITE_EMAIL", "Usado nos links de e-mail de contato.");
   } else if (!validateEmail(rawEmail)) {
-    console.warn("[New Palace] VITE_EMAIL parece inválido. Use um e-mail válido.");
+    console.warn("[Carvalho Imóveis] VITE_EMAIL parece inválido. Use um e-mail válido.");
   }
   if (!rawCloudinary) {
     warnMissing(
@@ -56,7 +56,7 @@ if (isDev) {
 }
 
 export const env = {
-  /** Número de WhatsApp (ex: 5581988680553). Vazio se não configurado. */
+  /** Número de WhatsApp (ex: 558181457031). Vazio se não configurado. */
   VITE_WHATSAPP_NUMBER: rawWhatsApp,
   /** E-mail de contato. Vazio se não configurado. */
   VITE_EMAIL: rawEmail,

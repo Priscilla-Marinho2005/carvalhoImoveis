@@ -1,14 +1,38 @@
+import { Search } from "lucide-react";
 import "../style/components/_Filter.scss";
 
 export interface FilterValues {
     city: string;
     bedrooms: string;
+    locality: string;
+    category: string;
+    region: string;
+    area: string;
+    parking: string;
+    suites: string;
+    balcony: string;
+    price: string;
 }
+
+export const emptyFilterValues: FilterValues = {
+    city: "",
+    bedrooms: "",
+    locality: "",
+    category: "",
+    region: "",
+    area: "",
+    parking: "",
+    suites: "",
+    balcony: "",
+    price: "",
+};
 
 interface FilterProps {
     values: FilterValues;
     cities: string[];
     onChange: (values: FilterValues) => void;
+    variant?: "default" | "hero";
+    onSearch?: () => void;
 }
 
 function formatCityLabel(slug: string): string {
@@ -18,18 +42,34 @@ function formatCityLabel(slug: string): string {
         .join(" ");
 }
 
-export default function Filter({ values, cities, onChange }: FilterProps) {
+export default function Filter({
+    values,
+    cities,
+    onChange,
+    variant = "default",
+    onSearch,
+}: FilterProps) {
+    const isHero = variant === "hero";
+
     return (
-        <div className="filter">
-            <span className="filter-title">Filtre os Empreendimentos:</span>
+        <form
+            className={`filter ${isHero ? "filter--hero" : ""}`}
+            onSubmit={(e) => {
+                e.preventDefault();
+                onSearch?.();
+            }}
+        >
+            <span className="filter-title">
+                {isHero ? "Busque seu imóvel:" : "Filtre os Empreendimentos:"}
+            </span>
             <label className="filter-label">
                 <select
-                    id="filter-city"
+                    id={isHero ? "hero-filter-city" : "filter-city"}
                     name="city"
                     className="filter-select"
                     value={values.city}
                     onChange={(e) =>
-                        onChange({ ...values, city: e.target.value })
+                        onChange({ ...values, city: e.target.value, region: e.target.value })
                     }
                     aria-label="Filtrar por cidade"
                 >
@@ -43,7 +83,7 @@ export default function Filter({ values, cities, onChange }: FilterProps) {
             </label>
             <label className="filter-label">
                 <select
-                    id="filter-bedrooms"
+                    id={isHero ? "hero-filter-bedrooms" : "filter-bedrooms"}
                     name="bedrooms"
                     className="filter-select"
                     value={values.bedrooms}
@@ -58,6 +98,12 @@ export default function Filter({ values, cities, onChange }: FilterProps) {
                     <option value="3">3</option>
                 </select>
             </label>
-        </div>
+            {isHero && (
+                <button type="submit" className="filter-btn">
+                    <Search size={18} aria-hidden />
+                    Buscar
+                </button>
+            )}
+        </form>
     );
 }

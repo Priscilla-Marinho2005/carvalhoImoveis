@@ -2,7 +2,7 @@
 
 .testimonials {
     padding: 2rem 1.1rem;
-    background: $color-bg-section-dark;
+    background: $color-bg-testimonials;
 }
 
 @media (min-width: $breakpoint-sm) {
@@ -28,7 +28,49 @@
 
 .testimonials-col-title {
     min-width: 0;
-    color: $color-primary;
+    color: $color-secondary;
+}
+
+.testimonials-google {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    margin-top: 1.5rem;
+}
+
+.testimonials-google-score {
+    margin: 0;
+    font-family: $font-family-logo;
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1;
+    color: $color-secondary;
+}
+
+.testimonials-google-label {
+    margin: 0;
+    font-family: $font-family-logo;
+    font-size: 0.95rem;
+    color: $color-text-muted;
+}
+
+.testimonials-stars {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15rem;
+    color: $color-yellow;
+}
+
+.testimonials-card-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    margin-bottom: 0.85rem;
+    font-family: $font-family-logo;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: $color-text-muted;
 }
 
 .testimonials-col-card {
@@ -134,6 +176,19 @@
     color: $color-gray;
 }
 
+.testimonials-card-google-link {
+    font-family: $font-family-logo;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: $color-secondary;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+
+    &:hover {
+        color: $color-yellow;
+    }
+}
+
 @media (min-width: $breakpoint-sm) {
     .testimonials-card-role {
         font-size: 0.875rem;
@@ -194,7 +249,7 @@
     height: 8px;
     border-radius: 50%;
     border: none;
-    background: $color-bg-dot;
+    background: $color-gray;
     cursor: pointer;
     padding: 0;
     transition: background 0.2s, width 0.2s;

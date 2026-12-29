@@ -1,19 +1,20 @@
 @use "../scss/variables" as *;
 
-// Navbar fixo: no topo = #fff; ao descer = #232428 com transparência
+// Navbar fixo: no topo = transparente; ao rolar = branco
 .navbar {
     font-family: $font-family-logo;
     position: fixed;
     top: 0;
     left: 0;
     right: 0;
-    background: $color-primary;
-    color: $color-secondary;
+    background: transparent;
+    color: $color-primary;
     display: flex;
     gap: 20px;
     justify-content: space-between;
     align-items: center;
-    font-weight: 500;
+    font-weight: 400;
+    font-size: 0.9rem;
     padding: 16px 24px;
     z-index: 100;
 
@@ -24,16 +25,15 @@
     @media (min-width: $breakpoint-nav-desktop) {
         padding: 20px 45px;
     }
-    transition: background 0.25s ease, color 0.25s ease;
+    transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
 
     &.navbar--scrolled {
-        background: $navbar-bg-scrolled;
-        -webkit-backdrop-filter: blur(12px);
-        backdrop-filter: blur(12px);
-        color: $color-primary;
+        background: $color-primary;
+        box-shadow: 0 2px 16px $color-shadow;
+        color: $color-secondary;
 
         .menu-toggle {
-            color: $color-primary;
+            color: $color-secondary;
 
             &:hover,
             &:focus-visible {
@@ -42,7 +42,7 @@
         }
 
         .navbar-desktop .menu a {
-            color: $color-primary;
+            color: $color-secondary;
 
             &:hover,
             &:focus-visible {
@@ -52,8 +52,8 @@
 
         .navbar-cta:hover,
         .navbar-cta:focus-visible {
-            color: $color-primary;
-            opacity: 0.9;
+            color: $color-secondary;
+            background: $color-hover;
         }
     }
 }
@@ -71,13 +71,9 @@ a.logo-container {
 }
 
 #logo {
-    width: 30px;
-    height: 30px;
-    border-radius: 5px;
-}
-
-#logo-new {
-    color: $color-yellow;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
 }
 
 // Nav: no mobile mostra só a logo; no desktop grid 3 colunas = logo | menu centro | CTA direita
@@ -116,9 +112,9 @@ a.logo-container {
 
             a {
                 text-decoration: none;
-                font-weight: 500;
+                font-weight: 400;
                 transition: color 0.2s;
-                color: $color-secondary;
+                color: $color-primary;
                 white-space: nowrap;
 
                 &:hover,
@@ -137,15 +133,19 @@ a.logo-container {
 }
 
 .navbar-cta {
-    color: $color-yellow;
+    color: $color-secondary;
+    background: $color-yellow;
     text-decoration: none;
-    font-weight: 500;
-    padding: 10px 0;
-    transition: color 0.2s, opacity 0.2s;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: background 0.2s, color 0.2s;
 
     &:hover,
     &:focus-visible {
-        color: $color-hover;
+        background: $color-hover;
+        color: $color-secondary;
     }
 }
 
@@ -266,13 +266,14 @@ a.logo-container {
         display: block;
         padding: 16px 0;
         color: $color-primary;
+        font-size: 0.95rem;
 
         @media (min-width: $breakpoint-nav) and (max-width: 1024px) {
             padding: 18px 0;
-            font-size: 1.05rem;
+            font-size: 0.95rem;
         }
         text-decoration: none;
-        font-weight: 500;
+        font-weight: 400;
         transition: color 0.2s;
 
         &:hover,
@@ -294,13 +295,15 @@ a.logo-container {
         padding: 14px 20px;
         background: $color-yellow;
 
+        font-size: 0.95rem;
+
         @media (min-width: $breakpoint-nav) and (max-width: 1024px) {
             padding: 16px 24px;
-            font-size: 1rem;
+            font-size: 0.95rem;
         }
         color: $color-secondary;
         text-decoration: none;
-        font-weight: 600;
+        font-weight: 500;
         border-radius: 8px;
         transition: opacity 0.2s;
 

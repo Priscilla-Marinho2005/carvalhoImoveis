@@ -1,9 +1,10 @@
 import { useNavigate } from 'react-router-dom';
 import '../style/components/_Footer.scss';
-import { MapPin, Phone, Mail, Instagram, BriefcaseBusiness } from 'lucide-react';
+import { MapPin, Phone, Instagram } from 'lucide-react';
 import { buildWhatsAppUrl } from '../utils/whatsapp';
 import { env } from '../config/env';
-import logo from '/logo.jpeg';
+import logo from '/logoSemFundo.png';
+import logoZone from '../assets/logoZoneBranca.png';
 import { scrollToSection } from '../utils/scroll';
 
 function useHandleNavClick() {
@@ -37,19 +38,18 @@ export default function Footer() {
             <div className="footer-top">
                 <div className="footer-column footer-brand">
                     <a href="#inicio" className="footer-logo" onClick={(e) => handleNavClick(e, "inicio")}>
-                        <img src={logo} alt="Logo New Palace" title="Logo New Palace" />
+                        <img src={logo} alt="Logo Carvalho Imóveis" title="Logo Carvalho Imóveis" />
                         <div className="footer-logo-text">
-                            <span className="footer-logo-name">New Palace</span>
+                            <span className="footer-logo-name">Carvalho Imóveis</span>
                             <span className="footer-logo-tagline">IMOBILIÁRIA</span>
                         </div>
                     </a>
                     <p className="footer-description">
-                        Transformando sonhos em realidade desde 2023. Sua imobiliária de confiança para encontrar o imóvel perfeito.
+                        Imobiliária em Camaragibe. Acompanhamos você na compra do imóvel, com atendimento próximo e transparente.
                     </p>
                     <div className="footer-social">
-                        <a href="https://www.instagram.com/imobiliarianewpalace/" aria-label="Instagram"><Instagram size={18} /></a>
+                        <a href="https://www.instagram.com/carvalhooimoveis_/" aria-label="Instagram"><Instagram size={18} /></a>
                         <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><Phone size={18} /></a>
-                        <a href={`https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${env.VITE_EMAIL}&su=${encodeURIComponent('Contato - New Palace Imobiliária')}`} target="_blank" rel="noopener noreferrer" aria-label="E-mail"><Mail size={18} /></a>
                     </div>
                 </div>
 
@@ -68,26 +68,28 @@ export default function Footer() {
                     <ul>
                         <li>
                             <MapPin size={18} className="footer-icon" aria-hidden />
-                            <span>Av. Caxangá, 5405 - Várzea<br />Recife - PE, Brasil</span>
+                            <span>Av. Dr. Belmino Correia, 2147 - Sala 09<br />Camaragibe - PE, 54762-303</span>
                         </li>
                         <li>
                             <Phone size={18} className="footer-icon" aria-hidden />
-                            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">+55 (81) 98868-0553</a>
-                        </li>
-                        <li>
-                            <Mail size={18} className="footer-icon" aria-hidden />
-                            <a href={`https://mail.google.com/mail/u/0/?view=cm&fs=1&to=${env.VITE_EMAIL}&su=${encodeURIComponent('Contato - New Palace Imobiliária')}`} target="_blank" rel="noopener noreferrer">{env.VITE_EMAIL}</a>
-                        </li>
-                        <li>
-                            <BriefcaseBusiness size={18} className="footer-icon" aria-hidden />
-                            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="footer-fale-conosco">Trabalhe Conosco</a>
+                            <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">+55 (81) 8145-7031</a>
                         </li>
                     </ul>
                 </div>
             </div>
 
             <div className="footer-bottom">
-                <p>&copy; {new Date().getFullYear()} New Palace Imobiliária. Todos os direitos reservados.</p>
+                <p>&copy; {new Date().getFullYear()} Carvalho Imóveis. Todos os direitos reservados.</p>
+                <a
+                    className="footer-credit"
+                    href="https://www.zoneconnection.com.br"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    <span>Criado por</span>
+                    <img src={logoZone} alt="" />
+                    <span>Zone Connection</span>
+                </a>
             </div>
         </footer>
     );

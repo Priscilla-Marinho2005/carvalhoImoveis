@@ -1,7 +1,7 @@
 import TitleSections from './TitleSections';
 import '../style/components/_titleSection.scss';
 import '../../src/style/components/_About.scss';
-import { getCloudinaryVideoUrl } from "../config/cloudinary";
+import logo from '/logo.jpeg';
 
 export default function About() {
     return (
@@ -10,18 +10,20 @@ export default function About() {
                 <div className="about-col about-col-text">
                     <TitleSections title="SOBRE NÓS" description="Realizamos sonhos e construímos legados desde 2023." />
                     <div className="about-text">
-                        <p>Fundada pelos sócios <span>Alexssander França</span> e <span>Jonathas Luz</span>, a New Palace nasceu com um propósito simples: transformar o sonho da casa própria em realidade de forma transparente e humana.</p>
+                        <p>Fundada por <span>Ailton de Carvalho</span>, a Carvalho Imóveis nasceu com um propósito simples: transformar o sonho da casa própria em realidade de forma transparente e humana.</p>
 
                         <br />
 
                         <p>Em pouco tempo, nos destacamos com parcerias sólidas junto às principais construtoras do país, incluindo reconhecimento de excelência no programa Minha Casa Minha Vida.</p>
                     </div>
                 </div>
-                <div className="about-col about-col-video">
-                    <div className="about-video-container">
-                        <video autoPlay muted loop playsInline controls>
-                            <source src={getCloudinaryVideoUrl("v1770331993/videoApresentacao_baqcum.mp4") || "https://res.cloudinary.com/dkgjwrjpv/video/upload/v1770331993/videoApresentacao_baqcum.mp4"} type="video/mp4" />
-                        </video>
+                <div className="about-col about-col-logo">
+                    <div className="about-logo-container">
+                        <img
+                            src={logo}
+                            alt="Logo Carvalho Imóveis"
+                            title="Carvalho Imóveis"
+                        />
                     </div>
                 </div>
             </div>

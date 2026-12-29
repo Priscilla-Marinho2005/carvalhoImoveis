@@ -18,7 +18,7 @@
         h4 {
             font-family: $font-family;
             font-weight: 600;
-            font-size: 1rem;
+            font-size: 0.9rem;
             margin-bottom: 1.25rem;
             color: $color-primary;
         }
@@ -33,6 +33,7 @@
 
                 a {
                     color: $color-primary;
+                    font-size: 0.9rem;
                     text-decoration: none;
                     transition: color 0.2s;
 
@@ -59,10 +60,9 @@
             margin-bottom: 1rem;
 
             img {
-                width: 40px;
-                height: 40px;
+                width: 50px;
+                height: 50px;
                 object-fit: contain;
-                border-radius: 5px;
             }
 
             .footer-logo-text {
@@ -73,19 +73,19 @@
                 .footer-logo-name {
                     font-family: $font-family;
                     font-weight: 600;
-                    font-size: 1.25rem;
+                    font-size: 1.1rem;
                     color: $color-primary;
                 }
 
                 .footer-logo-tagline {
-                    font-size: 0.75rem;
+                    font-size: 0.7rem;
                     color: $color-gray;
                 }
             }
         }
 
         .footer-description {
-            font-size: 0.9rem;
+            font-size: 0.82rem;
             line-height: 1.6;
             color: $color-primary;
             margin-bottom: 1.25rem;
@@ -130,7 +130,7 @@
 
             span,
             a {
-                font-size: 0.9rem;
+                font-size: 0.82rem;
                 line-height: 1.5;
                 color: $color-primary;
                 text-decoration: none;
@@ -138,15 +138,6 @@
 
             a:hover {
                 color: $color-yellow;
-            }
-
-            a.footer-fale-conosco {
-                color: $color-yellow;
-                font-weight: 600;
-
-                &:hover {
-                    color: $color-hover;
-                }
             }
         }
     }
@@ -163,9 +154,30 @@
         border-top: 1px solid rgba(255, 255, 255, 0.15);
 
         p {
-            font-size: 0.85rem;
+            font-size: 0.78rem;
             color: rgba(255, 255, 255, 0.85);
             margin: 0;
+        }
+
+        .footer-credit {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            color: rgba(255, 255, 255, 0.85);
+            font-size: 0.78rem;
+            text-decoration: none;
+            transition: color 0.2s;
+
+            img {
+                width: 14px;
+                height: 14px;
+                object-fit: contain;
+            }
+
+            &:hover,
+            &:focus-visible {
+                color: $color-yellow;
+            }
         }
     }
 }
@@ -181,12 +193,12 @@
         }
 
         .footer-column h4 {
-            font-size: 0.95rem;
+            font-size: 0.85rem;
             margin-bottom: 1rem;
         }
 
         .footer-brand .footer-description {
-            font-size: 0.85rem;
+            font-size: 0.8rem;
         }
     }
 }
@@ -222,5 +234,9 @@
     .footer .footer-bottom {
         flex-direction: column;
         text-align: center;
+
+        .footer-credit {
+            justify-content: center;
+        }
     }
 }

@@ -2,21 +2,28 @@ export interface Testimonial {
     text: string;
     name?: string;
     role?: string;
+    googleUrl: string;
 }
 
 export const testimonials: Testimonial[] = [
     {
-        text: "Gostaria de agradecer aos corretores que fizeram do impossível, possível, que foi a realização desse sonho. Não apenas em um relacionamento de cliente e corretores, mais de amigos. Sou imensamente grato a @imobiliarianewpalace que deu todo apoio e suporte em todo processo do início ao fim!",
-        role: "Comprador",
+        text: "Gostaria de agradecer a Carvalho Imóveis e especialmente a minha corretora Hanny Melo, uma excelente profissional, nós passou totalmente confiança, tirou todas as nossas dúvidas e estava conosco até no momento da vistoria, muitoooo obrigadaaaaaa, sem dúvidas a melhor corretora ❤️",
+        role: "Avaliação no Google",
+        googleUrl: "https://share.google/2Z4DW84l6eEm0FrmK",
     },
     {
-        text: "Quero expressar minha profunda gratidão por toda a ajuda e dedicação que vocês me ofereceram durante a compra do meu imóvel. Sei que não foi um processo fácil, mas com a experiência, paciência e cuidado de vocês, tudo se tornou mais tranquilo e seguro. Vocês estiveram ao meu lado em cada etapa, respondendo minhas dúvidas, orientando-me com clareza. Esse imóvel representa muito para mim, e saber que consegui alcançá-lo com sua ajuda torna essa conquista ainda mais especial. Muito obrigado por tudo!",
-        name: "paulo_silva_885",
-        role: "Comprador"
+        text: "Maravilhoso! Conseguir meu primeiro apartamento com entrada baixíssima!! E já assinei meu contrato! Agradeço muito a Gabriela! Ela foi incrível em todos os processos",
+        role: "Avaliação no Google",
+        googleUrl: "https://share.google/xzT2eZa1QW0xYNhta",
     },
     {
-        text: "Sobre a compra, achei bacana. Sem enrolação, sem desvio de foco, tudo direto ao ponto. Basicamente, é isso o que eu gosto. Bem explicativos, receptivos, sem impasses, tudo direto ao ponto.",
-        name: "Caio Rodrigo",
-        role: "Comprador"
-    }
+        text: "Sem igual, maior paciência do mundo para explicar todos os processos, se pudesse, compraria 10 apartamento com eles, recomendo muito <3 principalmente ao corretor Ailton, muito gentil.",
+        role: "Avaliação no Google",
+        googleUrl: "https://share.google/TTwAvBiuBZs5ofjXO",
+    },
+    {
+        text: "Quem está me acompanhando é a corretora Hanny, queria deixar os meus parabéns pela seriedade, acolhimento e comprometimento desde o início até agr. Fez toda diferença pois me senti segura na minha aquisição.",
+        role: "Avaliação no Google",
+        googleUrl: "https://share.google/78YoMMtP0YM92U2nJ",
+    },
 ];

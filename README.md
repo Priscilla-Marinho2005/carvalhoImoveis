@@ -1,8 +1,8 @@
-# New Palace Imobiliária
+# Carvalho Imóveis
 
 ## Descrição
 
-Site institucional da **New Palace Imobiliária**, uma plataforma moderna para apresentação de empreendimentos imobiliários. O projeto tem como objetivo divulgar imóveis, conectar potenciais clientes à imobiliária e proporcionar uma experiência de navegação fluida e informativa.
+Site institucional da **Carvalho Imóveis**, uma plataforma moderna para apresentação de empreendimentos imobiliários. O projeto tem como objetivo divulgar imóveis, conectar potenciais clientes à imobiliária e proporcionar uma experiência de navegação fluida e informativa.
 
 ---
 
@@ -42,7 +42,7 @@ Site institucional da **New Palace Imobiliária**, uma plataforma moderna para a
 ## Estrutura de Pastas
 
 ```
-newPalace/
+carvalhoImoveis/
 ├── public/              # Arquivos estáticos (favicon, logo, manifest)
 ├── src/
 │   ├── components/      # Componentes reutilizáveis
@@ -99,7 +99,7 @@ newPalace/
 
 ```bash
 git clone <https://github.com/Eduardo-Alves-0/NewPalace---React.git>
-cd newPalace
+cd carvalhoImoveis
 ```
 
 2. **Instale as dependências**

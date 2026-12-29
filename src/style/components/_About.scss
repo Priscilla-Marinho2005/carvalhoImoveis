@@ -23,6 +23,7 @@
     @media (min-width: $breakpoint-nav) {
         grid-template-columns: 1fr 1fr;
         gap: 2.5rem;
+        align-items: center;
     }
 }
 
@@ -41,12 +42,12 @@
     font-size: 1rem;
 
     @media (min-width: $breakpoint-nav) {
-        margin-top: 4.8rem;
-        font-size: 1.25rem;
+        margin-top: 3rem;
+        font-size: 1rem;
     }
 
     p {
-        margin: 0 0 1rem;
+
 
         &:last-child {
             margin-bottom: 0;
@@ -59,25 +60,31 @@
     }
 }
 
-.about-col-video {
+.about-col-logo {
     min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
-.about-video-container {
+.about-logo-container {
     position: relative;
     width: 100%;
-    max-width: 280px;
+    max-width: 360px;
     margin: 0 auto;
     border-radius: 12px;
     overflow: hidden;
-    background: $color-black;
+    background: #d9d9d9;
 
-    video {
+    img {
         width: 100%;
         height: auto;
-        max-height: 470px;
-        object-fit: cover;
+        object-fit: contain;
         display: block;
+    }
+
+    @media (min-width: $breakpoint-nav) {
+        max-width: 420px;
     }
 }
 

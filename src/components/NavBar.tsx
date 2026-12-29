@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom"
 import { Menu, X } from "lucide-react"
 import * as m from "motion/react-m";
 import { AnimatePresence } from "motion/react"
-import logo from "/logo.jpeg"
+import logo from "/logoSemFundo.png"
 import { scrollToSection } from "../utils/scroll"
 import "../style/components/_navBar.scss"
 
@@ -50,10 +50,8 @@ export default function Navbar() {
             <header className={`navbar ${isPastHero ? "navbar--scrolled" : ""}`}>
                 <nav className="navbar-desktop" aria-label="Menu principal">
                     <a href="#inicio" className="logo-container" onClick={(e) => handleNavClick(e, "inicio")}>
-                        <img id="logo" src={logo} alt="Logo New Palace" title="New Palace" />
-                        <span>
-                            <span id="logo-new">New</span> Palace
-                        </span>
+                        <img id="logo" src={logo} alt="Logo Carvalho Imóveis" title="Carvalho Imóveis" />
+                        <span>Carvalho Imóveis</span>
                     </a>
                     <ul className="menu">
                         <li><a href="#inicio" onClick={(e) => handleNavClick(e, "inicio")}>Início</a></li>

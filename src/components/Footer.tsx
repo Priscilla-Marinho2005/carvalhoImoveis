@@ -79,7 +79,7 @@ export default function Footer() {
             </div>
 
             <div className="footer-bottom">
-                <p>&copy; {new Date().getFullYear()} Carvalho Imóveis. Todos os direitos reservados.</p>
+                <p>&copy; {new Date().getFullYear()} Carvalho Imóveis. CRECI 17129-J. Todos os direitos reservados.</p>
                 <a
                     className="footer-credit"
                     href="https://www.zoneconnection.com.br"
